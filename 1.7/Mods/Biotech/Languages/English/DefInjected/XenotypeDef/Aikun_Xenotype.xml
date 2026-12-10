@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_Xenotype.label>Ikun</Aikun_Xenotype.label>
+  <Aikun_Xenotype.description>A placeholder xenotype for the Ikun HAR race. It has no genes; the pawn's species remains defined by HAR.</Aikun_Xenotype.description>
+  <Aikun_Xenotype.descriptionShort>Empty-gene placeholder xenotype for the Ikun.</Aikun_Xenotype.descriptionShort>
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Only loaded when Biotech is active (see LoadFolders.xml). -->
+  <XenotypeDef>
+    <defName>Aikun_Xenotype</defName>
+    <label>Ikun</label>
+    <description>A placeholder xenotype for the Ikun HAR race. It carries no genes and does not determine the pawn's species; that is still defined by the HAR race def.</description>
+    <descriptionShort>Empty-gene placeholder xenotype reserved for the Ikun.</descriptionShort>
+    <iconPath>UI/Icons/Xenotypes/Baseliner</iconPath>
+    <inheritable>true</inheritable>
+    <canGenerateAsCombatant>true</canGenerateAsCombatant>
+    <factionlessGenerationWeight>0</factionlessGenerationWeight>
+  </XenotypeDef>
+</Defs>

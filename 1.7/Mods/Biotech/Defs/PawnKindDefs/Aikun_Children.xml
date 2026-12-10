@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Biotech Villager_Child, with the Ikun race's childhood age interval. -->
+  <PawnKindDef Abstract="True" Name="AikunChildBase" ParentName="AikunVillagerBase">
+    <minGenerationAge>4</minGenerationAge>
+    <maxGenerationAge>12</maxGenerationAge>
+    <pawnGroupDevelopmentStage>Child</pawnGroupDevelopmentStage>
+    <weaponMoney>0</weaponMoney>
+    <weaponTags Inherit="False" />
+  </PawnKindDef>
+
+  <!-- 1.7 chooses its generic Child filter before consulting the kind override.
+       fixedChildBackstories is evaluated by the shuffled bio generator itself. -->
+  <PawnKindDef ParentName="AikunChildBase">
+    <defName>Aikun_OrbitalChild</defName>
+    <label>Ikun satellite child</label>
+    <defaultFactionDef>Aikun_OrbitalColony</defaultFactionDef>
+    <backstoryFiltersOverride><li><categoriesChildhood><li>Aikun_Child_Orbital</li></categoriesChildhood></li></backstoryFiltersOverride>
+    <fixedChildBackstories>
+      <li>Aikun_BS_OrbitalChild_SatelliteChild</li>
+      <li>Aikun_BS_OrbitalChild_Stargazer</li>
+      <li>Aikun_BS_OrbitalChild_Inventor</li>
+      <li>Aikun_BS_OrbitalChild_Crybaby</li>
+      <li>Aikun_BS_OrbitalChild_SecurityFan</li>
+      <li>Aikun_BS_OrbitalChild_SootFace</li>
+      <li>Aikun_BS_OrbitalChild_BlackMarketChick</li>
+      <li>Aikun_BS_OrbitalChild_DartsAce</li>
+      <li>Aikun_BS_OrbitalChild_CouncilChild</li>
+      <li>Aikun_BS_OrbitalChild_HydroponicsHelper</li>
+      <li>Aikun_BS_OrbitalChild_Student</li>
+      <li>Aikun_BS_OrbitalChild_Prankster</li>
+      <li>Aikun_BS_OrbitalChild_JunkyardKid</li>
+    </fixedChildBackstories>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="AikunChildBase">
+    <defName>Aikun_StationChild</defName>
+    <label>Ikun ground station child</label>
+    <defaultFactionDef>Aikun_GroundStation</defaultFactionDef>
+    <backstoryFiltersOverride><li><categoriesChildhood><li>Aikun_Child_Station</li></categoriesChildhood></li></backstoryFiltersOverride>
+    <fixedChildBackstories>
+      <li>Aikun_BS_StationChild_PartsMaker</li>
+      <li>Aikun_BS_StationChild_Cook</li>
+      <li>Aikun_BS_StationChild_MedicApprentice</li>
+      <li>Aikun_BS_StationChild_Shaman</li>
+      <li>Aikun_BS_StationChild_CoalMiner</li>
+      <li>Aikun_BS_StationChild_Defender</li>
+      <li>Aikun_BS_StationChild_AccidentProne</li>
+      <li>Aikun_BS_StationChild_Gardener</li>
+    </fixedChildBackstories>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="AikunChildBase">
+    <defName>Aikun_WandererChild</defName>
+    <label>Ikun wanderer child</label>
+    <defaultFactionDef>Aikun_Wanderers</defaultFactionDef>
+    <backstoryFiltersOverride><li><categoriesChildhood><li>Aikun_Child_Wanderer</li></categoriesChildhood></li></backstoryFiltersOverride>
+    <fixedChildBackstories><li>Aikun_BS_WandererChild_PodFoundling</li></fixedChildBackstories>
+  </PawnKindDef>
+</Defs>
