@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>Aikun_PsychicDamage</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>psychic damage</label>
+    <description>Accumulated psychic pressure from Shu.</description>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <maxSeverity>300</maxSeverity>
+    <defaultLabelColor>(0.75, 0.35, 0.95)</defaultLabelColor>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>Aikun_PsychicDamageCooldown</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>psychic immunity</label>
+    <description>Temporarily immune to further Shu psychic damage.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200~1200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>Aikun_PsychicInjury</defName>
+    <hediffClass>Hediff_Injury</hediffClass>
+    <label>psychic injury</label>
+    <description>Injury caused by a Shu psychic burst.</description>
+    <isBad>true</isBad>
+    <everCurableByItem>true</everCurableByItem>
+    <tendable>false</tendable>
+    <injuryProps>
+      <canMerge>true</canMerge>
+      <painPerSeverity>0.01</painPerSeverity>
+      <bleedRate>0</bleedRate>
+    </injuryProps>
+  </HediffDef>
+</Defs>

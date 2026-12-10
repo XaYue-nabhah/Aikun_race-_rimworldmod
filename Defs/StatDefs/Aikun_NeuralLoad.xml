@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <StatDef>
+    <defName>Aikun_NeuralLoad</defName>
+    <label>neural load</label>
+    <description>Current neural load from installed, effective Aikun implants.</description>
+    <category>PawnHealth</category>
+    <workerClass>Aikun.StatWorker_NeuralLoad</workerClass>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxTwo</toStringStyle>
+    <formatString>{0} points</formatString>
+    <showOnPawns>true</showOnPawns>
+    <displayPriorityInCategory>36</displayPriorityInCategory>
+  </StatDef>
+  <StatDef>
+    <defName>Aikun_NeuralLoadCapacity</defName>
+    <label>neural load capacity</label>
+    <description>Maximum neural load available to this Aikun pawn.</description>
+    <category>PawnHealth</category>
+    <workerClass>Aikun.StatWorker_NeuralLoad</workerClass>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>FloatMaxTwo</toStringStyle>
+    <formatString>{0} points</formatString>
+    <showOnPawns>true</showOnPawns>
+    <displayPriorityInCategory>37</displayPriorityInCategory>
+  </StatDef>
+</Defs>

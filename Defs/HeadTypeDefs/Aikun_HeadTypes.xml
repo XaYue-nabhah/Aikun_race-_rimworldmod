@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HeadTypeDef ParentName="NarrowBase">
+    <defName>Aikun_headThin</defName>
+    <label>Ikun narrow head</label>
+    <graphicPath>Aikun_bodies/heads/HeadThin</graphicPath>
+    <gender>Female</gender>
+    <narrow>true</narrow>
+    <hairMeshSize>(1.5, 1.5)</hairMeshSize>
+    <randomChosen>true</randomChosen>
+  </HeadTypeDef>
+  <HeadTypeDef ParentName="AverageBase">
+    <defName>Aikun_headNomarl</defName>
+    <label>Ikun average head</label>
+    <graphicPath>Aikun_bodies/heads/Head</graphicPath>
+    <gender>Female</gender>
+    <narrow>false</narrow>
+    <hairMeshSize>(1.5, 1.5)</hairMeshSize>
+    <randomChosen>true</randomChosen>
+  </HeadTypeDef>
+  <HeadTypeDef ParentName="AverageBase">
+    <defName>Aikun_headFat</defName>
+    <label>Ikun wide head</label>
+    <graphicPath>Aikun_bodies/heads/HeadFat</graphicPath>
+    <gender>Female</gender>
+    <narrow>false</narrow>
+    <hairMeshSize>(1.5, 1.5)</hairMeshSize>
+    <randomChosen>true</randomChosen>
+  </HeadTypeDef>
+</Defs>

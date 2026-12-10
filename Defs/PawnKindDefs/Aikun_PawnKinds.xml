@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef Abstract="True" Name="AikunPawnKindBase">
+    <race>Aikun_Race</race>
+    <nameMaker>Aikun_NamerPerson</nameMaker>
+    <useFactionXenotypes MayRequire="Ludeon.RimWorld.Biotech">false</useFactionXenotypes>
+    <xenotypeSet>
+      <xenotypeChances>
+        <Aikun_Xenotype MayRequire="Ludeon.RimWorld.Biotech">1</Aikun_Xenotype>
+        <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0</Baseliner>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="AikunPawnKindBase">
+    <defName>Aikun_Colonist</defName>
+    <label>Ikun colonist</label>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>30</combatPower>
+    <minGenerationAge>18</minGenerationAge>
+    <!-- Core villager ranges required for humanlike pawn kinds in 1.7. -->
+    <initialWillRange>0~1</initialWillRange>
+    <initialResistanceRange>10~17</initialResistanceRange>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <apparelTags><li>IndustrialBasic</li></apparelTags>
+    <apparelMoney>350~600</apparelMoney>
+  </PawnKindDef>
+
+  <!-- Core OutlanderBase -->
+  <PawnKindDef Abstract="True" Name="AikunOutlanderBase" ParentName="AikunPawnKindBase">
+    <minGenerationAge>20</minGenerationAge>
+    <chemicalAddictionChance>0.05</chemicalAddictionChance>
+    <backstoryCryptosleepCommonality>0.05</backstoryCryptosleepCommonality>
+    <invNutrition>2.55</invNutrition>
+    <apparelTags><li>IndustrialBasic</li><li>IndustrialAdvanced</li></apparelTags>
+  </PawnKindDef>
+
+  <!-- Core Villager -->
+  <PawnKindDef Abstract="True" Name="AikunVillagerBase" ParentName="AikunOutlanderBase">
+    <combatPower>45</combatPower>
+    <itemQuality>Poor</itemQuality>
+    <isFighter>false</isFighter>
+    <gearHealthRange>0.2~2</gearHealthRange>
+    <weaponTags><li>Gun</li><li>MedievalMeleeBasic</li></weaponTags>
+    <weaponMoney>65~250</weaponMoney>
+    <apparelMoney>200~400</apparelMoney>
+    <apparelAllowHeadgearChance>0.4</apparelAllowHeadgearChance>
+    <techHediffsChance>0.06</techHediffsChance>
+    <techHediffsMoney>50~600</techHediffsMoney>
+    <techHediffsTags><li>Poor</li><li>Simple</li><li>ImplantEmpireCommon</li></techHediffsTags>
+    <initialWillRange>0~1</initialWillRange>
+    <initialResistanceRange>10~17</initialResistanceRange>
+  </PawnKindDef>
+
+  <!-- Core Town_Guard -->
+  <PawnKindDef Abstract="True" Name="AikunGuardBase" ParentName="AikunOutlanderBase">
+    <combatPower>60</combatPower>
+    <isFighter>true</isFighter>
+    <gearHealthRange>0.6~2</gearHealthRange>
+    <apparelTags><li>IndustrialMilitaryBasic</li><li>BeltDefensePop</li></apparelTags>
+    <apparelMoney>400~600</apparelMoney>
+    <apparelAllowHeadgearChance>0.4</apparelAllowHeadgearChance>
+    <weaponTags><li>Gun</li></weaponTags>
+    <weaponMoney>250~400</weaponMoney>
+    <techHediffsChance>0.04</techHediffsChance>
+    <techHediffsMoney>200~700</techHediffsMoney>
+    <techHediffsTags><li>Poor</li><li>Simple</li><li>ImplantEmpireCommon</li></techHediffsTags>
+    <initialWillRange>1~3</initialWillRange>
+    <initialResistanceRange>15~24</initialResistanceRange>
+  </PawnKindDef>
+
+  <!-- Core Mercenary_Gunner and Mercenary_Elite -->
+  <PawnKindDef Abstract="True" Name="AikunMercenaryBase" ParentName="AikunPawnKindBase">
+    <minGenerationAge>20</minGenerationAge>
+    <maxGenerationAge>65</maxGenerationAge>
+    <chemicalAddictionChance>0.1</chemicalAddictionChance>
+    <invNutrition>2.55</invNutrition>
+    <itemQuality>Normal</itemQuality>
+    <disallowedTraits><li>Brawler</li></disallowedTraits>
+    <inventoryOptions>
+      <skipChance>0.9</skipChance>
+      <subOptionsChooseOne><li><thingDef>MedicineIndustrial</thingDef><countRange>1</countRange></li></subOptionsChooseOne>
+    </inventoryOptions>
+  </PawnKindDef>
+
+  <PawnKindDef Abstract="True" Name="AikunGunnerBase" ParentName="AikunMercenaryBase">
+    <backstoryCryptosleepCommonality>0.08</backstoryCryptosleepCommonality>
+    <combatPower>85</combatPower>
+    <gearHealthRange>0.7~3.2</gearHealthRange>
+    <apparelTags><li>IndustrialBasic</li><li>IndustrialAdvanced</li><li>IndustrialMilitaryBasic</li><li>IndustrialMilitaryAdvanced</li><li>BeltDefensePop</li></apparelTags>
+    <apparelMoney>1000~1500</apparelMoney>
+    <apparelAllowHeadgearChance>0.5</apparelAllowHeadgearChance>
+    <weaponMoney>330~650</weaponMoney>
+    <weaponTags><li>Gun</li></weaponTags>
+    <combatEnhancingDrugsChance>0.05</combatEnhancingDrugsChance>
+    <combatEnhancingDrugsCount>0~2</combatEnhancingDrugsCount>
+    <biocodeWeaponChance>0.2</biocodeWeaponChance>
+    <techHediffsChance>0.15</techHediffsChance>
+    <techHediffsMoney>700~1200</techHediffsMoney>
+    <techHediffsTags><li>Simple</li><li>Advanced</li><li>ImplantEmpireCommon</li></techHediffsTags>
+    <initialWillRange>2~4</initialWillRange>
+    <initialResistanceRange>6~10</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef Abstract="True" Name="AikunEliteBase" ParentName="AikunMercenaryBase">
+    <maxGenerationAge>45</maxGenerationAge>
+    <backstoryCryptosleepCommonality>0.25</backstoryCryptosleepCommonality>
+    <combatPower>130</combatPower>
+    <gearHealthRange>1~1</gearHealthRange>
+    <apparelTags><li>IndustrialBasic</li><li>IndustrialAdvanced</li><li>IndustrialMilitaryBasic</li><li>IndustrialMilitaryAdvanced</li><li>SpacerMilitary</li><li>BeltDefensePop</li></apparelTags>
+    <apparelMoney>2500~3500</apparelMoney>
+    <apparelAllowHeadgearChance>0.9</apparelAllowHeadgearChance>
+    <weaponMoney>500~1400</weaponMoney>
+    <weaponTags><li>IndustrialGunAdvanced</li></weaponTags>
+    <combatEnhancingDrugsChance>0.8</combatEnhancingDrugsChance>
+    <combatEnhancingDrugsCount>1~2</combatEnhancingDrugsCount>
+    <biocodeWeaponChance>0.3</biocodeWeaponChance>
+    <techHediffsChance>0.35</techHediffsChance>
+    <techHediffsMoney>1000~2000</techHediffsMoney>
+    <techHediffsTags><li>Advanced</li><li>ImplantEmpireCommon</li></techHediffsTags>
+    <initialWillRange>3~5</initialWillRange>
+    <initialResistanceRange>1~4</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="AikunGuardBase">
+    <defName>Aikun_OrbitalSecurity</defName>
+    <label>Ikun security officer</label>
+    <defaultFactionDef>Aikun_OrbitalColony</defaultFactionDef>
+    <backstoryFiltersOverride><li>
+      <categoriesChildhood><li>Aikun_Child_Orbital</li></categoriesChildhood>
+      <categoriesAdulthood><li>Aikun_Adult_OrbitalSecurity</li></categoriesAdulthood>
+    </li></backstoryFiltersOverride>
+  </PawnKindDef>
+
+  <!-- Core Town_Trader -->
+  <PawnKindDef ParentName="AikunOutlanderBase">
+    <defName>Aikun_OrbitalResident</defName>
+    <label>Ikun satellite resident</label>
+    <defaultFactionDef>Aikun_OrbitalColony</defaultFactionDef>
+    <backstoryFiltersOverride><li>
+      <categoriesChildhood><li>Aikun_Child_Orbital</li></categoriesChildhood>
+      <categoriesAdulthood><li>Aikun_Adult_OrbitalResident</li></categoriesAdulthood>
+    </li></backstoryFiltersOverride>
+    <trader>true</trader>
+    <combatPower>45</combatPower>
+    <isFighter>false</isFighter>
+    <gearHealthRange>1~1</gearHealthRange>
+    <itemQuality>Normal</itemQuality>
+    <weaponTags><li>Gun</li></weaponTags>
+    <weaponMoney>200~200</weaponMoney>
+    <apparelMoney>400~600</apparelMoney>
+    <apparelTags><li>IndustrialMilitaryBasic</li><li>IndustrialMilitaryAdvanced</li><li>BeltDefensePop</li></apparelTags>
+    <apparelRequired><li>Apparel_BowlerHat</li></apparelRequired>
+    <techHediffsChance>0.15</techHediffsChance>
+    <techHediffsMoney>600~1500</techHediffsMoney>
+    <techHediffsTags><li>Poor</li><li>Simple</li><li>Advanced</li><li>ImplantEmpireCommon</li></techHediffsTags>
+    <initialWillRange>2~4</initialWillRange>
+    <initialResistanceRange>12~20</initialResistanceRange>
+  </PawnKindDef>
+
+  <!-- Core Town_Councilman -->
+  <PawnKindDef ParentName="AikunOutlanderBase">
+    <defName>Aikun_OrbitalCouncil</defName>
+    <label>Ikun council member</label>
+    <defaultFactionDef>Aikun_OrbitalColony</defaultFactionDef>
+    <backstoryFiltersOverride><li>
+      <categoriesChildhood><li>Aikun_Child_Orbital</li></categoriesChildhood>
+      <categoriesAdulthood><li>Aikun_Adult_OrbitalCouncil</li></categoriesAdulthood>
+    </li></backstoryFiltersOverride>
+    <combatPower>40</combatPower>
+    <isFighter>false</isFighter>
+    <gearHealthRange>1~1</gearHealthRange>
+    <itemQuality>Good</itemQuality>
+    <weaponTags><li>Gun</li></weaponTags>
+    <weaponMoney>200~200</weaponMoney>
+    <apparelMoney>700~1200</apparelMoney>
+    <apparelTags><li>IndustrialMilitaryBasic</li><li>BeltDefensePop</li></apparelTags>
+    <apparelRequired><li>Apparel_BowlerHat</li></apparelRequired>
+    <techHediffsChance>0.15</techHediffsChance>
+    <techHediffsMoney>600~1500</techHediffsMoney>
+    <techHediffsTags><li>Simple</li><li>Advanced</li><li>ImplantEmpireCommon</li></techHediffsTags>
+    <initialWillRange>3~5</initialWillRange>
+    <initialResistanceRange>7~11</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="AikunEliteBase">
+    <defName>Aikun_OrbitalElite</defName>
+    <label>Ikun satellite elite</label>
+    <defaultFactionDef>Aikun_OrbitalColony</defaultFactionDef>
+    <backstoryFiltersOverride><li>
+      <categoriesChildhood><li>Aikun_Child_Orbital</li></categoriesChildhood>
+      <categoriesAdulthood><li>Aikun_Adult_OrbitalElite</li></categoriesAdulthood>
+    </li></backstoryFiltersOverride>
+  </PawnKindDef>
+  <PawnKindDef ParentName="AikunGunnerBase">
+    <defName>Aikun_RepublicSoldier</defName>
+    <label>Ikun Republic soldier</label>
+    <defaultFactionDef>Aikun_OrbitalColony</defaultFactionDef>
+    <backstoryFiltersOverride><li>
+      <categoriesChildhood><li>Aikun_Child_Orbital</li></categoriesChildhood>
+      <categoriesAdulthood><li>Aikun_Adult_RepublicSoldier</li></categoriesAdulthood>
+    </li></backstoryFiltersOverride>
+  </PawnKindDef>
+  <PawnKindDef ParentName="AikunVillagerBase">
+    <defName>Aikun_StationMember</defName>
+    <label>Ikun ground station member</label>
+    <defaultFactionDef>Aikun_GroundStation</defaultFactionDef>
+    <trader>true</trader>
+    <backstoryFiltersOverride><li>
+      <categoriesChildhood><li>Aikun_Child_Station</li></categoriesChildhood>
+      <categoriesAdulthood><li>Aikun_Adult_StationCivilian</li></categoriesAdulthood>
+    </li></backstoryFiltersOverride>
+  </PawnKindDef>
+  <PawnKindDef ParentName="AikunGuardBase">
+    <defName>Aikun_StationSoldier</defName>
+    <label>Ikun ground soldier</label>
+    <defaultFactionDef>Aikun_GroundStation</defaultFactionDef>
+    <backstoryFiltersOverride><li>
+      <categoriesChildhood><li>Aikun_Child_Station</li></categoriesChildhood>
+      <categoriesAdulthood><li>Aikun_Adult_StationGuard</li></categoriesAdulthood>
+    </li></backstoryFiltersOverride>
+  </PawnKindDef>
+  <PawnKindDef ParentName="AikunGunnerBase">
+    <defName>Aikun_WandererMember</defName>
+    <label>Ikun wanderer</label>
+    <defaultFactionDef>Aikun_Wanderers</defaultFactionDef>
+    <trader>true</trader>
+    <backstoryFiltersOverride><li>
+      <categoriesChildhood><li>Aikun_Child_Wanderer</li></categoriesChildhood>
+      <categoriesAdulthood><li>Aikun_Adult_Wanderer</li></categoriesAdulthood>
+    </li></backstoryFiltersOverride>
+  </PawnKindDef>
+  <PawnKindDef ParentName="AikunEliteBase">
+    <defName>Aikun_WandererElite</defName>
+    <label>Ikun elite wanderer</label>
+    <defaultFactionDef>Aikun_Wanderers</defaultFactionDef>
+    <backstoryFiltersOverride><li>
+      <categoriesChildhood><li>Aikun_Child_Wanderer</li></categoriesChildhood>
+      <categoriesAdulthood><li>Aikun_Adult_WandererElite</li></categoriesAdulthood>
+    </li></backstoryFiltersOverride>
+  </PawnKindDef>
+</Defs>

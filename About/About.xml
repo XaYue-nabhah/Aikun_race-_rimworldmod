@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>IkunRace | 艾昆族</name>
+    <author>OC Project</author>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <packageId>oc.ikunrace</packageId>
+    <modDependencies>
+        <li>
+            <packageId>erdelf.HumanoidAlienRaces</packageId>
+            <displayName>Humanoid Alien Races</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=839005762</steamWorkshopUrl>
+            <downloadUrl>https://github.com/RimWorld-zh/Humanoid-Alien-Races/releases</downloadUrl>
+        </li>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>erdelf.HumanoidAlienRaces</li>
+    </loadAfter>
+    <description>
+[h1][b]IkunRace | 艾昆族[/b][/h1]
+
+[b]Summary[/b]
+A RimWorld 1.7 HAR race framework for the ancient Ikun, themed around chicken/plumage traits: ear tufts, partial plumage and a tail-feather body part. Includes three factions and the Lizhi resource, displayed as a selected-pawn gizmo bar, with mastery-based Ming and Shu omens.
+
+[b]Current scope[/b]
+Includes 74 XML backstories and three NPC factions with separate raid and caravan rosters. The orbital colony has no surface settlement and shares player relations with its ground stations. NPC children require Biotech; adult backgrounds and factions do not. This update removes the previous NPC pawn kinds: start a new game or back up your save before upgrading. No playable orbital map or space logistics are included.
+
+[h1][b]艾昆族[/b][/h1]
+
+[b]简介[/b]
+面向 RimWorld 1.7 与 Humanoid Alien Races 的艾昆族制作框架。以鸡/家禽主题呈现耳羽、局部覆羽与尾羽，并加入三个派系、独立显示于所选 Pawn 命令栏的黎质条，以及按熟练度成长的权洺和恕凪征兆。
+
+[b]当前范围[/b]
+包含 74 条 XML 背景故事。三个 NPC 派系分别使用自己的袭击与商队名单；殖民卫星没有地表据点，与地面站共享对玩家的外交关系。儿童 NPC 需要 Biotech，成年背景和派系不需要 DLC。本次已移除旧版 NPC PawnKind，建议新开档；升级前请备份存档。不包含可访问的轨道地图或太空物流。
+    </description>
+</ModMetaData>

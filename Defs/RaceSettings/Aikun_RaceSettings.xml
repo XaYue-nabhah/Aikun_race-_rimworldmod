@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AlienRace.RaceSettings>
+    <defName>Aikun_RaceSettings</defName>
+    <pawnKindSettings>
+      <startingColonists>
+        <li>
+          <factionDefs>
+            <li>PlayerColony</li>
+            <li>PlayerTribe</li>
+          </factionDefs>
+          <pawnKindEntries>
+            <li>
+              <chance>100</chance>
+              <kindDefs><li>Aikun_Colonist</li></kindDefs>
+            </li>
+          </pawnKindEntries>
+        </li>
+      </startingColonists>
+    </pawnKindSettings>
+  </AlienRace.RaceSettings>
+</Defs>

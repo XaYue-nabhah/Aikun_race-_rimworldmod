@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BackstoryDef>
+    <defName>Aikun_BS_OtherAdult_RepublicAgent</defName>
+    <slot>Adulthood</slot>
+    <title>Ikun Republic agent</title>
+    <titleShort>Agent</titleShort>
+    <description>The Republic sent [PAWN_nameDef] directly to the colony satellite to deal with anyone who defies its will.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_OrbitalElite</li>
+      <li>Aikun_Adult_RepublicSoldier</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Melee>18</Melee>
+      <Shooting>20</Shooting>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_OtherAdult_FighterPilot</defName>
+    <slot>Adulthood</slot>
+    <title>Ikun fighter pilot</title>
+    <titleShort>Pilot</titleShort>
+    <description>[PAWN_nameDef] serves in the Republic Navy. She's flown through space battles large and small, and she still loves the feeling of being up in the sky.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_OrbitalElite</li>
+      <li>Aikun_Adult_RepublicSoldier</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Shooting>20</Shooting>
+      <Social>-10</Social>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_OtherAdult_RepublicResearcher</defName>
+    <slot>Adulthood</slot>
+    <title>Ikun Republic researcher</title>
+    <titleShort>Researcher</titleShort>
+    <description>[PAWN_nameDef] came to the colony satellite to conduct research. Thank goodness nobody here understands her work well enough to tell her how to do it.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_OrbitalElite</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Intellectual>20</Intellectual>
+      <Social>-15</Social>
+      <Medicine>8</Medicine>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_OtherAdult_SatelliteGuard</defName>
+    <slot>Adulthood</slot>
+    <title>Ikun satellite guard</title>
+    <titleShort>Guard</titleShort>
+    <description>[PAWN_nameDef] joined the satellite defense force. Her job is to deal with anyone who threatens the satellite or has designs on the ground station.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_OrbitalElite</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Shooting>12</Shooting>
+      <Melee>12</Melee>
+      <Intellectual>-10</Intellectual>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_OtherAdult_SatelliteSharpshooter</defName>
+    <slot>Adulthood</slot>
+    <title>Ikun satellite sharpshooter</title>
+    <titleShort>Sharpshooter</titleShort>
+    <description>[PAWN_nameDef] never misses a shot. If you ever meet her on the battlefield, pray she hasn't set her sights on you.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_OrbitalElite</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Shooting>20</Shooting>
+      <Melee>-10</Melee>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_OtherAdult_SatelliteBerserker</defName>
+    <slot>Adulthood</slot>
+    <title>Ikun satellite berserker</title>
+    <titleShort>Berserker</titleShort>
+    <description>[PAWN_nameDef] enjoys the feel of a blade cutting through flesh. She joined the satellite defense force just so she could do it legally.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_OrbitalElite</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Melee>20</Melee>
+      <Shooting>-10</Shooting>
+    </skillGains>
+  </BackstoryDef>
+</Defs>

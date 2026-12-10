@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 尾羽部位定义 -->
+  <BodyPartDef>
+    <defName>Aikun_TailFeathers</defName>
+    <label>tail feathers</label>
+    <hitPoints>10</hitPoints>
+    <bleedRate>0.25</bleedRate>
+    <permanentInjuryChanceFactor>0.5</permanentInjuryChanceFactor>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <beautyRelated>false</beautyRelated>
+    <delicate>false</delicate>
+    <pawnGeneratorCanAmputate>true</pawnGeneratorCanAmputate>
+    <canSuggestAmputation>true</canSuggestAmputation>
+  </BodyPartDef>
+  <!--耳羽-->
+  <BodyPartDef>
+    <defName>Aikun_EarFeathers</defName>
+    <label>ear feathers</label>
+    <hitPoints>10</hitPoints>
+    <bleedRate>0.25</bleedRate>
+    <permanentInjuryChanceFactor>0.5</permanentInjuryChanceFactor>
+    <skinCovered>false</skinCovered>
+    <solid>false</solid>
+    <beautyRelated>false</beautyRelated>
+    <delicate>false</delicate>
+    <pawnGeneratorCanAmputate>true</pawnGeneratorCanAmputate>
+    <canSuggestAmputation>true</canSuggestAmputation>
+  </BodyPartDef>
+</Defs>

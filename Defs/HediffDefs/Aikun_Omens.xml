@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef Name="Aikun_OmenStatusBase" Abstract="True">
+    <hediffClass>Aikun.Hediff_OmenStatus</hediffClass>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <initialSeverity>0.01</initialSeverity>
+    <minSeverity>0.01</minSeverity>
+    <maxSeverity>1</maxSeverity>
+  </HediffDef>
+  <HediffDef ParentName="Aikun_OmenStatusBase">
+    <defName>Aikun_OmenMing</defName>
+    <label>Ming omen</label>
+    <description>Ming passively reduces incoming damage. Activating it consumes Lizhi to add sharp, blunt and heat armor.</description>
+  </HediffDef>
+  <HediffDef ParentName="Aikun_OmenStatusBase">
+    <defName>Aikun_OmenShu</defName>
+    <label>Shu omen</label>
+    <description>Shu passively improves combat stats. While active, valid hits spend Lizhi to build psychic pressure on the target.</description>
+  </HediffDef>
+</Defs>

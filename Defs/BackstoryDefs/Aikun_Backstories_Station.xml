@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationChild_PartsMaker</defName>
+    <slot>Childhood</slot>
+    <title>Ground station chick</title>
+    <titleShort>Parts maker</titleShort>
+    <description>[PAWN_nameDef] has never seen the colony satellite. All she knows of it comes from scraps of conversation among the adults. “There must be so many basketballs up there,” she thinks. Perhaps she'll never see it for herself. She's just a chick making parts at a ground station.</description>
+    <spawnCategories><li>Aikun_Child_Station</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Crafting>6</Crafting><Intellectual>1</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationChild_Cook</defName>
+    <slot>Childhood</slot>
+    <title>Ground station kitchen chick</title>
+    <titleShort>Young cook</titleShort>
+    <description>[PAWN_nameDef] loves cooking all the strange things she finds down on the surface. Cooking is her whole world.</description>
+    <spawnCategories><li>Aikun_Child_Station</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Cooking>6</Cooking><Plants>2</Plants></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationChild_MedicApprentice</defName>
+    <slot>Childhood</slot>
+    <title>Ground station medical apprentice</title>
+    <titleShort>Young medic</titleShort>
+    <description>[PAWN_nameDef] has been learning medicine at the adults' side since she was little. Young as she is, she already feels it's her duty to tend the wounded and save lives.</description>
+    <spawnCategories><li>Aikun_Child_Station</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Medicine>3</Medicine><Intellectual>2</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationChild_Shaman</defName>
+    <slot>Childhood</slot>
+    <title>Ground station shaman chick</title>
+    <titleShort>Little shaman</titleShort>
+    <description>For some reason, [PAWN_nameDef] always wants to be with the animals down on the surface. The adults are starting to wonder if she can still hold a conversation.</description>
+    <spawnCategories><li>Aikun_Child_Station</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Animals>8</Animals><Social>-6</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationChild_CoalMiner</defName>
+    <slot>Childhood</slot>
+    <title>Little Sootface</title>
+    <titleShort>Sootface</titleShort>
+    <description>[PAWN_nameDef] spends so much time working down the coal mine that her face is always black with dust. The other children call her “Little Sootface.”</description>
+    <spawnCategories><li>Aikun_Child_Station</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Mining>6</Mining><Social>-2</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationChild_Defender</defName>
+    <slot>Childhood</slot>
+    <title>Young ground station defender</title>
+    <titleShort>Little guard</titleShort>
+    <description>Every time [PAWN_nameDef] sees the adults drive off invaders, her heart races. She wants to be the hero who saves the station!</description>
+    <spawnCategories><li>Aikun_Child_Station</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Melee>4</Melee><Shooting>4</Shooting></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationChild_AccidentProne</defName>
+    <slot>Childhood</slot>
+    <title>Accident-prone station chick</title>
+    <titleShort>Walking bruise</titleShort>
+    <description>[PAWN_nameDef] always manages to get hurt from head to toe. The adults are at their wits' end. “Maybe we should just wrap [PAWN_nameDef] in bandages,” they think.</description>
+    <spawnCategories><li>Aikun_Child_Station</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Medicine>6</Medicine></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationChild_Gardener</defName>
+    <slot>Childhood</slot>
+    <title>Ground station gardening chick</title>
+    <titleShort>Young gardener</titleShort>
+    <description>Plants have always been [PAWN_nameDef]'s best friends, you know. No one else even comes close.</description>
+    <spawnCategories><li>Aikun_Child_Station</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Plants>6</Plants><Social>-6</Social></skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_Laborer</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station laborer</title>
+    <titleShort>Laborer</titleShort>
+    <description>[PAWN_nameDef] has worked at the ground station for years. The pay is great, she has to admit, but the work wears her out. Sometimes she misses her friends up on the satellite.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_Wanderer</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Mining>10</Mining><Crafting>4</Crafting><Social>-4</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_Farmer</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station farmer</title>
+    <titleShort>Farmer</titleShort>
+    <description>[PAWN_nameDef] already knew how to grow just about anything on the satellite. She came down to the surface for the challenge of growing plants she'd never seen before.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_Wanderer</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Plants>12</Plants></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_Chef</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station chef</title>
+    <titleShort>Chef</titleShort>
+    <description>[PAWN_nameDef] used to cook at a little restaurant on the colony satellite. Her boss was such a cheapskate that she left for the surface. At least the people down here actually have money.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_Wanderer</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Cooking>12</Cooking></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_Doctor</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station doctor</title>
+    <titleShort>Doctor</titleShort>
+    <description>[PAWN_nameDef] lives by a simple rule. The more patients you kill, the better a doctor you become. Given how good she is these days, just imagine how many patients she's killed.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_Wanderer</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Medicine>16</Medicine><Melee>4</Melee><Intellectual>-8</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_Believer</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station devotee</title>
+    <titleShort>Devotee</titleShort>
+    <description>[PAWN_nameDef] never lost faith in her spiritual leader. “At the height of glory come the false admirers. At dusk you see who truly believes.”</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_Wanderer</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Artistic>10</Artistic><Social>-2</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_MillOwner</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station textile mill owner</title>
+    <titleShort>Mill owner</titleShort>
+    <description>[PAWN_nameDef] runs a factory down on the surface that makes overalls. A pity she doesn't make basketballs.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Crafting>8</Crafting><Artistic>8</Artistic></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_BasketballAce</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station basketball ace</title>
+    <titleShort>Basketball ace</titleShort>
+    <description>[PAWN_nameDef] excels at basketball, especially when she's dribbling on a fast break. Everyone who's seen her play says the same thing. She's just too beautiful.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_Wanderer</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Artistic>8</Artistic><Melee>8</Melee></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_SecurityOfficer</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station security officer</title>
+    <titleShort>Station officer</titleShort>
+    <description>[PAWN_nameDef] was doing just fine on the satellite until she got on the wrong side of a council member by mistake. That got her posted to the surface. On the bright side, she got a raise.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_OrbitalSecurity</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Melee>8</Melee><Shooting>8</Shooting><Social>-6</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_Inspector</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station security inspector</title>
+    <titleShort>Inspector</titleShort>
+    <description>What [PAWN_nameDef] was making on the satellite was no longer enough for her, so she set her sights on the surface. There's more contraband down here, which means she can charge a small fortune in protection money.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_OrbitalSecurity</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Social>6</Social><Intellectual>6</Intellectual><Melee>4</Melee></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_Soldier</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station soldier</title>
+    <titleShort>Soldier</titleShort>
+    <description>The rim is hardly a utopia. Wars and skirmishes are common. [PAWN_nameDef] enlisted in the station's army without hesitation to protect her family and friends.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_StationGuard</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>12</Shooting><Medicine>3</Medicine></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_Supervisor</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station supervisor</title>
+    <titleShort>Supervisor</titleShort>
+    <description>[PAWN_nameDef] is in charge of everything at the ground station, right down to the smallest details. “In charge” is about all anyone can say for sure. Nobody knows how she actually runs the place.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_OrbitalCouncil</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Social>16</Social><Intellectual>4</Intellectual><Shooting>-4</Shooting><Melee>-4</Melee><Cooking>-4</Cooking><Plants>-4</Plants></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_AssaultTrooper</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station assault trooper</title>
+    <titleShort>Assault trooper</titleShort>
+    <description>Sometimes breaking through an enemy line means giving your life. Every assault trooper goes in prepared to die, and [PAWN_nameDef] is no exception.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_StationGuard</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>16</Shooting><Medicine>-4</Medicine></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_CombatMedic</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station combat medic</title>
+    <titleShort>Combat medic</titleShort>
+    <description>[PAWN_nameDef] had seen too much bloodshed and too many lives lost. She enlisted in the army and began her service as a combat medic.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_StationGuard</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>8</Shooting><Medicine>8</Medicine></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_StationAdult_Spy</defName>
+    <slot>Adulthood</slot>
+    <title>Ground station spy</title>
+    <titleShort>Spy</titleShort>
+    <description>[PAWN_nameDef] is a wanderer who infiltrated the ground station to steal industrial production records and operational intelligence. In practice she hasn't done a thing. Collecting two paychecks for doing nothing suits her just fine.</description>
+    <spawnCategories><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_Wanderer</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Intellectual>8</Intellectual><Social>4</Social><Crafting>4</Crafting></skillGains>
+  </BackstoryDef>
+</Defs>

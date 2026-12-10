@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef Name="Aikun_NeuralOverloadBase" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <tendable>false</tendable>
+    <everCurableByItem>false</everCurableByItem>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>30000~30000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="Aikun_NeuralOverloadBase">
+    <defName>Aikun_NeuralResponseDelay</defName>
+    <label>neural response delay</label>
+    <description>Neural overload delays hand movements. Manipulation is capped at 50% and work speed falls to one fifth of normal.</description>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <setMax>0.50</setMax>
+          </li>
+        </capMods>
+        <statFactors>
+          <WorkSpeedGlobal>0.20</WorkSpeedGlobal>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="Aikun_NeuralOverloadBase">
+    <defName>Aikun_NeuralCognitionCollapse</defName>
+    <label>cognitive collapse</label>
+    <description>Neural overload disrupts thought. Consciousness is capped at 75% and learning stops until the overload effect wears off.</description>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.75</setMax>
+          </li>
+        </capMods>
+        <statFactors>
+          <GlobalLearningFactor>0</GlobalLearningFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="Aikun_NeuralOverloadBase">
+    <defName>Aikun_NeuralCombatImpairment</defName>
+    <label>combat impairment</label>
+    <description>Neural overload impairs combat reflexes. Melee damage, dodge chance and hit chance fall to one quarter of normal. Aiming and recovery between shots take twice as long.</description>
+    <stages>
+      <li>
+        <statFactors>
+          <MeleeDamageFactor>0.25</MeleeDamageFactor>
+          <MeleeDodgeChance>0.25</MeleeDodgeChance>
+          <MeleeHitChance>0.25</MeleeHitChance>
+          <RangedCooldownFactor>2.00</RangedCooldownFactor>
+          <AimingDelayFactor>2.00</AimingDelayFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

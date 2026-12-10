@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FactionDef Name="AikunNpcFactionBase" ParentName="OutlanderFactionBase" Abstract="True">
+    <humanlikeFaction>true</humanlikeFaction>
+    <hidden>false</hidden>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <Aikun_Xenotype MayRequire="Ludeon.RimWorld.Biotech">1</Aikun_Xenotype>
+      </xenotypeChances>
+    </xenotypeSet>
+    <!-- Every combat kind is adult. Do not select a Biotech child-only raid with an empty roster. -->
+    <disallowedRaidAgeRestrictions><li MayRequire="Ludeon.RimWorld.Biotech">Children</li></disallowedRaidAgeRestrictions>
+    <caravanTraderKinds Inherit="False">
+      <li>Caravan_Outlander_BulkGoods</li>
+    </caravanTraderKinds>
+    <!-- The points budget still limits each purchase at the low end. -->
+    <maxPawnCostPerTotalPointsCurve Inherit="False">
+      <points>
+        <li>(0, 100)</li>
+        <li>(700, 100)</li>
+        <li>(1300, 150)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+  </FactionDef>
+
+  <FactionDef ParentName="AikunNpcFactionBase">
+    <defName>Aikun_OrbitalColony</defName>
+    <label>Ikun orbital colony</label>
+    <description>Families aboard the colony satellite tend hydroponic farms and run workshops and shops. The council governs the colony, while its security department patrols the decks and inspects cargo bound for the ground stations.</description>
+    <pawnSingular>orbital colonist</pawnSingular>
+    <pawnsPlural>orbital colonists</pawnsPlural>
+    <leaderTitle>council speaker</leaderTitle>
+    <listOrderPriority>35</listOrderPriority>
+    <!-- Skipping the initial surface settlement requires the satellite world-generation hook. -->
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <canSiege>false</canSiege>
+    <colorSpectrum>
+      <li>(0.65, 0.70, 0.80)</li>
+      <li>(0.75, 0.80, 0.90)</li>
+    </colorSpectrum>
+    <basicMemberKind>Aikun_OrbitalResident</basicMemberKind>
+    <fixedLeaderKinds Inherit="False"><li>Aikun_OrbitalCouncil</li></fixedLeaderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <Aikun_OrbitalSecurity>10</Aikun_OrbitalSecurity>
+          <Aikun_OrbitalElite>2</Aikun_OrbitalElite>
+          <Aikun_RepublicSoldier>4</Aikun_RepublicSoldier>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <Aikun_OrbitalResident>12</Aikun_OrbitalResident>
+          <Aikun_OrbitalChild MayRequire="Ludeon.RimWorld.Biotech">3</Aikun_OrbitalChild>
+          <Aikun_OrbitalSecurity>3</Aikun_OrbitalSecurity>
+          <Aikun_OrbitalCouncil>1</Aikun_OrbitalCouncil>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders><Aikun_OrbitalResident>1</Aikun_OrbitalResident></traders>
+        <!-- The caravan companion hook generates children as noncombatants. -->
+        <guards><Aikun_OrbitalResident>1</Aikun_OrbitalResident></guards>
+        <carriers><Muffalo>6</Muffalo><Dromedary>5</Dromedary><Alpaca>2</Alpaca><Elephant>1</Elephant></carriers>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+
+  <FactionDef ParentName="AikunNpcFactionBase">
+    <defName>Aikun_GroundStation</defName>
+    <label>Ikun ground station</label>
+    <description>The satellite relies on its ground stations for food, ore and manufactured parts. Farmers and machinists work alongside military crews who guard the stations and their shipments.</description>
+    <pawnSingular>station member</pawnSingular>
+    <pawnsPlural>station members</pawnsPlural>
+    <leaderTitle>station chief</leaderTitle>
+    <listOrderPriority>36</listOrderPriority>
+    <settlementGenerationWeight>0.5</settlementGenerationWeight>
+    <colorSpectrum>
+      <li>(0.45, 0.55, 0.65)</li>
+      <li>(0.55, 0.65, 0.75)</li>
+    </colorSpectrum>
+    <basicMemberKind>Aikun_StationMember</basicMemberKind>
+    <fixedLeaderKinds Inherit="False"><li>Aikun_StationMember</li></fixedLeaderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <Aikun_StationMember>5</Aikun_StationMember>
+          <Aikun_StationSoldier>10</Aikun_StationSoldier>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <Aikun_StationMember>12</Aikun_StationMember>
+          <Aikun_StationChild MayRequire="Ludeon.RimWorld.Biotech">3</Aikun_StationChild>
+          <Aikun_StationSoldier>3</Aikun_StationSoldier>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <Aikun_StationMember>12</Aikun_StationMember>
+          <Aikun_StationChild MayRequire="Ludeon.RimWorld.Biotech">3</Aikun_StationChild>
+          <Aikun_StationSoldier>5</Aikun_StationSoldier>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders><Aikun_StationMember>1</Aikun_StationMember></traders>
+        <guards><Aikun_StationMember>1</Aikun_StationMember></guards>
+        <carriers><Muffalo>6</Muffalo><Dromedary>5</Dromedary><Alpaca>2</Alpaca><Elephant>1</Elephant></carriers>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+
+  <FactionDef ParentName="AikunNpcFactionBase">
+    <defName>Aikun_Wanderers</defName>
+    <label>Ikun wanderer bands</label>
+    <description>Exiles and runaways from the satellite and its ground stations have built camps of their own. Scavengers supply their workshops, traveling performers visit the camps, and veterans defend the people who took them in.</description>
+    <pawnSingular>Ikun wanderer</pawnSingular>
+    <pawnsPlural>Ikun wanderers</pawnsPlural>
+    <leaderTitle>band leader</leaderTitle>
+    <listOrderPriority>37</listOrderPriority>
+    <settlementGenerationWeight>0.3</settlementGenerationWeight>
+    <canSiege>false</canSiege>
+    <colorSpectrum>
+      <li>(0.60, 0.50, 0.40)</li>
+      <li>(0.70, 0.60, 0.50)</li>
+    </colorSpectrum>
+    <basicMemberKind>Aikun_WandererMember</basicMemberKind>
+    <fixedLeaderKinds Inherit="False"><li>Aikun_WandererElite</li></fixedLeaderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <Aikun_WandererMember>10</Aikun_WandererMember>
+          <Aikun_WandererElite>3</Aikun_WandererElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <Aikun_WandererMember>12</Aikun_WandererMember>
+          <Aikun_WandererChild MayRequire="Ludeon.RimWorld.Biotech">3</Aikun_WandererChild>
+          <Aikun_WandererElite>2</Aikun_WandererElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <Aikun_WandererMember>12</Aikun_WandererMember>
+          <Aikun_WandererChild MayRequire="Ludeon.RimWorld.Biotech">3</Aikun_WandererChild>
+          <Aikun_WandererElite>3</Aikun_WandererElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders><Aikun_WandererMember>1</Aikun_WandererMember></traders>
+        <guards><Aikun_WandererMember>1</Aikun_WandererMember></guards>
+        <carriers><Muffalo>6</Muffalo><Dromedary>5</Dromedary><Alpaca>2</Alpaca><Elephant>1</Elephant></carriers>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+</Defs>

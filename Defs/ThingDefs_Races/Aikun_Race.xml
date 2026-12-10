@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AlienRace.ThingDef_AlienRace ParentName="BasePawn">
+    <defName>Aikun_Race</defName>
+    <label>Ikun</label>
+    <description>A humanoid species with colorful feather adornments. The Ikun possess tail feathers that enhance mobility and can channel internal energy (Lizhi) through trained abilities.</description>
+    <alienRace>
+      <generalSettings>
+        <minAgeForAdulthood>19</minAgeForAdulthood>
+        <immuneToXenophobia>false</immuneToXenophobia>
+        <immuneToAge>true</immuneToAge>
+        <humanRecipeImport>true</humanRecipeImport>
+        <maxDamageForSocialfight>1</maxDamageForSocialfight>
+        <growthAges MayRequire="Ludeon.RimWorld.Biotech">
+          <li>7</li>
+          <li>10</li>
+          <li>13</li>
+        </growthAges>
+        <alienPartGenerator>
+          <!-- Match the PNGs' pixels per world unit in both map and portrait. -->
+          <customDrawSize>(1, 1)</customDrawSize>
+          <customHeadDrawSize>(1, 1)</customHeadDrawSize>
+          <customPortraitDrawSize>(1, 1)</customPortraitDrawSize>
+          <customPortraitHeadDrawSize>(1, 1)</customPortraitHeadDrawSize>
+          <!-- Corrections for the Female body anchor, from _位移对照表.json at 1.5 / 512 units per pixel. -->
+          <headOffsetDirectional>
+            <south><bodyTypes><Female>(-0.005859, 0.117031)</Female></bodyTypes></south>
+            <east><bodyTypes><Female>(0.078711, 0.081875)</Female></bodyTypes></east>
+            <west><bodyTypes><Female>(-0.078711, 0.081875)</Female></bodyTypes></west>
+            <north><bodyTypes><Female>(-0.005859, 0.122891)</Female></bodyTypes></north>
+          </headOffsetDirectional>
+          <!-- Male head types are excluded: Ikun pawns are generated as female only. -->
+          <headTypes>
+            <li>Aikun_headThin</li>
+            <li>Aikun_headNomarl</li>
+            <li>Aikun_headFat</li>
+          </headTypes>
+          <bodyTypes>
+            <li>Female</li>
+            <li MayRequire="Ludeon.RimWorld.Biotech">Baby</li>
+            <li MayRequire="Ludeon.RimWorld.Biotech">Child</li>
+          </bodyTypes>
+          <bodyAddons>
+            <li>
+              <path>Aikun_bodies/Tails/Tail</path>
+              <inFrontOfBody>false</inFrontOfBody>
+              <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+              <colorChannel>base</colorChannel>
+              <useSkipFlags><li>Body</li></useSkipFlags>
+              <conditions>
+                <BodyType>Female</BodyType>
+                <BodyPart><bodyPart>Aikun_TailFeathers</bodyPart></BodyPart>
+                <Posture>
+                  <drawnStanding>true</drawnStanding>
+                  <drawnLaying>true</drawnLaying>
+                  <drawnInBed>true</drawnInBed>
+                </Posture>
+              </conditions>
+              <offsets>
+                <north>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                  <layerOffset>-0.282</layerOffset>
+                </north>
+                <south>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                </south>
+                <east>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                </east>
+                <west>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                </west>
+              </offsets>
+            </li>
+            <li>
+              <path>Aikun_bodies/EarFeathers/EarFeathers</path>
+              <alignWithHead>true</alignWithHead>
+              <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+              <colorChannel>base</colorChannel>
+              <allowColorOverride>true</allowColorOverride>
+              <inFrontOfBody>true</inFrontOfBody>
+              <layerInvert>false</layerInvert>
+              <useSkipFlags><li>Head</li><li>Hair</li></useSkipFlags>
+              <conditions>
+                <BodyPart>
+                  <bodyPart>Aikun_EarFeathers</bodyPart>
+                  <bodyPartLabel>ear feathers</bodyPartLabel>
+                </BodyPart>
+                <Posture>
+                  <drawnStanding>true</drawnStanding>
+                  <drawnLaying>true</drawnLaying>
+                  <drawnInBed>true</drawnInBed>
+                </Posture>
+              </conditions>
+              <offsets>
+                <north>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                  <layerOffset>-0.282</layerOffset>
+                </north>
+                <south>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                </south>
+                <east>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                </east>
+                <west>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                </west>
+              </offsets>
+            </li>
+            <li>
+              <path>Aikun_bodies/HairFront/HairFront</path>
+              <alignWithHead>true</alignWithHead>
+              <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+              <drawSize>(2, 2)</drawSize>
+              <colorChannel>base</colorChannel>
+              <inFrontOfBody>true</inFrontOfBody>
+              <layerInvert>false</layerInvert>
+              <useSkipFlags><li>Head</li><li>Hair</li></useSkipFlags>
+              <conditions><BodyType>Female</BodyType><RotStage>Fresh, Rotting</RotStage></conditions>
+              <!-- 1024 direct-paste artwork: double mesh size, then adjust against head canvas. -->
+              <offsets>
+                <south><offset>(-0.002930, 0.002930)</offset><layerOffset>-0.278</layerOffset></south>
+                <east><offset>(0, -0.014648)</offset><layerOffset>-0.278</layerOffset></east>
+                <north><offset>(-0.002930, -0.002930)</offset><layerOffset>-0.280</layerOffset></north>
+              </offsets>
+            </li>
+            <li>
+              <path>Aikun_bodies/HairBack/HairBack</path>
+              <alignWithHead>true</alignWithHead>
+              <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+              <drawSize>(2, 2)</drawSize>
+              <colorChannel>base</colorChannel>
+              <layerInvert>false</layerInvert>
+              <useSkipFlags><li>Head</li><li>Hair</li></useSkipFlags>
+              <conditions><BodyType>Female</BodyType><RotStage>Fresh, Rotting</RotStage></conditions>
+              <offsets>
+                <south><offset>(0, -0.002930)</offset><layerOffset>-0.297</layerOffset></south>
+                <east><offset>(-0.099609, -0.055664)</offset><layerOffset>-0.279</layerOffset></east>
+                <north><offset>(-0.002930, -0.131836)</offset><layerOffset>-0.279</layerOffset></north>
+              </offsets>
+            </li>
+            <li>
+              <path>Aikun_bodies/eyes/Eyes</path>
+              <alignWithHead>true</alignWithHead>
+              <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+              <colorChannel>base</colorChannel>
+              <inFrontOfBody>true</inFrontOfBody>
+              <layerInvert>false</layerInvert>
+              <useSkipFlags><li>Head</li><li>Eyes</li></useSkipFlags>
+              <conditions><BodyType>Female</BodyType><RotStage>Fresh, Rotting</RotStage></conditions>
+              <!-- HAR mirrors the addon X offset for east; west inherits east's XML values. -->
+              <offsets>
+                <south><offset>(-0.002930, -0.131836)</offset><layerOffset>-0.279</layerOffset></south>
+                <east><offset>(-0.099609, -0.055664)</offset><layerOffset>-0.279</layerOffset></east>
+                <north><offset>(-0.002930, -0.131836)</offset><layerOffset>0</layerOffset></north>
+              </offsets>
+            </li>
+            <li>
+              <!-- This white-with-alpha artwork is a separate color layer, not an RGB shader mask. -->
+              <path>Aikun_bodies/EarFeathers/EarFeathersMask</path>
+              <alignWithHead>true</alignWithHead>
+              <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+              <colorChannel>base</colorChannel>
+              <allowColorOverride>true</allowColorOverride>
+              <inFrontOfBody>true</inFrontOfBody>
+              <layerInvert>false</layerInvert>
+              <useSkipFlags><li>Head</li><li>Hair</li></useSkipFlags>
+              <conditions>
+                <BodyPart>
+                  <bodyPart>Aikun_EarFeathers</bodyPart>
+                  <bodyPartLabel>ear feathers</bodyPartLabel>
+                </BodyPart>
+                <Posture>
+                  <drawnStanding>true</drawnStanding>
+                  <drawnLaying>true</drawnLaying>
+                  <drawnInBed>true</drawnInBed>
+                </Posture>
+              </conditions>
+              <offsets>
+                <north>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                  <layerOffset>-0.282</layerOffset>
+                </north>
+                <south>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                </south>
+                <east>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                </east>
+                <west>
+                  <bodyTypes>
+                    <Female>(0,0)</Female>
+                    <Baby MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Baby>
+                    <Child MayRequire="Ludeon.RimWorld.Biotech">(0,0)</Child>
+                  </bodyTypes>
+                </west>
+              </offsets>
+            </li>
+          </bodyAddons>
+        </alienPartGenerator>
+      </generalSettings>
+      <styleSettings>
+        <li><key>HairDef</key><value><hasStyle>false</hasStyle></value></li>
+        <li><key>BeardDef</key><value><hasStyle>false</hasStyle></value></li>
+      </styleSettings>
+      <graphicPaths>
+        <skinShader>CutoutSkin</skinShader>
+        <body>
+          <!-- No male body or head variants: the race generator is female-only. -->
+          <path>Aikun_bodies/bodies/Naked_Female</path>
+          <bodytypeGraphics>
+            <Female>Aikun_bodies/bodies/Naked_Female</Female>
+            <Baby MayRequire="Ludeon.RimWorld.Biotech">Things/Pawn/Humanlike/Bodies/Naked_Child</Baby>
+            <Child MayRequire="Ludeon.RimWorld.Biotech">Things/Pawn/Humanlike/Bodies/Naked_Child</Child>
+          </bodytypeGraphics>
+        </body>
+        <head>
+          <path>Aikun_bodies/heads/Head</path>
+          <!-- Direct headtypeGraphics mapping is the HAR 1.7 schema for head variants. -->
+          <headtypeGraphics>
+            <Aikun_headThin>Aikun_bodies/heads/HeadThin</Aikun_headThin>
+            <Aikun_headNomarl>Aikun_bodies/heads/Head</Aikun_headNomarl>
+            <Aikun_headFat>Aikun_bodies/heads/HeadFat</Aikun_headFat>
+          </headtypeGraphics>
+        </head>
+      </graphicPaths>
+      <raceRestriction>
+
+        <onlyUseRaceRestrictedXenotypes>true</onlyUseRaceRestrictedXenotypes>
+        <xenotypeList><li MayRequire="Ludeon.RimWorld.Biotech">Aikun_Xenotype</li></xenotypeList>
+
+        <onlyUseRaceRestrictedApparel>false</onlyUseRaceRestrictedApparel>
+        <apparelList>
+        <!--现在是滚木-->
+        </apparelList>
+        <whiteApparelList>
+          <li>Apparel_PsychicInsanityLance</li>
+          <li>Apparel_PsychicShockLance</li>
+
+          <li>Apparel_ShieldBelt</li>
+          <li>Apparel_SmokepopBelt</li>
+          <li>Apparel_FirefoampopPack</li>
+          <li>OrbitalTargeterBombardment</li>
+          <li>OrbitalTargeterPowerBeam</li>
+          <li>TornadoGenerator</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">OrbitalTargeterMechCluster</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">Apparel_PackBroadshield</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">Apparel_PackJump</li>
+
+          <li MayRequire="Ludeon.RimWorld.Biotech">Apparel_PackControl</li>
+          <li MayRequire="Ludeon.RimWorld.Biotech">Apparel_PackBandwidth</li>
+          <li MayRequire="Ludeon.RimWorld.Biotech">Apparel_AirwireHeadset</li>
+          <li MayRequire="Ludeon.RimWorld.Biotech">Apparel_ArrayHeadset</li>
+          <li MayRequire="Ludeon.RimWorld.Biotech">Apparel_IntegratorHeadset</li>
+
+          <li MayRequire="Ludeon.RimWorld.Anomaly">Apparel_ShardPsychicShockLance</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">Apparel_ShardPsychicInsanityLance</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">Apparel_BiomutationLance</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">Apparel_DisruptorFlarePack</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">Apparel_PackTurret</li>
+
+        </whiteApparelList>
+      </raceRestriction>
+    </alienRace>
+    <statBases>
+      <MarketValue>1500</MarketValue>
+      <MoveSpeed>5.1</MoveSpeed>
+      <Flammability>0.8</Flammability>
+      <MaxNutrition>1.0</MaxNutrition>
+      <MentalBreakThreshold>0.40</MentalBreakThreshold>
+      <ComfyTemperatureMax>26</ComfyTemperatureMax>
+      <ComfyTemperatureMin>3</ComfyTemperatureMin>
+      <ImmunityGainSpeed>1.05</ImmunityGainSpeed>
+      <CarryingCapacity>60</CarryingCapacity>
+      <RoyalFavorValue MayRequire="Ludeon.RimWorld.Royalty">5</RoyalFavorValue>
+      <MeatAmount>70</MeatAmount>
+      <LeatherAmount>50</LeatherAmount>
+      <Mass>60</Mass>
+
+      <GeneralLaborSpeed>1.0</GeneralLaborSpeed>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <GlobalLearningFactor>1.0</GlobalLearningFactor>
+      <PsychicSensitivity>1.0</PsychicSensitivity>
+      <MeleeHitChance>2.0</MeleeHitChance>
+      <MeleeDodgeChance>4.5</MeleeDodgeChance>
+      <ShootingAccuracyPawn>4.5</ShootingAccuracyPawn>
+      <AimingDelayFactor>1.2</AimingDelayFactor>
+      <PainShockThreshold>0.9</PainShockThreshold>
+      <DrugSynthesisSpeed>0.7</DrugSynthesisSpeed>
+      <MedicalTendSpeed>0.6</MedicalTendSpeed>
+      <MedicalTendQuality>0.9</MedicalTendQuality>
+      <NegotiationAbility>1.4</NegotiationAbility>
+      <SellPriceFactor>1.0</SellPriceFactor>
+      <TradePriceImprovement>1.0</TradePriceImprovement>
+      <SocialImpact>1.0</SocialImpact>
+      <MedicalSurgerySuccessChance>0.9</MedicalSurgerySuccessChance>
+      <EatingSpeed>0.8</EatingSpeed>
+      <ButcheryFleshEfficiency>1.2</ButcheryFleshEfficiency>
+      <ButcheryFleshSpeed>1.1</ButcheryFleshSpeed>
+      <FoodPoisonChance>0.8</FoodPoisonChance>
+      <CookSpeed>1.0</CookSpeed>
+      <RestRateMultiplier>1.1</RestRateMultiplier>
+      <PlantWorkSpeed>1.0</PlantWorkSpeed>
+      <PlantHarvestYield>1.0</PlantHarvestYield>
+      <ConstructionSpeed>1.0</ConstructionSpeed>
+      <ButcheryMechanoidEfficiency>1.0</ButcheryMechanoidEfficiency>
+      <ButcheryMechanoidSpeed>1.2</ButcheryMechanoidSpeed>
+      <SmeltingSpeed>0.9</SmeltingSpeed>
+      <ResearchSpeed>1.0</ResearchSpeed>
+      <MiningSpeed>1.0</MiningSpeed>
+      <MiningYield>1.0</MiningYield>
+    </statBases>
+
+        <tools>
+      <li>
+        <label>left fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>810</power>
+        <cooldownTime>1.2</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+        <surpriseAttack>
+          <extraMeleeDamages>
+            <li>
+              <def>Stun</def>
+              <amount>14</amount>
+            </li>
+          </extraMeleeDamages>
+        </surpriseAttack>
+      </li>
+      <li>
+        <label>right fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>10</power>
+        <cooldownTime>1.2</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+        <surpriseAttack>
+          <extraMeleeDamages>
+            <li>
+              <def>Stun</def>
+              <amount>14</amount>
+            </li>
+          </extraMeleeDamages>
+        </surpriseAttack>
+      </li>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>15</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+        <chanceFactor>0.1</chanceFactor>
+      </li>
+    </tools>
+    <race>
+      <renderTree>Humanlike</renderTree>
+      <thinkTreeMain>Humanlike</thinkTreeMain>
+      <thinkTreeConstant>HumanlikeConstant</thinkTreeConstant>
+      <intelligence>Humanlike</intelligence>
+      <makesFootprints>true</makesFootprints>
+      <lifeExpectancy>85</lifeExpectancy>
+      <leatherDef>Leather_Human</leatherDef>
+      <nameCategory>HumanStandard</nameCategory>
+      <body>Aikun_Body</body>
+      <baseBodySize>1</baseBodySize>
+      <baseHealthScale>1.0</baseHealthScale>
+      <foodType>OmnivoreHuman</foodType>
+      <gestationPeriodDays>45</gestationPeriodDays>
+      <lifeStageAges>
+        <li>
+          <def>HumanlikeBaby</def>
+          <minAge>0</minAge>
+        </li>
+        <li>
+          <def>HumanlikeChild</def>
+          <minAge>4</minAge>
+        </li>
+        <li Class="AlienRace.LifeStageAgeAlien">
+          <def>HumanlikeTeenager</def>
+          <minAge>13</minAge>
+          <!-- Teenagers use the same 1.5-unit meshes, but the vanilla head anchor scales by sqrt(0.8). -->
+          <headOffsetDirectional>
+            <south><bodyTypes><Female>(0.0)</Female></bodyTypes></south>
+            <east><bodyTypes><Female>(0.0)</Female></bodyTypes></east>
+            <west><bodyTypes><Female>(0.0)</Female></bodyTypes></west>
+            <north><bodyTypes><Female>(0.0)</Female></bodyTypes></north>
+          </headOffsetDirectional>
+          <headFemaleOffsetDirectional>
+            <south><bodyTypes><Female>(0.0)</Female></bodyTypes></south>
+            <east><bodyTypes><Female>(0.0)</Female></bodyTypes></east>
+            <west><bodyTypes><Female>(0.0)</Female></bodyTypes></west>
+            <north><bodyTypes><Female>(0.0)</Female></bodyTypes></north>
+          </headFemaleOffsetDirectional>
+        </li>
+        <li>
+          <def>HumanlikeAdult</def>
+          <minAge>18</minAge>
+        </li>
+      </lifeStageAges>
+      <ageGenerationCurve>
+        <points>
+          <!-- Child kinds request ages 4–12; the previous curve began at 14 and made every child draw impossible. -->
+          <li>(3.99,0)</li>
+          <li>(4,100)</li>
+          <li>(12,100)</li>
+          <li>(14,0)</li>
+          <li>(16,100)</li>
+          <li>(50,100)</li>
+          <li>(60,30)</li>
+          <li>(70,18)</li>
+          <li>(80,10)</li>
+          <li>(90,3)</li>
+          <li>(100,0)</li>
+        </points>
+      </ageGenerationCurve>
+      <hediffGiverSets>
+        <li>OrganicStandard</li>
+        <li>Human</li>
+      </hediffGiverSets>
+    </race>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunCore">
+        <lizhiDef>Aikun_Lizhi</lizhiDef>
+      </li>
+    </comps>
+  </AlienRace.ThingDef_AlienRace>
+</Defs>

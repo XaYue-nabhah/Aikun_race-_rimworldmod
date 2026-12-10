@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Childhood on the colony satellite -->
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_SatelliteChild</defName>
+    <slot>Childhood</slot>
+    <title>satellite-born Ikun child</title>
+    <titleShort>satellite kid</titleShort>
+    <description>Like the other Ikun kids, [PAWN_nameDef] spent a happy childhood aboard the colony satellite.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Social>5</Social><Melee>-1</Melee><Shooting>-1</Shooting></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_Stargazer</defName>
+    <slot>Childhood</slot>
+    <title>satellite stargazer</title>
+    <titleShort>stargazer</titleShort>
+    <description>Every day, [PAWN_nameDef] gazed at the stars beyond the satellite. She often wondered if someone far out in space was looking at the very same star.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Social>3</Social><Intellectual>1</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_Inventor</defName>
+    <slot>Childhood</slot>
+    <title>young satellite inventor</title>
+    <titleShort>inventor</titleShort>
+    <description>Ever since she was little, [PAWN_nameDef] loved tinkering with odd contraptions. She even built a basketball that could dribble itself.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Intellectual>3</Intellectual><Crafting>2</Crafting></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_Crybaby</defName>
+    <slot>Childhood</slot>
+    <title>satellite crybaby</title>
+    <titleShort>crybaby</titleShort>
+    <description>[PAWN_nameDef] cried at the slightest thing. It drove everyone around her to distraction. One day it finally dawned on [PAWN_nameDef] why she did it. To her ears, crying was beautiful music.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Social>-3</Social><Artistic>3</Artistic></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_SecurityFan</defName>
+    <slot>Childhood</slot>
+    <title>young Security Department fan</title>
+    <titleShort>security fan</titleShort>
+    <description>[PAWN_nameDef] thought the grown-ups in the Security Department were the coolest people on the satellite. She dreamed of joining them and keeping the peace when she grew up. She even got in some early practice by stopping a runaway basketball.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Melee>3</Melee></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_SootFace</defName>
+    <slot>Childhood</slot>
+    <title>soot-faced engine room kid</title>
+    <titleShort>soot-face</titleShort>
+    <description>[PAWN_nameDef] was always off playing in the satellite's engine room. She loved the steady thump of the machines and the black smoke they belched now and then. She came home with her face blackened so often that the other kids called her Soot-Face.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Crafting>3</Crafting><Construction>1</Construction></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_BlackMarketChick</defName>
+    <slot>Childhood</slot>
+    <title>black-market chick</title>
+    <titleShort>market chick</titleShort>
+    <description>[PAWN_nameDef] grew up on the black market. She could always find a buyer for the things she had “stolen,” though sometimes it took a little physical persuasion to close the sale.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Melee>5</Melee><Social>-3</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_DartsAce</defName>
+    <slot>Childhood</slot>
+    <title>satellite darts ace</title>
+    <titleShort>darts ace</titleShort>
+    <description>[PAWN_nameDef] had quite an arm for darts. Once, when a self-dribbling basketball was bouncing every which way across the satellite, she popped it with a dart!</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>5</Shooting></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_CouncilChild</defName>
+    <slot>Childhood</slot>
+    <title>child of the satellite council</title>
+    <titleShort>council kid</titleShort>
+    <description>[PAWN_nameDef] was born to a family high up in the satellite administration. Growing up in that family gave her a great deal, and cost her just as much.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Intellectual>3</Intellectual><Social>2</Social><Artistic>2</Artistic><Melee>-1</Melee><Shooting>-1</Shooting></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_HydroponicsHelper</defName>
+    <slot>Childhood</slot>
+    <title>satellite hydroponics helper</title>
+    <titleShort>farm helper</titleShort>
+    <description>[PAWN_nameDef] had a soft spot for plants. She often worked at a hydroponic farm after school, where she could spend time tending the little green things she loved.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Plants>6</Plants></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_Student</defName>
+    <slot>Childhood</slot>
+    <title>satellite star pupil</title>
+    <titleShort>star pupil</titleShort>
+    <description>[PAWN_nameDef] was known from one end of the satellite to the other for her knack for solving exam problems.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Intellectual>6</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_Prankster</defName>
+    <slot>Childhood</slot>
+    <title>satellite prankster</title>
+    <titleShort>prankster</titleShort>
+    <description>What's that? Something of yours has gone missing? That'll be [PAWN_nameDef] again. There's nothing she loves more than a practical joke!</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Social>-3</Social><Melee>1</Melee><Crafting>3</Crafting></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalChild_JunkyardKid</defName>
+    <slot>Childhood</slot>
+    <title>young satellite scavenger</title>
+    <titleShort>junkyard kid</titleShort>
+    <description>[PAWN_nameDef] could happily spend all day in the satellite scrapyard. She loved rummaging through the junk for little oddities, even if she sometimes hurt herself in the process.</description>
+    <spawnCategories><li>Aikun_Child_Orbital</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Medicine>4</Medicine><Melee>2</Melee><Social>-3</Social></skillGains>
+  </BackstoryDef>
+
+  <!-- Adult backgrounds originating on the colony satellite -->
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_Resident</defName>
+    <slot>Adulthood</slot>
+    <title>colony satellite resident</title>
+    <titleShort>resident</titleShort>
+    <description>Like most people aboard the satellite, [PAWN_nameDef] lived a quiet, honest life and minded her own business.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Social>5</Social><Intellectual>2</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_Pawnbroker</defName>
+    <slot>Adulthood</slot>
+    <title>satellite pawnbroker</title>
+    <titleShort>pawnbroker</titleShort>
+    <description>[PAWN_nameDef] ran a thriving pawnshop on the satellite. Word was she had friends in every faction. Even the Security Department left her alone. Nobody could quite explain how she'd become such a good shot, either.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>8</Shooting><Social>6</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_Scavenger</defName>
+    <slot>Adulthood</slot>
+    <title>satellite scrap picker</title>
+    <titleShort>scrap picker</titleShort>
+    <description>[PAWN_nameDef] made a living picking through the satellite scrapyard. Most days she could barely feed or clothe herself. She was probably one bad day away from joining the wanderers down on the surface.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Social>-6</Social><Melee>6</Melee><Medicine>4</Medicine></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_OverallsFactoryOwner</defName>
+    <slot>Adulthood</slot>
+    <title>overalls factory owner</title>
+    <titleShort>factory boss</titleShort>
+    <description>[PAWN_nameDef] ran a factory that made overalls. They say every Ikun who put on a pair from her factory would suddenly feel an inexplicable urge to play basketball.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Crafting>8</Crafting><Artistic>6</Artistic></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_IdolTrainee</defName>
+    <slot>Adulthood</slot>
+    <title>satellite idol trainee</title>
+    <titleShort>idol trainee</titleShort>
+    <description>[PAWN_nameDef] trained to be a pop idol. Her specialty was the Kun-style dance invented by the Ikun ancestors. Maybe one day she'd get to perform it on satellite TV.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Artistic>6</Artistic><Melee>2</Melee></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_Devotee</defName>
+    <slot>Adulthood</slot>
+    <title>satellite devotee</title>
+    <titleShort>devotee</titleShort>
+    <description>[PAWN_nameDef] never lost faith in her spiritual leader. “At the height of glory come the false admirers. At dusk you see who truly believes.”</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Artistic>10</Artistic><Social>-2</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_BlackMarketDealer</defName>
+    <slot>Adulthood</slot>
+    <title>black-market dealer</title>
+    <titleShort>dealer</titleShort>
+    <description>[PAWN_nameDef] spent her days on the black market, talking her way into a good deal and selling the goods on at a profit. Now and then, [PAWN_nameDef] headed down to the ground station to pick up something harder to come by.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_StationCivilian</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Social>4</Social><Intellectual>6</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_RatBaron</defName>
+    <slot>Adulthood</slot>
+    <title>satellite rat baron</title>
+    <titleShort>rat baron</titleShort>
+    <description>For reasons nobody quite understood, [PAWN_nameDef] fell in love with rat farming. Her rat-meat factory supposedly raised a ten-tonne, spatially compressed super-rat. For a while, one whole side of the satellite was stacked high with slabs of meat.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Animals>8</Animals><Cooking>4</Cooking><Intellectual>4</Intellectual><Social>-6</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_Gunsmith</defName>
+    <slot>Adulthood</slot>
+    <title>satellite gunsmith</title>
+    <titleShort>gunsmith</titleShort>
+    <description>[PAWN_nameDef] loved making guns by hand. She had mastered 3D printing so thoroughly that her homemade firearms rivaled the Security Department's standard issue. What few people knew was that she actually made more money selling knives.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_StationCivilian</li><li>Aikun_Adult_Wanderer</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Crafting>10</Crafting><Shooting>2</Shooting></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_SecurityAssaultOfficer</defName>
+    <slot>Adulthood</slot>
+    <title>Security Department assault officer</title>
+    <titleShort>assault cop</titleShort>
+    <description>As an officer in the Security Department, [PAWN_nameDef] was always on the front line of the fight against crime. She never once doubted what she was there to do.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_OrbitalSecurity</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>8</Shooting><Melee>8</Melee><Social>-2</Social><Intellectual>-2</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_SecurityInspector</defName>
+    <slot>Adulthood</slot>
+    <title>Security Department inspector</title>
+    <titleShort>inspector</titleShort>
+    <description>[PAWN_nameDef] couldn't match the other security officers for strength or speed. But [PAWN_nameDef] knew enough about almost everything to recognize contraband of all kinds. That's how [PAWN_nameDef] became an inspector.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_OrbitalSecurity</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>-4</Shooting><Melee>-2</Melee><Intellectual>12</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_AssaultCaptain</defName>
+    <slot>Adulthood</slot>
+    <title>Security Department assault squad captain</title>
+    <titleShort>squad captain</titleShort>
+    <description>[PAWN_nameDef] did such a good job that the Security Department put her in command of an assault squad. These days the hardest part of her job is turning on the computer and keeping an eye on her officers.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_OrbitalSecurity</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>10</Shooting><Melee>10</Melee><Social>4</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_ElectronicWarfareChief</defName>
+    <slot>Adulthood</slot>
+    <title>Security Department electronic warfare chief</title>
+    <titleShort>EW chief</titleShort>
+    <description>[PAWN_nameDef] was so absurdly good with networks that the Security Department made her its electronic warfare specialist. In practice, she spent most of her time cleaning up scandals for the satellite administration.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_OrbitalSecurity</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Intellectual>16</Intellectual><Social>-6</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_CorruptInspector</defName>
+    <slot>Adulthood</slot>
+    <title>crooked security inspector</title>
+    <titleShort>crooked cop</titleShort>
+    <description>[PAWN_nameDef] saw her inspector's post as a way to line her pockets. For a large enough payment, she'd let the contraband through. “Have you seen my paycheck? What's wrong with a little extra on the side? I sleep just fine!”</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalSecurity</li><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Intellectual>6</Intellectual><Social>8</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_LazyInspector</defName>
+    <slot>Adulthood</slot>
+    <title>lazy security inspector</title>
+    <titleShort>shirker</titleShort>
+    <description>[PAWN_nameDef] could never work up much interest in her duties. The paycheck came either way, so why work? She made a great show of searching for contraband and left it at that.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalSecurity</li><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Intellectual>6</Intellectual><Social>8</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_SecurityMedic</defName>
+    <slot>Adulthood</slot>
+    <title>Security Department medical officer</title>
+    <titleShort>medical officer</titleShort>
+    <description>[PAWN_nameDef] patched up injured security officers. For some reason, everyone who recovered under her care came away hopelessly fond of those damned habit-forming drugs.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalSecurity</li><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Medicine>10</Medicine><Melee>4</Melee></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_SecurityEngineer</defName>
+    <slot>Adulthood</slot>
+    <title>Security Department engineer</title>
+    <titleShort>engineer</titleShort>
+    <description>[PAWN_nameDef] was a mechanical wizard. No matter what equipment broke, she'd come up with some outlandish fix and get it running again. Her usual explanation was “Well, I reckoned it'd work.”</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalSecurity</li><li>Aikun_Adult_OrbitalResident</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Crafting>16</Crafting><Intellectual>-6</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_SecurityDeserter</defName>
+    <slot>Adulthood</slot>
+    <title>Security Department deserter</title>
+    <titleShort>deserter</titleShort>
+    <description>Whatever work [PAWN_nameDef] once did for the Security Department, she'd had enough! The department could never deliver the justice she believed in. Now [PAWN_nameDef] would have to make her own way, alone.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_OrbitalSecurity</li><li>Aikun_Adult_Wanderer</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>6</Shooting><Melee>6</Melee><Medicine>6</Medicine><Intellectual>6</Intellectual><Social>-20</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_Councillor</defName>
+    <slot>Adulthood</slot>
+    <title>satellite councillor</title>
+    <titleShort>councillor</titleShort>
+    <description>Most Ikun didn't even know their satellite had a council. [PAWN_nameDef] did. It had been so long that [PAWN_nameDef] couldn't remember how she'd gotten her seat. She just knew the council could give her almost anything she could dream of.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_OrbitalCouncil</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Social>12</Social><Melee>-8</Melee><Medicine>-8</Medicine><Intellectual>-8</Intellectual></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_CouncilReformer</defName>
+    <slot>Adulthood</slot>
+    <title>satellite council reformer</title>
+    <titleShort>reformer</titleShort>
+    <description>[PAWN_nameDef] had had enough of the way the council was run. She meant to change it by whatever means it took. Her people were already hunting down the councillors who thought themselves above the law. If need be, she'd do the job herself.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_OrbitalCouncil</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>16</Shooting><Melee>12</Melee><Medicine>8</Medicine><Intellectual>8</Intellectual><Social>8</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_CouncilFugitive</defName>
+    <slot>Adulthood</slot>
+    <title>fugitive satellite councillor</title>
+    <titleShort>fugitive</titleShort>
+    <description>[PAWN_nameDef] had no idea who the strangers trying to kill her were, or why they were after her. All she'd wanted was a monopoly on the satellite's entire overalls industry!</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_OrbitalCouncil</li><li>Aikun_Adult_Wanderer</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Crafting>16</Crafting><Shooting>-2</Shooting><Melee>4</Melee><Intellectual>-8</Intellectual><Social>-6</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_CouncilBodyguard</defName>
+    <slot>Adulthood</slot>
+    <title>satellite council bodyguard</title>
+    <titleShort>bodyguard</titleShort>
+    <description>A councillor handpicked [PAWN_nameDef] from the Security Department's best officers to serve as her personal guard. For reasons the councillor never explained, she had an awful lot of enemies.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_OrbitalSecurity</li><li>Aikun_Adult_OrbitalCouncil</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>12</Shooting><Melee>12</Melee><Medicine>6</Medicine><Social>-8</Social></skillGains>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>Aikun_BS_OrbitalAdult_BetrayedBodyguard</defName>
+    <slot>Adulthood</slot>
+    <title>betrayed council bodyguard</title>
+    <titleShort>framed guard</titleShort>
+    <description>[PAWN_nameDef] had always been loyal to the councillor she guarded. Then, in the middle of a protection detail, the councillor set her up. Ever since, [PAWN_nameDef] has stood accused of trying to murder the very woman she was protecting.</description>
+    <spawnCategories><li>Aikun_Adult_OrbitalResident</li><li>Aikun_Adult_OrbitalSecurity</li><li>Aikun_Adult_OrbitalCouncil</li><li>Aikun_Adult_Wanderer</li><li>Aikun_Adult_WandererElite</li></spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains><Shooting>8</Shooting><Melee>8</Melee><Medicine>12</Medicine><Social>-10</Social></skillGains>
+  </BackstoryDef>
+</Defs>

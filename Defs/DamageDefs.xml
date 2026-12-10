@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DamageDef>
+    <defName>Aikun_PsychicBurstDamage</defName>
+    <workerClass>Verse.DamageWorker_AddInjury</workerClass>
+    <hediff>Aikun_PsychicInjury</hediff>
+    <label>psychic burst</label>
+    <harmsHealth>true</harmsHealth>
+    <makesBlood>false</makesBlood>
+    <canInterruptJobs>false</canInterruptJobs>
+    <defaultDamage>1</defaultDamage>
+    <armorCategory>Blunt</armorCategory>
+    <minDamageToFragment>99999</minDamageToFragment>
+  </DamageDef>
+</Defs>

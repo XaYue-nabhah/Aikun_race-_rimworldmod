@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Aikun.LizhiDef>
+    <defName>Aikun_Lizhi</defName>
+    <label>Lizhi</label>
+    <maxPoints>100</maxPoints>
+    <initialPoints>50</initialPoints>
+    <mentalStateInterceptionCost>50</mentalStateInterceptionCost>
+    <moodThresholdForRecovery>0.60</moodThresholdForRecovery>
+    <recoveryPerSecond>1</recoveryPerSecond>
+    <recoveryIntervalTicks>150</recoveryIntervalTicks>
+    <pauseRecoveryDuringMentalState>true</pauseRecoveryDuringMentalState>
+    <mingRequiresDraftedPawn>true</mingRequiresDraftedPawn>
+    <masteryTicksMax>9000000</masteryTicksMax>
+    <mingCostPerSecondAtZeroMastery>10</mingCostPerSecondAtZeroMastery>
+    <mingCostPerSecondAtFullMastery>1</mingCostPerSecondAtFullMastery>
+    <mingDamageReductionAtZeroMastery>0.01</mingDamageReductionAtZeroMastery>
+    <mingDamageReductionAtFullMastery>0.25</mingDamageReductionAtFullMastery>
+    <mingArmorBonusAtZeroMastery>0.10</mingArmorBonusAtZeroMastery>
+    <mingArmorBonusAtFullMastery>0.50</mingArmorBonusAtFullMastery>
+    <shuPsychicCost>15</shuPsychicCost>
+    <shuPsychicFractionAtZeroMastery>0.10</shuPsychicFractionAtZeroMastery>
+    <shuPsychicFractionAtFullMastery>0.30</shuPsychicFractionAtFullMastery>
+    <shuInitialDailyLearningChance>0.01</shuInitialDailyLearningChance>
+    <shuFlatChanceDays>50</shuFlatChanceDays>
+    <shuChanceIncreasePerDay>0.01</shuChanceIncreasePerDay>
+    <shuLearningCheckIntervalTicks>1000</shuLearningCheckIntervalTicks>
+    <shuMeleeDamageFactorAtZeroMastery>1.10</shuMeleeDamageFactorAtZeroMastery>
+    <shuMeleeDamageFactorAtFullMastery>1.20</shuMeleeDamageFactorAtFullMastery>
+    <shuMeleeCooldownFactorAtZeroMastery>0.90</shuMeleeCooldownFactorAtZeroMastery>
+    <shuMeleeCooldownFactorAtFullMastery>0.80</shuMeleeCooldownFactorAtFullMastery>
+    <shuShootingAccuracyAtZeroMastery>1.10</shuShootingAccuracyAtZeroMastery>
+    <shuShootingAccuracyAtFullMastery>1.20</shuShootingAccuracyAtFullMastery>
+    <shuAimingDelayFactorAtZeroMastery>0.90</shuAimingDelayFactorAtZeroMastery>
+    <shuAimingDelayFactorAtFullMastery>0.70</shuAimingDelayFactorAtFullMastery>
+    <shuRangedCooldownFactorAtZeroMastery>0.90</shuRangedCooldownFactorAtZeroMastery>
+    <shuRangedCooldownFactorAtFullMastery>0.70</shuRangedCooldownFactorAtFullMastery>
+    <psychicBaseCapacity>100</psychicBaseCapacity>
+    <psychicCapacityMin>10</psychicCapacityMin>
+    <psychicCapacityMax>300</psychicCapacityMax>
+    <psychicBurstHealthFraction>0.50</psychicBurstHealthFraction>
+    <psychicImmunityTicks>1200</psychicImmunityTicks>
+    <psychicBuildupHediff>Aikun_PsychicDamage</psychicBuildupHediff>
+    <psychicImmunityHediff>Aikun_PsychicDamageCooldown</psychicImmunityHediff>
+    <psychicBurstDamageDef>Aikun_PsychicBurstDamage</psychicBurstDamageDef>
+  </Aikun.LizhiDef>
+</Defs>

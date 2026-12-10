@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Aikun.NeuralLoadRulesDef>
+    <defName>Aikun_NeuralLoadRules</defName>
+    <label>neural load rules</label>
+    <description>Base capacity, timing and possible effects of neural overload.</description>
+    <loadStat>Aikun_NeuralLoad</loadStat>
+    <capacityStat>Aikun_NeuralLoadCapacity</capacityStat>
+    <baseCapacity>0</baseCapacity>
+    <overloadCheckIntervalTicks>60000</overloadCheckIntervalTicks>
+    <overloadDurationTicks>30000</overloadDurationTicks>
+    <overloadEffects>
+      <li>
+        <hediff>Aikun_NeuralResponseDelay</hediff>
+        <weight>1</weight>
+      </li>
+      <li>
+        <hediff>Aikun_NeuralCognitionCollapse</hediff>
+        <weight>1</weight>
+      </li>
+      <li>
+        <hediff>Aikun_NeuralCombatImpairment</hediff>
+        <weight>1</weight>
+      </li>
+    </overloadEffects>
+  </Aikun.NeuralLoadRulesDef>
+</Defs>

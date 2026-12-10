@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>Aikun_TopologyPhoenix</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>neural topology unit "Phoenix"</label>
+    <description>An Ikun Republic topology unit that reinforces the brain and repairs brain damage.</description>
+    <isBad>false</isBad><countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <tendable>false</tendable><everCurableByItem>false</everCurableByItem>
+    <stages><li><hungerRateFactor>1.50</hungerRateFactor><naturalHealingFactor>2.00</naturalHealingFactor><capMods><li><capacity>Consciousness</capacity><offset>0.50</offset></li></capMods></li></stages>
+    <modExtensions><li Class="Aikun.NeuralImplantExtension"><isTopologyUnit>true</isTopologyUnit><requiresTopology>false</requiresTopology><occupancy>0</occupancy><capacityOffset>25</capacityOffset><lizhiRecoveryOffsetPerSecond>2</lizhiRecoveryOffsetPerSecond><brainHealthMultiplier>3</brainHealthMultiplier></li></modExtensions>
+    <comps>
+      <li Class="Aikun.HediffCompProperties_NeuralBrain"><maxHealthFactor>3.00</maxHealthFactor><healingPerTick>1</healingPerTick><clearScars>true</clearScars></li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_TopologyWhiteFeather</defName>
+    <hediffClass>HediffWithComps</hediffClass><label>neural topology unit "White Feather"</label>
+    <description>An Ikun Republic topology unit optimized for mobility.</description>
+    <isBad>false</isBad><countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant><tendable>false</tendable><everCurableByItem>false</everCurableByItem>
+    <stages><li><statOffsets><MoveSpeed>10</MoveSpeed></statOffsets><hungerRateFactor>1.50</hungerRateFactor><capMods><li><capacity>Consciousness</capacity><offset>0.50</offset></li></capMods></li></stages>
+    <modExtensions><li Class="Aikun.NeuralImplantExtension"><isTopologyUnit>true</isTopologyUnit><requiresTopology>false</requiresTopology><occupancy>0</occupancy><capacityOffset>20</capacityOffset><lizhiRecoveryOffsetPerSecond>2</lizhiRecoveryOffsetPerSecond><brainHealthMultiplier>1.5</brainHealthMultiplier></li></modExtensions>
+    <comps><li Class="Aikun.HediffCompProperties_NeuralBrain"><maxHealthFactor>1.50</maxHealthFactor><healingPerTick>0</healingPerTick><clearScars>false</clearScars></li></comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_TopologyBerserker</defName>
+    <hediffClass>HediffWithComps</hediffClass><label>neural topology unit "Berserker"</label>
+    <description>An Ikun Republic topology unit optimized for combat.</description>
+    <isBad>false</isBad><countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant><tendable>false</tendable><everCurableByItem>false</everCurableByItem>
+    <stages><li><hungerRateFactor>2.00</hungerRateFactor><capMods><li><capacity>Consciousness</capacity><offset>0.50</offset></li></capMods><statFactors><MeleeDamageFactor>1.50</MeleeDamageFactor><AimingDelayFactor>0.50</AimingDelayFactor><RangedCooldownFactor>0.85</RangedCooldownFactor></statFactors><statOffsets><MeleeHitChance>0.50</MeleeHitChance></statOffsets></li></stages>
+    <modExtensions><li Class="Aikun.NeuralImplantExtension"><isTopologyUnit>true</isTopologyUnit><requiresTopology>false</requiresTopology><occupancy>0</occupancy><capacityOffset>20</capacityOffset><lizhiRecoveryOffsetPerSecond>2</lizhiRecoveryOffsetPerSecond><brainHealthMultiplier>1.5</brainHealthMultiplier></li></modExtensions>
+    <comps><li Class="Aikun.HediffCompProperties_NeuralBrain"><maxHealthFactor>1.50</maxHealthFactor><healingPerTick>0</healingPerTick><clearScars>false</clearScars></li></comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_TopologyBalanced</defName>
+    <hediffClass>HediffWithComps</hediffClass><label>neural topology unit "Balanced"</label>
+    <description>A basic topology unit used by the satellite security force.</description>
+    <isBad>false</isBad><countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant><tendable>false</tendable><everCurableByItem>false</everCurableByItem>
+    <stages><li><capMods><li><capacity>Consciousness</capacity><offset>0.10</offset></li><li><capacity>Manipulation</capacity><offset>0.25</offset></li></capMods><statFactors><WorkSpeedGlobal>1.10</WorkSpeedGlobal></statFactors></li></stages>
+    <modExtensions><li Class="Aikun.NeuralImplantExtension"><isTopologyUnit>true</isTopologyUnit><requiresTopology>false</requiresTopology><occupancy>0</occupancy><capacityOffset>10</capacityOffset><lizhiRecoveryOffsetPerSecond>1</lizhiRecoveryOffsetPerSecond><brainHealthMultiplier>1</brainHealthMultiplier></li></modExtensions>
+    <comps><li Class="Aikun.HediffCompProperties_NeuralBrain"><maxHealthFactor>1</maxHealthFactor><healingPerTick>0</healingPerTick><clearScars>false</clearScars></li></comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_TopologyFirepower</defName>
+    <hediffClass>HediffWithComps</hediffClass><label>neural topology unit "Firepower"</label>
+    <description>A topology unit for ranged combat.</description>
+    <isBad>false</isBad><countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant><tendable>false</tendable><everCurableByItem>false</everCurableByItem>
+    <stages><li><capMods><li><capacity>Sight</capacity><offset>0.25</offset></li><li><capacity>Consciousness</capacity><offset>0.05</offset></li></capMods><statFactors><AimingDelayFactor>0.75</AimingDelayFactor><RangedCooldownFactor>0.90</RangedCooldownFactor></statFactors><statOffsets><ShootingAccuracyPawn>0.10</ShootingAccuracyPawn></statOffsets></li></stages>
+    <modExtensions><li Class="Aikun.NeuralImplantExtension"><isTopologyUnit>true</isTopologyUnit><requiresTopology>false</requiresTopology><occupancy>0</occupancy><capacityOffset>10</capacityOffset><lizhiRecoveryOffsetPerSecond>1</lizhiRecoveryOffsetPerSecond><brainHealthMultiplier>1</brainHealthMultiplier></li></modExtensions>
+    <comps><li Class="Aikun.HediffCompProperties_NeuralBrain"><maxHealthFactor>1</maxHealthFactor><healingPerTick>0</healingPerTick><clearScars>false</clearScars></li></comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_TopologyBlade</defName>
+    <hediffClass>HediffWithComps</hediffClass><label>neural topology unit "Blade"</label>
+    <description>A topology unit for melee combat.</description>
+    <isBad>false</isBad><countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant><tendable>false</tendable><everCurableByItem>false</everCurableByItem>
+    <stages><li><capMods><li><capacity>Consciousness</capacity><offset>0.05</offset></li></capMods><statFactors><MeleeDamageFactor>1.50</MeleeDamageFactor></statFactors><statOffsets><ArmorRating_Sharp>0.10</ArmorRating_Sharp><MeleeHitChance>0.50</MeleeHitChance></statOffsets></li></stages>
+    <modExtensions><li Class="Aikun.NeuralImplantExtension"><isTopologyUnit>true</isTopologyUnit><requiresTopology>false</requiresTopology><occupancy>0</occupancy><capacityOffset>10</capacityOffset><lizhiRecoveryOffsetPerSecond>1</lizhiRecoveryOffsetPerSecond><brainHealthMultiplier>1</brainHealthMultiplier></li></modExtensions>
+    <comps><li Class="Aikun.HediffCompProperties_NeuralBrain"><maxHealthFactor>1</maxHealthFactor><healingPerTick>0</healingPerTick><clearScars>false</clearScars></li></comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_TopologyRestricted</defName>
+    <hediffClass>HediffWithComps</hediffClass><label>wanderer neural topology unit "Restricted"</label>
+    <description>A topology unit with a constrained wanderer AI.</description>
+    <isBad>false</isBad><countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant><tendable>false</tendable><everCurableByItem>false</everCurableByItem>
+    <stages><li><hungerRateFactor>2.50</hungerRateFactor></li></stages>
+    <modExtensions><li Class="Aikun.NeuralImplantExtension"><isTopologyUnit>true</isTopologyUnit><requiresTopology>false</requiresTopology><occupancy>0</occupancy><capacityOffset>40</capacityOffset><lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond><brainHealthMultiplier>1</brainHealthMultiplier></li></modExtensions>
+    <comps><li Class="Aikun.HediffCompProperties_NeuralBrain"><maxHealthFactor>1</maxHealthFactor><healingPerTick>0</healingPerTick><clearScars>false</clearScars></li></comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_TopologyUnrestricted</defName>
+    <hediffClass>HediffWithComps</hediffClass><label>wanderer neural topology unit "Unrestricted"</label>
+    <description>A topology unit whose AI may dominate its host.</description>
+    <isBad>false</isBad><countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant><tendable>false</tendable><everCurableByItem>false</everCurableByItem>
+    <stages><li><hungerRateFactor>4.00</hungerRateFactor></li></stages>
+    <modExtensions><li Class="Aikun.NeuralImplantExtension"><isTopologyUnit>true</isTopologyUnit><requiresTopology>false</requiresTopology><occupancy>0</occupancy><capacityOffset>80</capacityOffset><lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond><brainHealthMultiplier>1</brainHealthMultiplier></li></modExtensions>
+    <comps><li Class="Aikun.HediffCompProperties_NeuralBrain"><maxHealthFactor>1</maxHealthFactor><healingPerTick>0</healingPerTick><clearScars>false</clearScars></li><li Class="Aikun.HediffCompProperties_NeuralInstability"><intervalTicks>120000</intervalTicks><chance>0.30</chance><mentalState>Berserk</mentalState><allowInterception>true</allowInterception></li></comps>
+  </HediffDef>
+</Defs>

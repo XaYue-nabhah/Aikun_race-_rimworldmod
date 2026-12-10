@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Installation: vanilla implant surgery template; Brain targeting and single Hediff item consumed. -->
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <defName>Aikun_InstallTopologyPhoenix</defName>
+    <label>install topology unit (Phoenix)</label>
+    <description>Install a Phoenix topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyPhoenix</HediffDef></descriptionHyperlinks>
+    <jobString>Installing a Phoenix topology unit.</jobString>
+    <ingredients><li><filter><thingDefs><li>Aikun_TopologyPhoenixItem</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Aikun_TopologyPhoenixItem</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Brain</li></appliedOnFixedBodyParts>
+    <addsHediff>Aikun_TopologyPhoenix</addsHediff>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <workerClass>Aikun.RecipeWorker_RemoveNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <isViolation>true</isViolation>
+    <defName>Aikun_RemoveTopologyPhoenix</defName><label>remove topology unit (Phoenix)</label>
+    <description>Remove the Phoenix topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyPhoenix</HediffDef></descriptionHyperlinks>
+    <jobString>Removing a Phoenix topology unit.</jobString><removesHediff>Aikun_TopologyPhoenix</removesHediff>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <defName>Aikun_InstallTopologyWhiteFeather</defName>
+    <label>install topology unit (White Feather)</label>
+    <description>Install a White Feather topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyWhiteFeather</HediffDef></descriptionHyperlinks>
+    <jobString>Installing a White Feather topology unit.</jobString>
+    <ingredients><li><filter><thingDefs><li>Aikun_TopologyWhiteFeatherItem</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Aikun_TopologyWhiteFeatherItem</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Brain</li></appliedOnFixedBodyParts>
+    <addsHediff>Aikun_TopologyWhiteFeather</addsHediff>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <workerClass>Aikun.RecipeWorker_RemoveNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <isViolation>true</isViolation>
+    <defName>Aikun_RemoveTopologyWhiteFeather</defName><label>remove topology unit (White Feather)</label>
+    <description>Remove the White Feather topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyWhiteFeather</HediffDef></descriptionHyperlinks>
+    <jobString>Removing a White Feather topology unit.</jobString><removesHediff>Aikun_TopologyWhiteFeather</removesHediff>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <defName>Aikun_InstallTopologyBerserker</defName>
+    <label>install topology unit (Berserker)</label>
+    <description>Install a Berserker topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyBerserker</HediffDef></descriptionHyperlinks>
+    <jobString>Installing a Berserker topology unit.</jobString>
+    <ingredients><li><filter><thingDefs><li>Aikun_TopologyBerserkerItem</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Aikun_TopologyBerserkerItem</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Brain</li></appliedOnFixedBodyParts>
+    <addsHediff>Aikun_TopologyBerserker</addsHediff>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <workerClass>Aikun.RecipeWorker_RemoveNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <isViolation>true</isViolation>
+    <defName>Aikun_RemoveTopologyBerserker</defName><label>remove topology unit (Berserker)</label>
+    <description>Remove the Berserker topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyBerserker</HediffDef></descriptionHyperlinks>
+    <jobString>Removing a Berserker topology unit.</jobString><removesHediff>Aikun_TopologyBerserker</removesHediff>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <defName>Aikun_InstallTopologyBalanced</defName>
+    <label>install topology unit (Balanced)</label>
+    <description>Install a Balanced topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyBalanced</HediffDef></descriptionHyperlinks>
+    <jobString>Installing a Balanced topology unit.</jobString>
+    <ingredients><li><filter><thingDefs><li>Aikun_TopologyBalancedItem</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Aikun_TopologyBalancedItem</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Brain</li></appliedOnFixedBodyParts>
+    <addsHediff>Aikun_TopologyBalanced</addsHediff>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <workerClass>Aikun.RecipeWorker_RemoveNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <isViolation>true</isViolation>
+    <defName>Aikun_RemoveTopologyBalanced</defName><label>remove topology unit (Balanced)</label>
+    <description>Remove the Balanced topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyBalanced</HediffDef></descriptionHyperlinks>
+    <jobString>Removing a Balanced topology unit.</jobString><removesHediff>Aikun_TopologyBalanced</removesHediff>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <defName>Aikun_InstallTopologyFirepower</defName>
+    <label>install topology unit (Firepower)</label>
+    <description>Install a Firepower topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyFirepower</HediffDef></descriptionHyperlinks>
+    <jobString>Installing a Firepower topology unit.</jobString>
+    <ingredients><li><filter><thingDefs><li>Aikun_TopologyFirepowerItem</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Aikun_TopologyFirepowerItem</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Brain</li></appliedOnFixedBodyParts>
+    <addsHediff>Aikun_TopologyFirepower</addsHediff>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <workerClass>Aikun.RecipeWorker_RemoveNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <isViolation>true</isViolation>
+    <defName>Aikun_RemoveTopologyFirepower</defName><label>remove topology unit (Firepower)</label>
+    <description>Remove the Firepower topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyFirepower</HediffDef></descriptionHyperlinks>
+    <jobString>Removing a Firepower topology unit.</jobString><removesHediff>Aikun_TopologyFirepower</removesHediff>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <defName>Aikun_InstallTopologyBlade</defName>
+    <label>install topology unit (Blade)</label>
+    <description>Install a Blade topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyBlade</HediffDef></descriptionHyperlinks>
+    <jobString>Installing a Blade topology unit.</jobString>
+    <ingredients><li><filter><thingDefs><li>Aikun_TopologyBladeItem</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Aikun_TopologyBladeItem</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Brain</li></appliedOnFixedBodyParts>
+    <addsHediff>Aikun_TopologyBlade</addsHediff>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <workerClass>Aikun.RecipeWorker_RemoveNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <isViolation>true</isViolation>
+    <defName>Aikun_RemoveTopologyBlade</defName><label>remove topology unit (Blade)</label>
+    <description>Remove the Blade topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyBlade</HediffDef></descriptionHyperlinks>
+    <jobString>Removing a Blade topology unit.</jobString><removesHediff>Aikun_TopologyBlade</removesHediff>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <defName>Aikun_InstallTopologyRestricted</defName>
+    <label>install topology unit (Restricted)</label>
+    <description>Install a Restricted topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyRestricted</HediffDef></descriptionHyperlinks>
+    <jobString>Installing a Restricted topology unit.</jobString>
+    <ingredients><li><filter><thingDefs><li>Aikun_TopologyRestrictedItem</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Aikun_TopologyRestrictedItem</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Brain</li></appliedOnFixedBodyParts>
+    <addsHediff>Aikun_TopologyRestricted</addsHediff>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <workerClass>Aikun.RecipeWorker_RemoveNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <isViolation>true</isViolation>
+    <defName>Aikun_RemoveTopologyRestricted</defName><label>remove topology unit (Restricted)</label>
+    <description>Remove the Restricted topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyRestricted</HediffDef></descriptionHyperlinks>
+    <jobString>Removing a Restricted topology unit.</jobString><removesHediff>Aikun_TopologyRestricted</removesHediff>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <defName>Aikun_InstallTopologyUnrestricted</defName>
+    <label>install topology unit (Unrestricted)</label>
+    <description>Install an Unrestricted topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyUnrestricted</HediffDef></descriptionHyperlinks>
+    <jobString>Installing an Unrestricted topology unit.</jobString>
+    <ingredients><li><filter><thingDefs><li>Aikun_TopologyUnrestrictedItem</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Aikun_TopologyUnrestrictedItem</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Brain</li></appliedOnFixedBodyParts>
+    <addsHediff>Aikun_TopologyUnrestricted</addsHediff>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <workerClass>Aikun.RecipeWorker_RemoveNeuralImplant</workerClass>
+    <recipeUsers Inherit="False"><li>Aikun_Race</li></recipeUsers>
+    <workAmount>2500</workAmount>
+    <isViolation>true</isViolation>
+    <defName>Aikun_RemoveTopologyUnrestricted</defName><label>remove topology unit (Unrestricted)</label>
+    <description>Remove the Unrestricted topology unit.</description>
+    <descriptionHyperlinks><HediffDef>Aikun_TopologyUnrestricted</HediffDef></descriptionHyperlinks>
+    <jobString>Removing an Unrestricted topology unit.</jobString><removesHediff>Aikun_TopologyUnrestricted</removesHediff>
+  </RecipeDef>
+</Defs>

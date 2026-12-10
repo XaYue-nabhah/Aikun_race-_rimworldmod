@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BackstoryDef>
+    <defName>Aikun_BS_WandererChild_PodFoundling</defName>
+    <slot>Childhood</slot>
+    <title>Little Ikun wanderer</title>
+    <titleShort>Foundling</titleShort>
+    <description>[PAWN_nameDef] was abandoned soon after birth. Someone sent her down to the surface in a transport pod. A band of wanderers found her there and raised her as their own.</description>
+    <spawnCategories>
+      <li>Aikun_Child_Wanderer</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Social>-4</Social>
+      <Intellectual>-4</Intellectual>
+      <Crafting>4</Crafting>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_WandererAdult_WantedChemist</defName>
+    <slot>Adulthood</slot>
+    <title>Wanted Ikun chemist</title>
+    <titleShort>Chemist</titleShort>
+    <description>[PAWN_nameDef] set out to develop a painkiller that people could take without getting hooked. Certain people had a lot to lose if she succeeded. She lost her job, and now she's wanted on a trumped-up charge of manufacturing illegal drugs.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_Wanderer</li>
+      <li>Aikun_Adult_OrbitalResident</li>
+      <li>Aikun_Adult_StationCivilian</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Medicine>18</Medicine>
+      <Crafting>2</Crafting>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_WandererAdult_Scavenger</defName>
+    <slot>Adulthood</slot>
+    <title>Wandering Ikun scavenger</title>
+    <titleShort>Scavenger</titleShort>
+    <description>After she was thrown off the satellite, [PAWN_nameDef] made a living picking through scrap. A local band of wanderers took her in, and [PAWN_nameDef] started salvaging materials for their engineers.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_Wanderer</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Melee>8</Melee>
+      <Crafting>1</Crafting>
+      <Intellectual>1</Intellectual>
+      <Medicine>1</Medicine>
+      <Cooking>3</Cooking>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_WandererAdult_Engineer</defName>
+    <slot>Adulthood</slot>
+    <title>Wandering Ikun engineer</title>
+    <titleShort>Engineer</titleShort>
+    <description>Years on the road gave [PAWN_nameDef] a fascination with machinery. She started cobbling together all sorts of unorthodox gear for her companions. Her proudest invention is a pair of overalls that can launch a basketball.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_Wanderer</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Crafting>14</Crafting>
+      <Intellectual>3</Intellectual>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_WandererAdult_Gourmand</defName>
+    <slot>Adulthood</slot>
+    <title>Wandering Ikun gourmand</title>
+    <titleShort>Gourmand</titleShort>
+    <description>[PAWN_nameDef] made so many outlandish requests at the satellite's restaurants that every last one of them blacklisted her. She had to take her appetite down to the surface, where she roams in search of good food. She once had the nerve to ask a Milira to cook for her!</description>
+    <spawnCategories>
+      <li>Aikun_Adult_Wanderer</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Cooking>16</Cooking>
+      <Social>-6</Social>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_WandererAdult_TouringIdol</defName>
+    <slot>Adulthood</slot>
+    <title>Wandering Ikun idol</title>
+    <titleShort>Touring idol</titleShort>
+    <description>[PAWN_nameDef] trained for two and a half years to become an idol, but no talent agency would sign her. She went down to the surface, ready to give up. To her surprise, the wanderers loved her act. Now [PAWN_nameDef] takes her show from one wanderer camp to the next.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_Wanderer</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Artistic>16</Artistic>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_WandererAdult_FamilyDefender</defName>
+    <slot>Adulthood</slot>
+    <title>Ikun defender of the family</title>
+    <titleShort>Protector</titleShort>
+    <description>[PAWN_nameDef] considers the other wanderers her family. She's bloodied her fists many times for their sake.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_Wanderer</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Melee>16</Melee>
+      <Social>4</Social>
+      <Shooting>-10</Shooting>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_WandererAdult_Fighter</defName>
+    <slot>Adulthood</slot>
+    <title>Wandering Ikun fighter</title>
+    <titleShort>Fighter</titleShort>
+    <description>[PAWN_nameDef] joined the wanderers to grow stronger. Today she's one of the fighters the others count on.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_Wanderer</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Shooting>8</Shooting>
+      <Melee>8</Melee>
+      <Social>-10</Social>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_WandererAdult_RetiredBodyguard</defName>
+    <slot>Adulthood</slot>
+    <title>Ikun bodyguard in seclusion</title>
+    <titleShort>Ex-bodyguard</titleShort>
+    <description>[PAWN_nameDef] got sick of guarding those damned councilors. She hung up her armor and settled into a quiet life among the wanderers. The longer she lived with them, the less she recognized the villains in the satellite's propaganda. She's quietly resolved to defend these people if the day comes, even if it leads the people who want her dead straight to her door.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_WandererElite</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Shooting>20</Shooting>
+      <Melee>20</Melee>
+      <Medicine>10</Medicine>
+      <Social>-20</Social>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>Aikun_BS_WandererAdult_VeteranVanguard</defName>
+    <slot>Adulthood</slot>
+    <title>Ikun veteran of the wanderer vanguard</title>
+    <titleShort>Vanguard</titleShort>
+    <description>[PAWN_nameDef] tested herself in the thick of battle. One after another, the fighters who stood beside her are gone. She alone is still standing.</description>
+    <spawnCategories>
+      <li>Aikun_Adult_WandererElite</li>
+    </spawnCategories>
+    <requiresSpawnCategory>true</requiresSpawnCategory>
+    <skillGains>
+      <Shooting>20</Shooting>
+      <Melee>20</Melee>
+      <Medicine>10</Medicine>
+      <Social>-20</Social>
+    </skillGains>
+  </BackstoryDef>
+</Defs>

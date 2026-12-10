@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RulePackDef>
+    <defName>Aikun_NamerPerson</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;[AikunGiven] [AikunSurname]</li>
+      </rulesStrings>
+      <rulesFiles>
+        <li>AikunGiven-&gt;Names/Aikun_GivenNames</li>
+        <li>AikunSurname-&gt;Names/Aikun_Surnames</li>
+      </rulesFiles>
+    </rulePack>
+  </RulePackDef>
+</Defs>
