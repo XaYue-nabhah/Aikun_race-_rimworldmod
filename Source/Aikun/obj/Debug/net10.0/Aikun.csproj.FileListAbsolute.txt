@@ -1,0 +1,10 @@
+G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.csproj.AssemblyReference.cache
+G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.GeneratedMSBuildEditorConfig.editorconfig
+G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.csproj.CoreCompileInputs.cache
+G:\dsh-work\IkunRace\Source\Aikun\bin\Debug\net10.0\Aikun.deps.json
+G:\dsh-work\IkunRace\Source\Aikun\bin\Debug\net10.0\Aikun.dll
+G:\dsh-work\IkunRace\Source\Aikun\bin\Debug\net10.0\Aikun.pdb
+G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.dll
+G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\refint\Aikun.dll
+G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.pdb
+G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\ref\Aikun.dll

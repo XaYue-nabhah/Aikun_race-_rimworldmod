@@ -1,0 +1,16 @@
+G:\dsh-work\IkunRace\Source\Aikun\bin\Release\net10.0\Aikun.deps.json
+G:\dsh-work\IkunRace\Source\Aikun\bin\Release\net10.0\Aikun.dll
+G:\dsh-work\IkunRace\Source\Aikun\bin\Release\net10.0\Aikun.pdb
+G:\dsh-work\IkunRace\Source\Aikun\obj\Release\net10.0\Aikun.csproj.AssemblyReference.cache
+G:\dsh-work\IkunRace\Source\Aikun\obj\Release\net10.0\Aikun.GeneratedMSBuildEditorConfig.editorconfig
+G:\dsh-work\IkunRace\Source\Aikun\obj\Release\net10.0\Aikun.csproj.CoreCompileInputs.cache
+G:\dsh-work\IkunRace\Source\Aikun\obj\Release\net10.0\Aikun.dll
+G:\dsh-work\IkunRace\Source\Aikun\obj\Release\net10.0\refint\Aikun.dll
+G:\dsh-work\IkunRace\Source\Aikun\obj\Release\net10.0\Aikun.pdb
+G:\dsh-work\IkunRace\Source\Aikun\obj\Release\net10.0\ref\Aikun.dll
+C:\Users\q2173\AppData\Local\Temp\dsh-HW0lqP\Aikun-Faction-CompileCheck\Aikun.deps.json
+C:\Users\q2173\AppData\Local\Temp\dsh-HW0lqP\Aikun-Faction-CompileCheck\Aikun.dll
+C:\Users\q2173\AppData\Local\Temp\dsh-HW0lqP\Aikun-Faction-CompileCheck\Aikun.pdb
+G:\dsh-work\build\neural-validation\Aikun.deps.json
+G:\dsh-work\build\neural-validation\Aikun.dll
+G:\dsh-work\build\neural-validation\Aikun.pdb
