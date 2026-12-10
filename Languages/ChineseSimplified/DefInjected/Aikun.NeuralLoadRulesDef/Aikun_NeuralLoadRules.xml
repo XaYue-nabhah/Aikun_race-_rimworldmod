@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_NeuralLoadRules.label>神经负荷规则</Aikun_NeuralLoadRules.label>
+  <Aikun_NeuralLoadRules.description>定义神经负荷基础上限、结算时间与超载可能产生的效果。</Aikun_NeuralLoadRules.description>
+</LanguageData>

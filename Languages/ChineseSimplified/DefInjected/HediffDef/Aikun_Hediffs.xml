@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_PsychicDamage.label>心灵损伤</Aikun_PsychicDamage.label>
+  <Aikun_PsychicDamage.description>来自恕凪的累积心灵压力。</Aikun_PsychicDamage.description>
+  <Aikun_PsychicDamageCooldown.label>心灵免疫</Aikun_PsychicDamageCooldown.label>
+  <Aikun_PsychicDamageCooldown.description>暂时免疫后续的恕凪心灵损伤。</Aikun_PsychicDamageCooldown.description>
+  <Aikun_PsychicInjury.label>心灵创伤</Aikun_PsychicInjury.label>
+  <Aikun_PsychicInjury.labelNoun>心灵创伤</Aikun_PsychicInjury.labelNoun>
+  <Aikun_PsychicInjury.description>由恕凪心灵爆发造成的创伤。</Aikun_PsychicInjury.description>
+</LanguageData>

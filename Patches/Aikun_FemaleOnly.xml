@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Affect only the Ikun race's normal random gender generation. -->
+  <!-- Enforce zero male probability; HAR's generation postfix locks exact 0/1 values. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Aikun_Race"]/alienRace/generalSettings/maleGenderProbability</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Aikun_Race"]/alienRace/generalSettings/maleGenderProbability</xpath>
+      <value>
+        <maleGenderProbability>0</maleGenderProbability>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Aikun_Race"]/alienRace/generalSettings</xpath>
+      <value>
+        <maleGenderProbability>0</maleGenderProbability>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

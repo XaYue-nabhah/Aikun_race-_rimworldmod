@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_SurgeryConfig>Neural implant configuration is missing or invalid.</Aikun_SurgeryConfig>
+  <Aikun_SurgeryBrain>A valid brain is required for this neural implant.</Aikun_SurgeryBrain>
+  <Aikun_SurgeryPart>The required body part is missing or unavailable.</Aikun_SurgeryPart>
+  <Aikun_SurgeryDuplicate>A topology unit is already installed.</Aikun_SurgeryDuplicate>
+  <Aikun_SurgeryRequiresUnit>Install a topology unit before installing this neural implant.</Aikun_SurgeryRequiresUnit>
+  <Aikun_SurgeryDependents>Remove dependent neural implants before removing this topology unit.</Aikun_SurgeryDependents>
+  <Aikun_SurgeryPreview>{0} - projected neural load: {1}; capacity: {2}.</Aikun_SurgeryPreview>
+  <Aikun_SurgeryPreviewOver>{0} — projected neural load: {1}; capacity: {2} (over capacity).</Aikun_SurgeryPreviewOver>
+  <Aikun_TopologyDependentsRemain>Remove dependent neural implants before this operation.</Aikun_TopologyDependentsRemain>
+  <Aikun_NeuralBrainLoad>Neural load from installed Aikun brain implants.</Aikun_NeuralBrainLoad>
+  <Aikun_NeuralBrainCapacity>Neural load capacity.</Aikun_NeuralBrainCapacity>
+  <Aikun_NeuralInstabilityBlocked>The topology unit's berserk attempt was blocked by mental-state restrictions.</Aikun_NeuralInstabilityBlocked>
+</LanguageData>

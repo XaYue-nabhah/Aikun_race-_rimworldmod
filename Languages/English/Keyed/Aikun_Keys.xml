@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AikunLizhiTip>Regenerates {1} Lizhi per second when mood is above {0}</AikunLizhiTip>
+  <AikunSettingsOffsets>Lizhi settings</AikunSettingsOffsets>
+  <AikunSettingsMentalStateIntercept>Enable mental state interception</AikunSettingsMentalStateIntercept>
+  <AikunSettingsPsychicHook>Enable psychic damage hook</AikunSettingsPsychicHook>
+  <AikunSettingsDebug>Debug logging</AikunSettingsDebug>
+  <AikunSettingsReset>Reset to defaults</AikunSettingsReset>
+  <LizhiMoodThresholdLabel>Mood recovery threshold</LizhiMoodThresholdLabel>
+  <LizhiRecoveryLabel>Recovery rate (points/sec)</LizhiRecoveryLabel>
+  <LizhiCostLabel>Lizhi cost multiplier</LizhiCostLabel>
+  <Aikun_LizhiBar>Lizhi</Aikun_LizhiBar>
+  <Aikun_LizhiFull>Full</Aikun_LizhiFull>
+  <Aikun_LizhiRate>Recovering: {0}/sec</Aikun_LizhiRate>
+  <Aikun_LizhiPaused>Recovery paused</Aikun_LizhiPaused>
+  <Aikun_MingToggle>Ming</Aikun_MingToggle>
+  <Aikun_MingToggleDesc>Ming passively reduces incoming damage once learned. Activating it consumes Lizhi to add sharp, blunt and heat armor.</Aikun_MingToggleDesc>
+  <Aikun_OmenStatusLearned>learned</Aikun_OmenStatusLearned>
+  <Aikun_OmenStatusActive>active</Aikun_OmenStatusActive>
+  <Aikun_OmenStatusMastery>Mastery: {0}</Aikun_OmenStatusMastery>
+  <Aikun_OmenShuPsychicFraction>Psychic buildup before target sensitivity: {0} of damage dealt</Aikun_OmenShuPsychicFraction>
+  <Aikun_MingCost>Consumes {0} Lizhi/sec at {1} mastery</Aikun_MingCost>
+  <Aikun_MingLearned>Learned Ming</Aikun_MingLearned>
+  <Aikun_ShuLearned>Learned Shu</Aikun_ShuLearned>
+  <Aikun_MingRequiresDraft>Requires drafted state</Aikun_MingRequiresDraft>
+  <Aikun_ShuToggle>Shu</Aikun_ShuToggle>
+  <Aikun_ShuToggleDesc>Activate Shu. Deal additional psychic damage when attacking.</Aikun_ShuToggleDesc>
+  <Aikun_ShuDisabled>Psychic damage hook is disabled</Aikun_ShuDisabled>
+  <Aikun_NotEnoughLizhi>Not enough Lizhi</Aikun_NotEnoughLizhi>
+  <Aikun_MingNotEnoughLizhi>Not enough Lizhi to maintain Ming</Aikun_MingNotEnoughLizhi>
+  <Aikun_ShuNotEnoughLizhi>Not enough Lizhi to support Shu</Aikun_ShuNotEnoughLizhi>
+  <Aikun_TailSpeedFactor>Tail feathers provide a movement speed bonus</Aikun_TailSpeedFactor>
+  <Aikun_MingDamageReduction>Ming: {0}% less incoming damage</Aikun_MingDamageReduction>
+  <Aikun_MingArmor>Ming: +{0}% armor</Aikun_MingArmor>
+  <Aikun_ShuFactor>Shu: {0}</Aikun_ShuFactor>
+  <Aikun_MentalStateIntercepted>{0} intercepted a mental state by spending Lizhi</Aikun_MentalStateIntercepted>
+  <Aikun_PsychicDamageBurst>{0} suffered a psychic damage burst!</Aikun_PsychicDamageBurst>
+  <Aikun_PsychicCharge>Psychic charge: {0}/{1}</Aikun_PsychicCharge>
+  <Aikun_PsychicImmune>Immune to psychic damage</Aikun_PsychicImmune>
+  <Aikun_SurgeryRace>This surgery is only available for Aikun pawns.</Aikun_SurgeryRace>
+  <Aikun_SurgeryConfig>The implant has no valid neural-load configuration.</Aikun_SurgeryConfig>
+  <Aikun_SurgeryBrain>A topology unit must be installed in a valid brain part.</Aikun_SurgeryBrain>
+  <Aikun_SurgeryPart>The selected body part is unavailable or does not contain this implant.</Aikun_SurgeryPart>
+  <Aikun_SurgeryDuplicate>A neural topology unit is already installed; remove it before installing another.</Aikun_SurgeryDuplicate>
+  <Aikun_SurgeryRequiresUnit>A neural topology unit must be installed first.</Aikun_SurgeryRequiresUnit>
+  <Aikun_SurgeryDependents>Remove implants that depend on this topology unit first.</Aikun_SurgeryDependents>
+  <Aikun_SurgeryPreview>{0} (projected neural load: {1} / capacity: {2})</Aikun_SurgeryPreview>
+  <Aikun_SurgeryPreviewOver>{0} (projected neural load: {1} / capacity: {2}; overload)</Aikun_SurgeryPreviewOver>
+</LanguageData>

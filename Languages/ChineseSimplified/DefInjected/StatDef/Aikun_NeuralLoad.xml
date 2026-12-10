@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_NeuralLoad.label>神经负荷值</Aikun_NeuralLoad.label>
+  <Aikun_NeuralLoad.description>当前已安装且有效的艾昆植入物所产生的神经负荷。</Aikun_NeuralLoad.description>
+  <Aikun_NeuralLoad.formatString>{0} 点</Aikun_NeuralLoad.formatString>
+  <Aikun_NeuralLoadCapacity.label>神经负荷上限</Aikun_NeuralLoadCapacity.label>
+  <Aikun_NeuralLoadCapacity.description>艾昆族个体可承受的最大神经负荷。</Aikun_NeuralLoadCapacity.description>
+  <Aikun_NeuralLoadCapacity.formatString>{0} 点</Aikun_NeuralLoadCapacity.formatString>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_PsychicDamage.label>psychic damage</Aikun_PsychicDamage.label>
+  <Aikun_PsychicDamage.description>Accumulated psychic pressure from Shu.</Aikun_PsychicDamage.description>
+  <Aikun_PsychicDamageCooldown.label>psychic immunity</Aikun_PsychicDamageCooldown.label>
+  <Aikun_PsychicDamageCooldown.description>Temporarily immune to further Shu psychic damage.</Aikun_PsychicDamageCooldown.description>
+  <Aikun_PsychicInjury.label>psychic injury</Aikun_PsychicInjury.label>
+  <Aikun_PsychicInjury.labelNoun>psychic injury</Aikun_PsychicInjury.labelNoun>
+  <Aikun_PsychicInjury.description>Injury caused by a Shu psychic burst.</Aikun_PsychicInjury.description>
+</LanguageData>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AikunLizhiTip>心情高于 {0} 时每秒恢复 {1} 点黎质</AikunLizhiTip>
+  <AikunSettingsOffsets>黎质设置</AikunSettingsOffsets>
+  <AikunSettingsMentalStateIntercept>启用精神状态拦截</AikunSettingsMentalStateIntercept>
+  <AikunSettingsPsychicHook>启用心灵损伤钩子</AikunSettingsPsychicHook>
+  <AikunSettingsDebug>调试日志</AikunSettingsDebug>
+  <AikunSettingsReset>恢复默认值</AikunSettingsReset>
+  <LizhiMoodThresholdLabel>回复所需心情阈值</LizhiMoodThresholdLabel>
+  <LizhiRecoveryLabel>恢复速度（点/秒）</LizhiRecoveryLabel>
+  <LizhiCostLabel>消耗倍率</LizhiCostLabel>
+  <Aikun_LizhiBar>黎质</Aikun_LizhiBar>
+  <Aikun_LizhiFull>已充满</Aikun_LizhiFull>
+  <Aikun_LizhiRate>恢复中：{0} 点/秒</Aikun_LizhiRate>
+  <Aikun_LizhiPaused>暂停恢复</Aikun_LizhiPaused>
+  <Aikun_MingToggle>权洺</Aikun_MingToggle>
+  <Aikun_MingToggleDesc>习得权洺后被动降低承伤。激活后持续消耗黎质，提高尖锐、钝击和热护甲。</Aikun_MingToggleDesc>
+  <Aikun_OmenStatusLearned>已习得</Aikun_OmenStatusLearned>
+  <Aikun_OmenStatusActive>已激活</Aikun_OmenStatusActive>
+  <Aikun_OmenStatusMastery>熟练度：{0}</Aikun_OmenStatusMastery>
+  <Aikun_OmenShuPsychicFraction>心灵蓄积：造成伤害的 {0}（尚未计入目标心灵敏感度）</Aikun_OmenShuPsychicFraction>
+  <Aikun_MingCost>每秒消耗 {0} 点黎质，熟练度 {1}</Aikun_MingCost>
+  <Aikun_MingLearned>已习得权洺</Aikun_MingLearned>
+  <Aikun_ShuLearned>已习得恕凪</Aikun_ShuLearned>
+  <Aikun_MingRequiresDraft>需要征召状态</Aikun_MingRequiresDraft>
+  <Aikun_ShuToggle>恕凪</Aikun_ShuToggle>
+  <Aikun_ShuToggleDesc>激活恕凪。造成伤害时附加心灵损伤。</Aikun_ShuToggleDesc>
+  <Aikun_ShuDisabled>心灵损伤钩子已禁用</Aikun_ShuDisabled>
+  <Aikun_NotEnoughLizhi>黎质不足</Aikun_NotEnoughLizhi>
+  <Aikun_MingNotEnoughLizhi>黎质不足以维持权洺</Aikun_MingNotEnoughLizhi>
+  <Aikun_ShuNotEnoughLizhi>黎质不足以支撑恕凪</Aikun_ShuNotEnoughLizhi>
+  <Aikun_TailSpeedFactor>尾羽提供移动速度加成</Aikun_TailSpeedFactor>
+  <Aikun_MingDamageReduction>权洺：承伤降低 {0}%</Aikun_MingDamageReduction>
+  <Aikun_MingArmor>权洺：护甲 +{0}%</Aikun_MingArmor>
+  <Aikun_ShuFactor>恕凪：{0}</Aikun_ShuFactor>
+  <Aikun_MentalStateIntercepted>{0} 通过消耗黎质拦截了一次精神状态</Aikun_MentalStateIntercepted>
+  <Aikun_PsychicDamageBurst>{0} 承受了心灵爆发！</Aikun_PsychicDamageBurst>
+  <Aikun_PsychicCharge>心灵蓄能：{0}/{1}</Aikun_PsychicCharge>
+  <Aikun_PsychicImmune>免疫心灵损伤</Aikun_PsychicImmune>
+  <Aikun_SurgeryRace>手术仅适用于艾昆族群体。</Aikun_SurgeryRace>
+  <Aikun_SurgeryConfig>植入物缺少有效的神经负荷配置。</Aikun_SurgeryConfig>
+  <Aikun_SurgeryBrain>神经括扑单元必须安装在完整的大脑上。</Aikun_SurgeryBrain>
+  <Aikun_SurgeryPart>所选身体部位不可用或未安装该植入物。</Aikun_SurgeryPart>
+  <Aikun_SurgeryDuplicate>已安装一个神经括扑单元；必须先移除现有单元。</Aikun_SurgeryDuplicate>
+  <Aikun_SurgeryRequiresUnit>必须先安装神经括扑单元。</Aikun_SurgeryRequiresUnit>
+  <Aikun_SurgeryDependents>请先移除依赖该括扑单元的仿生植入物。</Aikun_SurgeryDependents>
+  <Aikun_SurgeryPreview>{0}（预计神经负荷：{1} / 上限：{2}）</Aikun_SurgeryPreview>
+  <Aikun_SurgeryPreviewOver>{0}（预计神经负荷：{1} / 上限：{2}，超载）</Aikun_SurgeryPreviewOver>
+</LanguageData>

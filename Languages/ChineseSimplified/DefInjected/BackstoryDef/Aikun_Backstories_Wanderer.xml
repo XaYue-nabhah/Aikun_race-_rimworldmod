@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_BS_WandererChild_PodFoundling.title>艾昆小小流浪鸡</Aikun_BS_WandererChild_PodFoundling.title>
+  <Aikun_BS_WandererChild_PodFoundling.titleShort>流浪小鸡</Aikun_BS_WandererChild_PodFoundling.titleShort>
+  <Aikun_BS_WandererChild_PodFoundling.description>[PAWN_nameDef]出生后就被抛弃了，她被一个运输仓发射到地面，然后被一群流浪者找到并抚养起来。</Aikun_BS_WandererChild_PodFoundling.description>
+
+  <Aikun_BS_WandererAdult_WantedChemist.title>艾昆族被通缉的化学家</Aikun_BS_WandererAdult_WantedChemist.title>
+  <Aikun_BS_WandererAdult_WantedChemist.titleShort>化学家</Aikun_BS_WandererAdult_WantedChemist.titleShort>
+  <Aikun_BS_WandererAdult_WantedChemist.description>[PAWN_nameDef]致力于研发出一种不再有成瘾性的止痛药物，但这一举动实打实的危害到了某些人的利益，于是她丢了工作，又被冠以私制违禁品的罪名通缉。</Aikun_BS_WandererAdult_WantedChemist.description>
+
+  <Aikun_BS_WandererAdult_Scavenger.title>艾昆族流浪拾荒者</Aikun_BS_WandererAdult_Scavenger.title>
+  <Aikun_BS_WandererAdult_Scavenger.titleShort>拾荒者</Aikun_BS_WandererAdult_Scavenger.titleShort>
+  <Aikun_BS_WandererAdult_Scavenger.description>[PAWN_nameDef]被赶出卫星之后就开始了自己的拾荒生活，之后被当地的流浪群体接纳，[PAWN_nameDef]开始为流浪者工程师们拾荒收集材料。</Aikun_BS_WandererAdult_Scavenger.description>
+
+  <Aikun_BS_WandererAdult_Engineer.title>艾昆族流浪工程师</Aikun_BS_WandererAdult_Engineer.title>
+  <Aikun_BS_WandererAdult_Engineer.titleShort>工程师</Aikun_BS_WandererAdult_Engineer.titleShort>
+  <Aikun_BS_WandererAdult_Engineer.description>[PAWN_nameDef]在长期的流浪生活中对机械燃起了浓厚的兴趣，于是她开始为自己的同伴们制造各种各样的野路子装备，她最得意的作品是一件具有发射篮球功能的背带裤。</Aikun_BS_WandererAdult_Engineer.description>
+
+  <Aikun_BS_WandererAdult_Gourmand.title>艾昆族流浪老饕</Aikun_BS_WandererAdult_Gourmand.title>
+  <Aikun_BS_WandererAdult_Gourmand.titleShort>老饕</Aikun_BS_WandererAdult_Gourmand.titleShort>
+  <Aikun_BS_WandererAdult_Gourmand.description>[PAWN_nameDef]由于经常给卫星上的餐厅提一些匪夷所思的要求被拉入了集体黑名单，于是她只能来到地表，到处收集可口的美食，她甚至敢要求一位米莉拉做饭！</Aikun_BS_WandererAdult_Gourmand.description>
+
+  <Aikun_BS_WandererAdult_TouringIdol.title>艾昆族流浪偶像</Aikun_BS_WandererAdult_TouringIdol.title>
+  <Aikun_BS_WandererAdult_TouringIdol.titleShort>巡演偶像</Aikun_BS_WandererAdult_TouringIdol.titleShort>
+  <Aikun_BS_WandererAdult_TouringIdol.description>[PAWN_nameDef]原本是一位偶像练习生，但在练习两年半后还没能加入事务所，心灰意冷的她来到了地面，没想到流浪者群体给予了她高度肯定，于是[PAWN_nameDef]开始在各个流浪者据点流动演出。</Aikun_BS_WandererAdult_TouringIdol.description>
+
+  <Aikun_BS_WandererAdult_FamilyDefender.title>艾昆族流浪家人侠</Aikun_BS_WandererAdult_FamilyDefender.title>
+  <Aikun_BS_WandererAdult_FamilyDefender.titleShort>家人侠</Aikun_BS_WandererAdult_FamilyDefender.titleShort>
+  <Aikun_BS_WandererAdult_FamilyDefender.description>[PAWN_nameDef]将其他流浪者视为自己的家人，为了自己的家人，她的拳头已经沾满了鲜血。</Aikun_BS_WandererAdult_FamilyDefender.description>
+
+  <Aikun_BS_WandererAdult_Fighter.title>艾昆族流浪战士</Aikun_BS_WandererAdult_Fighter.title>
+  <Aikun_BS_WandererAdult_Fighter.titleShort>流浪战士</Aikun_BS_WandererAdult_Fighter.titleShort>
+  <Aikun_BS_WandererAdult_Fighter.description>[PAWN_nameDef]为了追寻力量加入了流浪者群体，现在她成为了流浪者的中坚力量。</Aikun_BS_WandererAdult_Fighter.description>
+
+  <Aikun_BS_WandererAdult_RetiredBodyguard.title>艾昆族隐居内卫</Aikun_BS_WandererAdult_RetiredBodyguard.title>
+  <Aikun_BS_WandererAdult_RetiredBodyguard.titleShort>隐居内卫</Aikun_BS_WandererAdult_RetiredBodyguard.titleShort>
+  <Aikun_BS_WandererAdult_RetiredBodyguard.description>[PAWN_nameDef]厌倦了保护那些该死的议员，于是她卸甲归田，加入了流浪者。在长久的相处之中，她发现很多流浪者们并没有卫星宣传的那么坏，她暗下决定，必要时刻她会出手保护这些人。即使这样会让那些想杀了她的家伙们引来。</Aikun_BS_WandererAdult_RetiredBodyguard.description>
+
+  <Aikun_BS_WandererAdult_VeteranVanguard.title>艾昆族流浪历战先锋</Aikun_BS_WandererAdult_VeteranVanguard.title>
+  <Aikun_BS_WandererAdult_VeteranVanguard.titleShort>历战先锋</Aikun_BS_WandererAdult_VeteranVanguard.titleShort>
+  <Aikun_BS_WandererAdult_VeteranVanguard.description>[PAWN_nameDef]在战火中洗礼自己，她身边的人走了一批又一批，唯有她屹立不倒。</Aikun_BS_WandererAdult_VeteranVanguard.description>
+</LanguageData>

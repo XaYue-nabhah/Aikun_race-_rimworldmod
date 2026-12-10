@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_NeuralResponseDelay.label>神经响应延迟</Aikun_NeuralResponseDelay.label>
+  <Aikun_NeuralResponseDelay.description>神经负荷过载导致动作迟缓。操作能力上限降至 50%，全局工作速度降至正常值的五分之一。</Aikun_NeuralResponseDelay.description>
+
+  <Aikun_NeuralCognitionCollapse.label>思考能力崩坏</Aikun_NeuralCognitionCollapse.label>
+  <Aikun_NeuralCognitionCollapse.description>神经负荷过载扰乱思维。意识上限降至 75%，效果持续期间无法获得学习经验。</Aikun_NeuralCognitionCollapse.description>
+
+  <Aikun_NeuralCombatImpairment.label>战斗能力受限</Aikun_NeuralCombatImpairment.label>
+  <Aikun_NeuralCombatImpairment.description>神经负荷过载损害战斗反射。近战伤害、闪避率和命中率降至正常值的四分之一；瞄准与远程射击间隔所需时间加倍。</Aikun_NeuralCombatImpairment.description>
+</LanguageData>

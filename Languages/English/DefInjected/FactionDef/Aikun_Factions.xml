@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_OrbitalColony.label>Ikun orbital colony</Aikun_OrbitalColony.label>
+  <Aikun_OrbitalColony.description>Families aboard the colony satellite tend hydroponic farms and run workshops and shops. The council governs the colony, while its security department patrols the decks and inspects cargo bound for the ground stations.</Aikun_OrbitalColony.description>
+  <Aikun_OrbitalColony.pawnSingular>orbital colonist</Aikun_OrbitalColony.pawnSingular>
+  <Aikun_OrbitalColony.pawnsPlural>orbital colonists</Aikun_OrbitalColony.pawnsPlural>
+  <Aikun_OrbitalColony.leaderTitle>council speaker</Aikun_OrbitalColony.leaderTitle>
+
+  <Aikun_GroundStation.label>Ikun ground station</Aikun_GroundStation.label>
+  <Aikun_GroundStation.description>The satellite relies on its ground stations for food, ore and manufactured parts. Farmers and machinists work alongside military crews who guard the stations and their shipments.</Aikun_GroundStation.description>
+  <Aikun_GroundStation.pawnSingular>station member</Aikun_GroundStation.pawnSingular>
+  <Aikun_GroundStation.pawnsPlural>station members</Aikun_GroundStation.pawnsPlural>
+  <Aikun_GroundStation.leaderTitle>station chief</Aikun_GroundStation.leaderTitle>
+
+  <Aikun_Wanderers.label>Ikun wanderer bands</Aikun_Wanderers.label>
+  <Aikun_Wanderers.description>Exiles and runaways from the satellite and its ground stations have built camps of their own. Scavengers supply their workshops, traveling performers visit the camps, and veterans defend the people who took them in.</Aikun_Wanderers.description>
+  <Aikun_Wanderers.pawnSingular>Ikun wanderer</Aikun_Wanderers.pawnSingular>
+  <Aikun_Wanderers.pawnsPlural>Ikun wanderers</Aikun_Wanderers.pawnsPlural>
+  <Aikun_Wanderers.leaderTitle>band leader</Aikun_Wanderers.leaderTitle>
+</LanguageData>

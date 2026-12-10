@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_Colonist.label>Ikun colonist</Aikun_Colonist.label>
+  <Aikun_OrbitalSecurity.label>Ikun security officer</Aikun_OrbitalSecurity.label>
+  <Aikun_OrbitalResident.label>Ikun satellite resident</Aikun_OrbitalResident.label>
+  <Aikun_OrbitalCouncil.label>Ikun council member</Aikun_OrbitalCouncil.label>
+  <Aikun_OrbitalElite.label>Ikun satellite elite</Aikun_OrbitalElite.label>
+  <Aikun_RepublicSoldier.label>Ikun Republic soldier</Aikun_RepublicSoldier.label>
+  <Aikun_StationMember.label>Ikun ground station member</Aikun_StationMember.label>
+  <Aikun_StationSoldier.label>Ikun ground soldier</Aikun_StationSoldier.label>
+  <Aikun_WandererMember.label>Ikun wanderer</Aikun_WandererMember.label>
+  <Aikun_WandererElite.label>Ikun elite wanderer</Aikun_WandererElite.label>
+</LanguageData>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ThingDef.Aikun_TopologyPhoenixItem><label>神经括扑单元「凤凰」</label><description>艾昆共和国制造的神经括扑单元，可修复脑部损伤。</description></ThingDef.Aikun_TopologyPhoenixItem>
+  <ThingDef.Aikun_TopologyWhiteFeatherItem><label>神经括扑单元「白羽」</label><description>艾昆共和国制造的神经括扑单元，专精机动强化。</description></ThingDef.Aikun_TopologyWhiteFeatherItem>
+  <ThingDef.Aikun_TopologyBerserkerItem><label>神经括扑单元「狂战」</label><description>艾昆共和国制造的神经括扑单元，专精战斗强化。</description></ThingDef.Aikun_TopologyBerserkerItem>
+  <ThingDef.Aikun_TopologyBalancedItem><label>神经括扑单元「均衡」</label><description>殖民卫星治安部的基础型神经括扑单元。</description></ThingDef.Aikun_TopologyBalancedItem>
+  <ThingDef.Aikun_TopologyFirepowerItem><label>神经括扑单元「火力」</label><description>殖民卫星治安部的远程型神经括扑单元。</description></ThingDef.Aikun_TopologyFirepowerItem>
+  <ThingDef.Aikun_TopologyBladeItem><label>神经括扑单元「利刃」</label><description>殖民卫星治安部的近战型神经括扑单元。</description></ThingDef.Aikun_TopologyBladeItem>
+  <ThingDef.Aikun_TopologyRestrictedItem><label>流浪者制神经括扑单元「受限」</label><description>流浪者 AI 制造的神经括扑单元，内置 AI 已受限。</description></ThingDef.Aikun_TopologyRestrictedItem>
+  <ThingDef.Aikun_TopologyUnrestrictedItem><label>流浪者制神经括扑单元「无限制」</label><description>流浪者 AI 制造的神经括扑单元，可能反客为主。</description></ThingDef.Aikun_TopologyUnrestrictedItem>
+</LanguageData>
+
