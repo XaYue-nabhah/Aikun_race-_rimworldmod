@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/HediffDef[defName="Aikun_SatelliteSignalAmplifier"]</xpath>
+    <value>
+      <stages>
+        <li>
+          <minSeverity>0</minSeverity>
+          <statOffsets>
+            <MechBandwidth>40</MechBandwidth>
+            <MechControlGroups>6</MechControlGroups>
+            <WorkSpeedGlobalOffsetMech>.50</WorkSpeedGlobalOffsetMech>
+          </statOffsets>
+          <statFactors>
+            <MechFormingSpeed>3</MechFormingSpeed>
+            <MechRepairSpeed>3</MechRepairSpeed>
+          </statFactors>
+        </li>
+      </stages>
+    </value>
+  </Operation>
+</Patch>

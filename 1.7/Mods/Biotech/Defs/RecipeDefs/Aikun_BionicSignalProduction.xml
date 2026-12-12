@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef>
+    <defName>Aikun_MakeSatelliteSignalAmplifier</defName>
+    <label>make Ikun satellite signal amplifier</label>
+    <description>Assemble an Ikun satellite signal amplifier.</description>
+    <workAmount>600</workAmount>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>150</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SignalChip</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <products>
+      <Aikun_SatelliteSignalAmplifierItem>1</Aikun_SatelliteSignalAmplifierItem>
+    </products>
+    <recipeUsers Inherit="False">
+      <li>Aikun_MultipurposeWorkbench</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>
