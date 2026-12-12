@@ -1,0 +1,767 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>Aikun_WandererPowerHeart</defName>
+    <label>Ikun bionic WandererPowerHeart</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>1</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>BloodPumping</capacity>
+            <postFactor>1.1</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="Aikun.HediffCompProperties_AikunToxinEvent">
+        <intervalTicks>420000</intervalTicks>
+        <triggerChance>.2</triggerChance>
+        <toxinSeverity>.2</toxinSeverity>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>Aikun_WandererPowerSpine</defName>
+    <label>Ikun bionic WandererPowerSpine</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>3</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.15</partEfficiency>
+    </addedPartProps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.1</postFactor>
+          </li>
+        </capMods>
+        <statFactors>
+          <WorkSpeedGlobal>1.1</WorkSpeedGlobal>
+          <RestFallRateFactor>1.1</RestFallRateFactor>
+        </statFactors>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_GiveAbility">
+        <abilityDefs>
+          <li>Aikun_SpineOverclockV1</li>
+        </abilityDefs>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_WandererEnhancementTattoo</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Ikun bionic WandererEnhancementTattoo</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>8</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Torso</defaultInstallPart>
+    <stages>
+      <li>
+        <statFactors>
+          <IncomingDamageFactor>0.95</IncomingDamageFactor>
+        </statFactors>
+        <statOffsets>
+          <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+          <MeleeDodgeChance>0.1</MeleeDodgeChance>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <postFactor>1.2</postFactor>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.2</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_WandererCoProcessingUnit</defName>
+    <hediffClass>Aikun.Hediff_LevelNeuralImplant</hediffClass>
+    <label>Ikun bionic WandererCoProcessingUnit</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>0</occupancy>
+        <capacityOffset>5</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>2</maxInstallCount>
+        <exclusiveGroup>thinking</exclusiveGroup>
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Brain</defaultInstallPart>
+  </HediffDef>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>Aikun_WandererAimingAssist</defName>
+    <label>Ikun bionic WandererAimingAssist</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>3</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0.95</partEfficiency>
+    </addedPartProps>
+    <stages>
+      <li>
+        <statFactors>
+          <AimingDelayFactor>0.95</AimingDelayFactor>
+        </statFactors>
+        <statOffsets>
+          <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>Aikun_WandererImprovedLung</defName>
+    <label>Ikun bionic WandererImprovedLung</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>4</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0.95</partEfficiency>
+    </addedPartProps>
+    <stages>
+      <li>
+        <statFactors>
+          <ToxicResistance>0.45</ToxicResistance>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_WandererLizhiAscensionUnit</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Ikun bionic WandererLizhiAscensionUnit</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>0</occupancy>
+        <capacityOffset>5</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>1</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup>neuralUnitExclusive</exclusiveGroup>
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>0.85</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Brain</defaultInstallPart>
+    <stages>
+      <li>
+        <statFactors>
+          <MentalBreakThreshold>1.1</MentalBreakThreshold>
+        </statFactors>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <postFactor>1.1</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>Aikun_StandardEnergyHeart</defName>
+    <label>Ikun bionic StandardEnergyHeart</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>3</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.2</partEfficiency>
+    </addedPartProps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>BloodPumping</capacity>
+            <postFactor>1.5</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>Aikun_StandardBoostSpine</defName>
+    <label>Ikun bionic StandardBoostSpine</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>6</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.2</partEfficiency>
+    </addedPartProps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>BloodPumping</capacity>
+            <postFactor>1</postFactor>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.2</postFactor>
+          </li>
+        </capMods>
+        <statFactors>
+          <WorkSpeedGlobal>1.2</WorkSpeedGlobal>
+          <RestFallRateFactor>1.4</RestFallRateFactor>
+        </statFactors>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_GiveAbility">
+        <abilityDefs>
+          <li>Aikun_SpineOverclockV2</li>
+        </abilityDefs>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_StandardNaniteSubcutaneousLayer</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Ikun bionic StandardNaniteSubcutaneousLayer</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>16</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Torso</defaultInstallPart>
+    <stages>
+      <li>
+        <statFactors>
+          <IncomingDamageFactor>0.85</IncomingDamageFactor>
+        </statFactors>
+        <statOffsets>
+          <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+          <MeleeDodgeChance>0.2</MeleeDodgeChance>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <postFactor>1.4</postFactor>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.4</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="Aikun.HediffCompProperties_SingleHitShield" />
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_ParallelThinkingUnit</defName>
+    <hediffClass>Aikun.Hediff_LevelNeuralImplant</hediffClass>
+    <label>Ikun bionic ParallelThinkingUnit</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>0</occupancy>
+        <capacityOffset>4</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>2</maxInstallCount>
+        <exclusiveGroup>thinking</exclusiveGroup>
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Brain</defaultInstallPart>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_HighEfficiencyVisualInterface</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Ikun bionic HighEfficiencyVisualInterface</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>8</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup>neuralUnitExclusive</exclusiveGroup>
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Brain</defaultInstallPart>
+    <stages>
+      <li>
+        <statFactors>
+          <AimingDelayFactor>0.6</AimingDelayFactor>
+        </statFactors>
+        <statOffsets>
+          <ShootingAccuracyPawn>6</ShootingAccuracyPawn>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <postFactor>1.4</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>Aikun_BuiltInCirculationLung</defName>
+    <label>Ikun bionic BuiltInCirculationLung</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>0</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1</partEfficiency>
+    </addedPartProps>
+    <stages>
+      <li>
+        <statFactors>
+          <ToxicResistance>0.35</ToxicResistance>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_SatelliteSignalAmplifier</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Ikun bionic SatelliteSignalAmplifier</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>15</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup>neuralUnitExclusive</exclusiveGroup>
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <stages>
+      </stages>
+    <defaultInstallPart>Brain</defaultInstallPart>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_EmergencyHealingDevice</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Ikun bionic EmergencyHealingDevice</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>8</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Torso</defaultInstallPart>
+    <stages>
+      <li>
+        <statFactors>
+          </statFactors>
+      </li>
+    </stages>
+    <comps>
+      <li Class="Aikun.HediffCompProperties_EmergencyTreatment" />
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_LizhiTransmutationDevice</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Ikun bionic LizhiTransmutationDevice</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>0</occupancy>
+        <capacityOffset>8</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>2</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup>neuralUnitExclusive</exclusiveGroup>
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>0.75</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Brain</defaultInstallPart>
+    <stages>
+      <li>
+        <statFactors>
+          <MentalBreakThreshold>1</MentalBreakThreshold>
+        </statFactors>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <postFactor>1.1</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>Aikun_MilitaryFusionHeart</defName>
+    <label>Ikun bionic MilitaryFusionHeart</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>10</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.8</partEfficiency>
+    </addedPartProps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>BloodPumping</capacity>
+            <postFactor>1.5</postFactor>
+          </li>
+        </capMods>
+        <statFactors>
+          </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_MilitaryNaniteSubcutaneousLayer</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Ikun bionic MilitaryNaniteSubcutaneousLayer</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>32</occupancy>
+        <capacityOffset>0</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Torso</defaultInstallPart>
+    <stages>
+      <li>
+        <statFactors>
+          <IncomingDamageFactor>0.65</IncomingDamageFactor>
+        </statFactors>
+        <statOffsets>
+          <ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+          <MeleeDodgeChance>0.3</MeleeDodgeChance>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <postFactor>1.8</postFactor>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.8</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="Aikun.HediffCompProperties_SingleHitShield" />
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_MilitaryParadoxThinkingEngine</defName>
+    <hediffClass>Aikun.Hediff_LevelNeuralImplant</hediffClass>
+    <label>Ikun bionic MilitaryParadoxThinkingEngine</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>0</occupancy>
+        <capacityOffset>8</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>0</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>2</maxInstallCount>
+        <exclusiveGroup />
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Brain</defaultInstallPart>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_MilitaryCriticalLizhiBloomDevice</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Ikun bionic MilitaryCriticalLizhiBloomDevice</label>
+    <description>Installed Ikun bionic implant.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <tendable>false</tendable>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <modExtensions>
+      <li Class="Aikun.NeuralImplantExtension">
+        <occupancy>0</occupancy>
+        <capacityOffset>14</capacityOffset>
+        <lizhiRecoveryOffsetPerSecond>4</lizhiRecoveryOffsetPerSecond>
+        <maxInstallCount>1</maxInstallCount>
+        <exclusiveGroup>neuralUnitExclusive</exclusiveGroup>
+        <requiresTopology>true</requiresTopology>
+        <lizhiCostMultiplier>0.5</lizhiCostMultiplier>
+      </li>
+    </modExtensions>
+    <defaultInstallPart>Brain</defaultInstallPart>
+    <stages>
+      <li>
+        <statFactors>
+          <MentalBreakThreshold>1.5</MentalBreakThreshold>
+        </statFactors>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <postFactor>1.5</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_EmergencyTreatment</defName>
+    <label>紧急治疗</label>
+    <description>紧急治疗装置触发后的短时快速创伤修复效果。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+      </li>
+      <li Class="Aikun.HediffCompProperties_TreatmentHeal">
+        <hpPerTick>3</hpPerTick>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_SpineOverclockV1_Buff</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>spine overclock v1</label>
+    <description>Temporarily boosts movement and melee performance.</description>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>900</disappearsAfterTicks>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <MeleeDamageFactor>1.1</MeleeDamageFactor>
+          <MeleeCooldownFactor>0.9</MeleeCooldownFactor>
+        </statFactors>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.2</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>Aikun_SpineOverclockV2_Buff</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>spine overclock v2</label>
+    <description>Temporarily boosts movement and melee performance.</description>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1500</disappearsAfterTicks>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <MeleeDamageFactor>1.2</MeleeDamageFactor>
+          <MeleeCooldownFactor>0.8</MeleeCooldownFactor>
+        </statFactors>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.4</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

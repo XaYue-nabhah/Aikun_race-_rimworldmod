@@ -1,0 +1,763 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>Aikun_InstallWandererPowerHeart</defName>
+    <label>install Ikun bionic WandererPowerHeart</label>
+    <workerClass>Aikun.RecipeWorker_InstallAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Heart</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_WandererPowerHeart</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_WandererPowerHeartItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_WandererPowerHeartItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>Aikun_InstallWandererPowerSpine</defName>
+    <label>install Ikun bionic WandererPowerSpine</label>
+    <workerClass>Aikun.RecipeWorker_InstallAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Spine</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_WandererPowerSpine</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_WandererPowerSpineItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_WandererPowerSpineItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallWandererEnhancementTattoo</defName>
+    <label>install Ikun bionic WandererEnhancementTattoo</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Torso</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_WandererEnhancementTattoo</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_WandererEnhancementTattooItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_WandererEnhancementTattooItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallWandererCoProcessingUnit</defName>
+    <label>install Ikun bionic WandererCoProcessingUnit</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_WandererCoProcessingUnit</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_WandererCoProcessingUnitItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_WandererCoProcessingUnitItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>Aikun_InstallWandererAimingAssist</defName>
+    <label>install Ikun bionic WandererAimingAssist</label>
+    <workerClass>Aikun.RecipeWorker_InstallAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Eye</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_WandererAimingAssist</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_WandererAimingAssistItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_WandererAimingAssistItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>Aikun_InstallWandererImprovedLung</defName>
+    <label>install Ikun bionic WandererImprovedLung</label>
+    <workerClass>Aikun.RecipeWorker_InstallAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Lung</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_WandererImprovedLung</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_WandererImprovedLungItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_WandererImprovedLungItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallWandererLizhiAscensionUnit</defName>
+    <label>install Ikun bionic WandererLizhiAscensionUnit</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_WandererLizhiAscensionUnit</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_WandererLizhiAscensionUnitItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_WandererLizhiAscensionUnitItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>Aikun_InstallStandardEnergyHeart</defName>
+    <label>install Ikun bionic StandardEnergyHeart</label>
+    <workerClass>Aikun.RecipeWorker_InstallAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Heart</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_StandardEnergyHeart</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_StandardEnergyHeartItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_StandardEnergyHeartItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>Aikun_InstallStandardBoostSpine</defName>
+    <label>install Ikun bionic StandardBoostSpine</label>
+    <workerClass>Aikun.RecipeWorker_InstallAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Spine</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_StandardBoostSpine</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_StandardBoostSpineItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_StandardBoostSpineItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallStandardNaniteSubcutaneousLayer</defName>
+    <label>install Ikun bionic StandardNaniteSubcutaneousLayer</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Torso</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_StandardNaniteSubcutaneousLayer</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_StandardNaniteSubcutaneousLayerItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_StandardNaniteSubcutaneousLayerItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallParallelThinkingUnit</defName>
+    <label>install Ikun bionic ParallelThinkingUnit</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_ParallelThinkingUnit</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_ParallelThinkingUnitItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_ParallelThinkingUnitItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallHighEfficiencyVisualInterface</defName>
+    <label>install Ikun bionic HighEfficiencyVisualInterface</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_HighEfficiencyVisualInterface</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_HighEfficiencyVisualInterfaceItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_HighEfficiencyVisualInterfaceItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>Aikun_InstallBuiltInCirculationLung</defName>
+    <label>install Ikun bionic BuiltInCirculationLung</label>
+    <workerClass>Aikun.RecipeWorker_InstallAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Lung</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_BuiltInCirculationLung</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_BuiltInCirculationLungItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_BuiltInCirculationLungItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallSatelliteSignalAmplifier</defName>
+    <label>install Ikun bionic SatelliteSignalAmplifier</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_SatelliteSignalAmplifier</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_SatelliteSignalAmplifierItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_SatelliteSignalAmplifierItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallEmergencyHealingDevice</defName>
+    <label>install Ikun bionic EmergencyHealingDevice</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Torso</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_EmergencyHealingDevice</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_EmergencyHealingDeviceItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_EmergencyHealingDeviceItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallLizhiTransmutationDevice</defName>
+    <label>install Ikun bionic LizhiTransmutationDevice</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_LizhiTransmutationDevice</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_LizhiTransmutationDeviceItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_LizhiTransmutationDeviceItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>Aikun_InstallMilitaryFusionHeart</defName>
+    <label>install Ikun bionic MilitaryFusionHeart</label>
+    <workerClass>Aikun.RecipeWorker_InstallAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Heart</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_MilitaryFusionHeart</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_MilitaryFusionHeartItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_MilitaryFusionHeartItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallMilitaryNaniteSubcutaneousLayer</defName>
+    <label>install Ikun bionic MilitaryNaniteSubcutaneousLayer</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Torso</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_MilitaryNaniteSubcutaneousLayer</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_MilitaryNaniteSubcutaneousLayerItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_MilitaryNaniteSubcutaneousLayerItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallMilitaryParadoxThinkingEngine</defName>
+    <label>install Ikun bionic MilitaryParadoxThinkingEngine</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_MilitaryParadoxThinkingEngine</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_MilitaryParadoxThinkingEngineItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_MilitaryParadoxThinkingEngineItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>Aikun_InstallMilitaryCriticalLizhiBloomDevice</defName>
+    <label>install Ikun bionic MilitaryCriticalLizhiBloomDevice</label>
+    <workerClass>Aikun.RecipeWorker_InstallNeuralImplant</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Aikun_MilitaryCriticalLizhiBloomDevice</addsHediff>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Aikun_MilitaryCriticalLizhiBloomDeviceItem</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Aikun_MilitaryCriticalLizhiBloomDeviceItem</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_WandererPowerHeart</defName>
+    <label>remove Ikun bionic _WandererPowerHeart</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_WandererPowerHeart</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_WandererPowerSpine</defName>
+    <label>remove Ikun bionic _WandererPowerSpine</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_WandererPowerSpine</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_WandererEnhancementTattoo</defName>
+    <label>remove Ikun bionic _WandererEnhancementTattoo</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_WandererEnhancementTattoo</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_WandererCoProcessingUnit</defName>
+    <label>remove Ikun bionic _WandererCoProcessingUnit</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_WandererCoProcessingUnit</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_WandererAimingAssist</defName>
+    <label>remove Ikun bionic _WandererAimingAssist</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_WandererAimingAssist</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_WandererImprovedLung</defName>
+    <label>remove Ikun bionic _WandererImprovedLung</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_WandererImprovedLung</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_WandererLizhiAscensionUnit</defName>
+    <label>remove Ikun bionic _WandererLizhiAscensionUnit</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_WandererLizhiAscensionUnit</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_StandardEnergyHeart</defName>
+    <label>remove Ikun bionic _StandardEnergyHeart</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_StandardEnergyHeart</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_StandardBoostSpine</defName>
+    <label>remove Ikun bionic _StandardBoostSpine</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_StandardBoostSpine</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_StandardNaniteSubcutaneousLayer</defName>
+    <label>remove Ikun bionic _StandardNaniteSubcutaneousLayer</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_StandardNaniteSubcutaneousLayer</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_ParallelThinkingUnit</defName>
+    <label>remove Ikun bionic _ParallelThinkingUnit</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_ParallelThinkingUnit</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_HighEfficiencyVisualInterface</defName>
+    <label>remove Ikun bionic _HighEfficiencyVisualInterface</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_HighEfficiencyVisualInterface</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_BuiltInCirculationLung</defName>
+    <label>remove Ikun bionic _BuiltInCirculationLung</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_BuiltInCirculationLung</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_SatelliteSignalAmplifier</defName>
+    <label>remove Ikun bionic _SatelliteSignalAmplifier</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_SatelliteSignalAmplifier</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_EmergencyHealingDevice</defName>
+    <label>remove Ikun bionic _EmergencyHealingDevice</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_EmergencyHealingDevice</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_LizhiTransmutationDevice</defName>
+    <label>remove Ikun bionic _LizhiTransmutationDevice</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_LizhiTransmutationDevice</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_MilitaryFusionHeart</defName>
+    <label>remove Ikun bionic _MilitaryFusionHeart</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_MilitaryFusionHeart</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_MilitaryNaniteSubcutaneousLayer</defName>
+    <label>remove Ikun bionic _MilitaryNaniteSubcutaneousLayer</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_MilitaryNaniteSubcutaneousLayer</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_MilitaryParadoxThinkingEngine</defName>
+    <label>remove Ikun bionic _MilitaryParadoxThinkingEngine</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_MilitaryParadoxThinkingEngine</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Aikun_Remove_MilitaryCriticalLizhiBloomDevice</defName>
+    <label>remove Ikun bionic _MilitaryCriticalLizhiBloomDevice</label>
+    <workerClass>Aikun.RecipeWorker_RemoveAikunArtificialBodyPart</workerClass>
+    <recipeUsers Inherit="False">
+      <li>Aikun_Race</li>
+    </recipeUsers>
+    <removesHediff>Aikun_MilitaryCriticalLizhiBloomDevice</removesHediff>
+    <workAmount>1200</workAmount>
+    <isViolation>true</isViolation>
+  </RecipeDef>
+</Defs>

@@ -17,6 +17,17 @@
           <li>13</li>
         </growthAges>
         <alienPartGenerator>
+          <colorChannels>
+           <li>
+             <name>skin</name>
+             <first Class="ColorGenerator_Single">
+               <color>RGBA(255, 255, 255, 255)</color>
+             </first>
+             <second Class="ColorGenerator_Single">
+               <color>RGBA(255, 255, 255, 255)</color>
+             </second>
+           </li>
+          </colorChannels>
           <!-- Match the PNGs' pixels per world unit in both map and portrait. -->
           <customDrawSize>(1, 1)</customDrawSize>
           <customHeadDrawSize>(1, 1)</customHeadDrawSize>
@@ -45,7 +56,7 @@
               <path>Aikun_bodies/Tails/Tail</path>
               <inFrontOfBody>false</inFrontOfBody>
               <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-              <colorChannel>base</colorChannel>
+              <colorChannel>hair</colorChannel>
               <useSkipFlags><li>Body</li></useSkipFlags>
               <conditions>
                 <BodyType>Female</BodyType>
@@ -92,7 +103,7 @@
               <path>Aikun_bodies/EarFeathers/EarFeathers</path>
               <alignWithHead>true</alignWithHead>
               <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-              <colorChannel>base</colorChannel>
+              <colorChannel>hair</colorChannel>
               <allowColorOverride>true</allowColorOverride>
               <inFrontOfBody>true</inFrontOfBody>
               <layerInvert>false</layerInvert>
@@ -145,7 +156,7 @@
               <alignWithHead>true</alignWithHead>
               <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
               <drawSize>(2, 2)</drawSize>
-              <colorChannel>base</colorChannel>
+              <colorChannel>hair</colorChannel>
               <inFrontOfBody>true</inFrontOfBody>
               <layerInvert>false</layerInvert>
               <useSkipFlags><li>Head</li><li>Hair</li></useSkipFlags>
@@ -162,7 +173,7 @@
               <alignWithHead>true</alignWithHead>
               <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
               <drawSize>(2, 2)</drawSize>
-              <colorChannel>base</colorChannel>
+              <colorChannel>hair</colorChannel>
               <layerInvert>false</layerInvert>
               <useSkipFlags><li>Head</li><li>Hair</li></useSkipFlags>
               <conditions><BodyType>Female</BodyType><RotStage>Fresh, Rotting</RotStage></conditions>
@@ -270,6 +281,10 @@
         </head>
       </graphicPaths>
       <raceRestriction>
+
+        <blackEndoCategories>
+         <li>Melanin</li>
+        </blackEndoCategories>
 
         <onlyUseRaceRestrictedXenotypes>true</onlyUseRaceRestrictedXenotypes>
         <xenotypeList><li MayRequire="Ludeon.RimWorld.Biotech">Aikun_Xenotype</li></xenotypeList>

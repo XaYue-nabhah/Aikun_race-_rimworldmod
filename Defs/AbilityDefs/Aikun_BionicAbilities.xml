@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <AbilityDef ParentName="AbilityTouchBase">
+    <defName>Aikun_SpineOverclockV1</defName>
+    <label>spine overclock v1</label>
+    <description>Temporarily boosts movement and melee performance.</description>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <cooldownTicksRange>60000</cooldownTicksRange>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>Aikun_SpineOverclockV1_Buff</hediffDef>
+        <onlyApplyToSelf>true</onlyApplyToSelf>
+        <replaceExisting>true</replaceExisting>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef ParentName="AbilityTouchBase">
+    <defName>Aikun_SpineOverclockV2</defName>
+    <label>spine overclock v2</label>
+    <description>Temporarily boosts movement and melee performance.</description>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <cooldownTicksRange>120000</cooldownTicksRange>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>Aikun_SpineOverclockV2_Buff</hediffDef>
+        <onlyApplyToSelf>true</onlyApplyToSelf>
+        <replaceExisting>true</replaceExisting>
+      </li>
+    </comps>
+  </AbilityDef>
+</Defs>

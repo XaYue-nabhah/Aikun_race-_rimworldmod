@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Aikun_Bioalloy</defName>
+    <label>Ikun bioalloy</label>
+    <description>An advanced alloy commonly used by the Ikun. It performs exceptionally well and is difficult to make.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Aikun_Bioalloy</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <stackLimit>80</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <statBases>
+      <MarketValue>15</MarketValue>
+      <Mass>0.25</Mass>
+      <Flammability>0.00</Flammability>
+      <StuffPower_Armor_Sharp>1.60</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>1.50</StuffPower_Armor_Blunt>
+      <StuffPower_Armor_Heat>0.80</StuffPower_Armor_Heat>
+      <BluntDamageMultiplier>1.30</BluntDamageMultiplier>
+      <SharpDamageMultiplier>1.60</SharpDamageMultiplier>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <useHitPoints>false</useHitPoints>
+    <burnableByRecipe>false</burnableByRecipe>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <stuffProps>
+      <categories>
+        <li>Metallic</li>
+      </categories>
+      <appearance>Metal</appearance>
+      <commonality>0</commonality>
+      <canSuggestUseDefaultStuff>false</canSuggestUseDefaultStuff>
+      <constructEffect>ConstructMetal</constructEffect>
+      <isAirtight>true</isAirtight>
+      <color>(120,174,164)</color>
+      <soundImpactBullet>BulletImpact_Metal</soundImpactBullet>
+      <soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
+      <soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
+      <soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee>
+      <statFactors>
+        <MaxHitPoints>4.00</MaxHitPoints>
+        <MeleeWeapon_CooldownMultiplier>0.50</MeleeWeapon_CooldownMultiplier>
+        <DoorOpenSpeed>1.20</DoorOpenSpeed>
+        <WorkToBuild>3.00</WorkToBuild>
+        <WorkToMake>3.00</WorkToMake>
+        <Flammability>0.00</Flammability>
+        <Beauty>1.00</Beauty>
+      </statFactors>
+    </stuffProps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Aikun_NeuralGel</defName>
+    <label>Ikun neural gel</label>
+    <description>A gel often used in advanced Ikun bionics. It is extremely difficult to make and highly sought after on the black market.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Aikun_NeuralGel</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <drawSize>0.90</drawSize>
+    </graphicData>
+    <stackLimit>150</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <statBases>
+      <MarketValue>20</MarketValue>
+      <Mass>0.02</Mass>
+      <MaxHitPoints>50</MaxHitPoints>
+      <Flammability>0.70</Flammability>
+      <DeteriorationRate>1.0</DeteriorationRate>
+    </statBases>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Aikun_MimeticComponent</defName>
+    <label>Ikun mimetic component</label>
+    <description>An advanced component that can reshape itself, often used to make sophisticated equipment.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Aikun_MimeticComponent</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <stackLimit>50</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <statBases>
+      <MarketValue>350</MarketValue>
+      <Mass>0.60</Mass>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Flammability>0.60</Flammability>
+      <DeteriorationRate>2.0</DeteriorationRate>
+    </statBases>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+  </ThingDef>
+</Defs>

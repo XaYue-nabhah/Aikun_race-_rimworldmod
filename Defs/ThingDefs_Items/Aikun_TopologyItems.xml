@@ -1,15 +1,275 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ThingDef ParentName="ResourceBase">
-    <defName>Aikun_TopologyPhoenixItem</defName><label>neural topology unit "Phoenix"</label><description>An Ikun neural topology unit that repairs brain damage.</description>
-    <graphicData><texPath>Things/Item/Resource/ComponentSpacer</texPath><graphicClass>Graphic_StackCount</graphicClass></graphicData>
-    <statBases><MarketValue>1200</MarketValue><Mass>0.6</Mass><MaxHitPoints>70</MaxHitPoints><Flammability>0.6</Flammability></statBases><stackLimit>1</stackLimit><thingCategories><li>Manufactured</li></thingCategories>
+    <defName>Aikun_TopologyPhoenixItem</defName>
+    <label>neural topology unit "Phoenix"</label>
+    <description>An Ikun neural topology unit that repairs brain damage.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+      <color>(189,169,118)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>1200</MarketValue>
+      <Mass>0.6</Mass>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <stackLimit>1</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_TopologyPhoenix</implantHediff>
+        <neuralLoad>0</neuralLoad>
+        <capacityOffset>25</capacityOffset>
+        <lizhiRecoveryPerSecond>2</lizhiRecoveryPerSecond>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+        <showNeuralLoad>false</showNeuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <showLizhiRecovery>true</showLizhiRecovery>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+      </li>
+    </comps>
   </ThingDef>
-  <ThingDef ParentName="ResourceBase"><defName>Aikun_TopologyWhiteFeatherItem</defName><label>neural topology unit "White Feather"</label><description>An Ikun neural topology unit optimized for mobility.</description><graphicData><texPath>Things/Item/Resource/ComponentSpacer</texPath><graphicClass>Graphic_StackCount</graphicClass></graphicData><statBases><MarketValue>1200</MarketValue><Mass>0.6</Mass><MaxHitPoints>70</MaxHitPoints><Flammability>0.6</Flammability></statBases><stackLimit>1</stackLimit><thingCategories><li>Manufactured</li></thingCategories></ThingDef>
-  <ThingDef ParentName="ResourceBase"><defName>Aikun_TopologyBerserkerItem</defName><label>neural topology unit "Berserker"</label><description>An Ikun neural topology unit optimized for combat.</description><graphicData><texPath>Things/Item/Resource/ComponentSpacer</texPath><graphicClass>Graphic_StackCount</graphicClass></graphicData><statBases><MarketValue>1200</MarketValue><Mass>0.6</Mass><MaxHitPoints>70</MaxHitPoints><Flammability>0.6</Flammability></statBases><stackLimit>1</stackLimit><thingCategories><li>Manufactured</li></thingCategories></ThingDef>
-  <ThingDef ParentName="ResourceBase"><defName>Aikun_TopologyBalancedItem</defName><label>neural topology unit "Balanced"</label><description>A basic neural topology unit used by the satellite security force.</description><graphicData><texPath>Things/Item/Resource/ComponentIndustrial</texPath><graphicClass>Graphic_StackCount</graphicClass></graphicData><statBases><MarketValue>900</MarketValue><Mass>0.6</Mass><MaxHitPoints>70</MaxHitPoints><Flammability>0.6</Flammability></statBases><stackLimit>1</stackLimit><thingCategories><li>Manufactured</li></thingCategories></ThingDef>
-  <ThingDef ParentName="ResourceBase"><defName>Aikun_TopologyFirepowerItem</defName><label>neural topology unit "Firepower"</label><description>A neural topology unit for ranged combat.</description><graphicData><texPath>Things/Item/Resource/ComponentIndustrial</texPath><graphicClass>Graphic_StackCount</graphicClass></graphicData><statBases><MarketValue>900</MarketValue><Mass>0.6</Mass><MaxHitPoints>70</MaxHitPoints><Flammability>0.6</Flammability></statBases><stackLimit>1</stackLimit><thingCategories><li>Manufactured</li></thingCategories></ThingDef>
-  <ThingDef ParentName="ResourceBase"><defName>Aikun_TopologyBladeItem</defName><label>neural topology unit "Blade"</label><description>A neural topology unit for melee combat.</description><graphicData><texPath>Things/Item/Resource/ComponentIndustrial</texPath><graphicClass>Graphic_StackCount</graphicClass></graphicData><statBases><MarketValue>900</MarketValue><Mass>0.6</Mass><MaxHitPoints>70</MaxHitPoints><Flammability>0.6</Flammability></statBases><stackLimit>1</stackLimit><thingCategories><li>Manufactured</li></thingCategories></ThingDef>
-  <ThingDef ParentName="ResourceBase"><defName>Aikun_TopologyRestrictedItem</defName><label>wanderer neural topology unit "Restricted"</label><description>A neural topology unit with a constrained wanderer AI.</description><graphicData><texPath>Things/Item/Resource/ComponentIndustrial</texPath><graphicClass>Graphic_StackCount</graphicClass></graphicData><statBases><MarketValue>800</MarketValue><Mass>0.6</Mass><MaxHitPoints>70</MaxHitPoints><Flammability>0.6</Flammability></statBases><stackLimit>1</stackLimit><thingCategories><li>Manufactured</li></thingCategories></ThingDef>
-  <ThingDef ParentName="ResourceBase"><defName>Aikun_TopologyUnrestrictedItem</defName><label>wanderer neural topology unit "Unrestricted"</label><description>A neural topology unit with a potentially dominant wanderer AI.</description><graphicData><texPath>Things/Item/Resource/ComponentIndustrial</texPath><graphicClass>Graphic_StackCount</graphicClass></graphicData><statBases><MarketValue>800</MarketValue><Mass>0.6</Mass><MaxHitPoints>70</MaxHitPoints><Flammability>0.6</Flammability></statBases><stackLimit>1</stackLimit><thingCategories><li>Manufactured</li></thingCategories></ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Aikun_TopologyWhiteFeatherItem</defName>
+    <label>neural topology unit "White Feather"</label>
+    <description>An Ikun neural topology unit optimized for mobility.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+      <color>(189,169,118)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>1200</MarketValue>
+      <Mass>0.6</Mass>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <stackLimit>1</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_TopologyWhiteFeather</implantHediff>
+        <neuralLoad>0</neuralLoad>
+        <capacityOffset>20</capacityOffset>
+        <lizhiRecoveryPerSecond>2</lizhiRecoveryPerSecond>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+        <showNeuralLoad>false</showNeuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <showLizhiRecovery>true</showLizhiRecovery>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Aikun_TopologyBerserkerItem</defName>
+    <label>neural topology unit "Berserker"</label>
+    <description>An Ikun neural topology unit optimized for combat.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+      <color>(189,169,118)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>1200</MarketValue>
+      <Mass>0.6</Mass>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <stackLimit>1</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_TopologyBerserker</implantHediff>
+        <neuralLoad>0</neuralLoad>
+        <capacityOffset>20</capacityOffset>
+        <lizhiRecoveryPerSecond>2</lizhiRecoveryPerSecond>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+        <showNeuralLoad>false</showNeuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <showLizhiRecovery>true</showLizhiRecovery>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Aikun_TopologyBalancedItem</defName>
+    <label>neural topology unit "Balanced"</label>
+    <description>A basic neural topology unit used by the satellite security force.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+      <color>(189,169,118)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>900</MarketValue>
+      <Mass>0.6</Mass>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <stackLimit>1</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_TopologyBalanced</implantHediff>
+        <neuralLoad>0</neuralLoad>
+        <capacityOffset>10</capacityOffset>
+        <lizhiRecoveryPerSecond>1</lizhiRecoveryPerSecond>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+        <showNeuralLoad>false</showNeuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <showLizhiRecovery>true</showLizhiRecovery>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Aikun_TopologyFirepowerItem</defName>
+    <label>neural topology unit "Firepower"</label>
+    <description>A neural topology unit for ranged combat.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+      <color>(189,169,118)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>900</MarketValue>
+      <Mass>0.6</Mass>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <stackLimit>1</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_TopologyFirepower</implantHediff>
+        <neuralLoad>0</neuralLoad>
+        <capacityOffset>10</capacityOffset>
+        <lizhiRecoveryPerSecond>1</lizhiRecoveryPerSecond>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+        <showNeuralLoad>false</showNeuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <showLizhiRecovery>true</showLizhiRecovery>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Aikun_TopologyBladeItem</defName>
+    <label>neural topology unit "Blade"</label>
+    <description>A neural topology unit for melee combat.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+      <color>(189,169,118)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>900</MarketValue>
+      <Mass>0.6</Mass>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <stackLimit>1</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_TopologyBlade</implantHediff>
+        <neuralLoad>0</neuralLoad>
+        <capacityOffset>10</capacityOffset>
+        <lizhiRecoveryPerSecond>1</lizhiRecoveryPerSecond>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+        <showNeuralLoad>false</showNeuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <showLizhiRecovery>true</showLizhiRecovery>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Aikun_TopologyRestrictedItem</defName>
+    <label>wanderer neural topology unit "Restricted"</label>
+    <description>A neural topology unit with a constrained wanderer AI.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+      <color>(189,169,118)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>800</MarketValue>
+      <Mass>0.6</Mass>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <stackLimit>1</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_TopologyRestricted</implantHediff>
+        <neuralLoad>0</neuralLoad>
+        <capacityOffset>40</capacityOffset>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+        <showNeuralLoad>false</showNeuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Aikun_TopologyUnrestrictedItem</defName>
+    <label>wanderer neural topology unit "Unrestricted"</label>
+    <description>A neural topology unit with a potentially dominant wanderer AI.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+      <color>(189,169,118)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>800</MarketValue>
+      <Mass>0.6</Mass>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <stackLimit>1</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_TopologyUnrestricted</implantHediff>
+        <neuralLoad>0</neuralLoad>
+        <capacityOffset>80</capacityOffset>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+        <showNeuralLoad>false</showNeuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+      </li>
+    </comps>
+  </ThingDef>
 </Defs>

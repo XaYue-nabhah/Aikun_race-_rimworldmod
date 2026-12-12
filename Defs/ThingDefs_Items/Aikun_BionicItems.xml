@@ -1,0 +1,543 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_WandererPowerHeartItem</defName>
+    <label>Ikun bionic WandererPowerHeart</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_WandererPowerHeart</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>1</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_WandererPowerSpineItem</defName>
+    <label>Ikun bionic WandererPowerSpine</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_WandererPowerSpine</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>3</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_WandererEnhancementTattooItem</defName>
+    <label>Ikun bionic WandererEnhancementTattoo</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_WandererEnhancementTattoo</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>8</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_WandererCoProcessingUnitItem</defName>
+    <label>Ikun bionic WandererCoProcessingUnit</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_WandererCoProcessingUnit</implantHediff>
+        <showNeuralLoad>false</showNeuralLoad>
+        <neuralLoad>0</neuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <capacityOffset>5</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_WandererAimingAssistItem</defName>
+    <label>Ikun bionic WandererAimingAssist</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_WandererAimingAssist</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>3</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_WandererImprovedLungItem</defName>
+    <label>Ikun bionic WandererImprovedLung</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_WandererImprovedLung</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>4</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_WandererLizhiAscensionUnitItem</defName>
+    <label>Ikun bionic WandererLizhiAscensionUnit</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_WandererLizhiAscensionUnit</implantHediff>
+        <showNeuralLoad>false</showNeuralLoad>
+        <neuralLoad>0</neuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <capacityOffset>5</capacityOffset>
+        <showLizhiRecovery>true</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>1</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>true</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>0.85</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_StandardEnergyHeartItem</defName>
+    <label>Ikun bionic StandardEnergyHeart</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_StandardEnergyHeart</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>3</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_StandardBoostSpineItem</defName>
+    <label>Ikun bionic StandardBoostSpine</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_StandardBoostSpine</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>6</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_StandardNaniteSubcutaneousLayerItem</defName>
+    <label>Ikun bionic StandardNaniteSubcutaneousLayer</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_StandardNaniteSubcutaneousLayer</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>16</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_ParallelThinkingUnitItem</defName>
+    <label>Ikun bionic ParallelThinkingUnit</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_ParallelThinkingUnit</implantHediff>
+        <showNeuralLoad>false</showNeuralLoad>
+        <neuralLoad>0</neuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <capacityOffset>4</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_HighEfficiencyVisualInterfaceItem</defName>
+    <label>Ikun bionic HighEfficiencyVisualInterface</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_HighEfficiencyVisualInterface</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>8</neuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_BuiltInCirculationLungItem</defName>
+    <label>Ikun bionic BuiltInCirculationLung</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_BuiltInCirculationLung</implantHediff>
+        <showNeuralLoad>false</showNeuralLoad>
+        <neuralLoad>0</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_SatelliteSignalAmplifierItem</defName>
+    <label>Ikun bionic SatelliteSignalAmplifier</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_SatelliteSignalAmplifier</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>15</neuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_EmergencyHealingDeviceItem</defName>
+    <label>Ikun bionic EmergencyHealingDevice</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_EmergencyHealingDevice</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>8</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_LizhiTransmutationDeviceItem</defName>
+    <label>Ikun bionic LizhiTransmutationDevice</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_LizhiTransmutationDevice</implantHediff>
+        <showNeuralLoad>false</showNeuralLoad>
+        <neuralLoad>0</neuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <capacityOffset>8</capacityOffset>
+        <showLizhiRecovery>true</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>2</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>true</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>0.75</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_MilitaryFusionHeartItem</defName>
+    <label>Ikun bionic MilitaryFusionHeart</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_MilitaryFusionHeart</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>10</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_MilitaryNaniteSubcutaneousLayerItem</defName>
+    <label>Ikun bionic MilitaryNaniteSubcutaneousLayer</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_MilitaryNaniteSubcutaneousLayer</implantHediff>
+        <showNeuralLoad>true</showNeuralLoad>
+        <neuralLoad>32</neuralLoad>
+        <showCapacityOffset>false</showCapacityOffset>
+        <capacityOffset>0</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_MilitaryParadoxThinkingEngineItem</defName>
+    <label>Ikun bionic MilitaryParadoxThinkingEngine</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_MilitaryParadoxThinkingEngine</implantHediff>
+        <showNeuralLoad>false</showNeuralLoad>
+        <neuralLoad>0</neuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <capacityOffset>8</capacityOffset>
+        <showLizhiRecovery>false</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>0</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>false</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>1</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BodyPartBase">
+    <defName>Aikun_MilitaryCriticalLizhiBloomDeviceItem</defName>
+    <label>Ikun bionic MilitaryCriticalLizhiBloomDevice</label>
+    <description>An Ikun-made bionic implant.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="Aikun.CompProperties_AikunThingDisplayStats">
+        <implantHediff>Aikun_MilitaryCriticalLizhiBloomDevice</implantHediff>
+        <showNeuralLoad>false</showNeuralLoad>
+        <neuralLoad>0</neuralLoad>
+        <showCapacityOffset>true</showCapacityOffset>
+        <capacityOffset>14</capacityOffset>
+        <showLizhiRecovery>true</showLizhiRecovery>
+        <lizhiRecoveryPerSecond>4</lizhiRecoveryPerSecond>
+        <showLizhiCostMultiplier>true</showLizhiCostMultiplier>
+        <lizhiCostMultiplier>0.5</lizhiCostMultiplier>
+      </li>
+    </comps>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>.5</Mass>
+    </statBases>
+  </ThingDef>
+</Defs>
