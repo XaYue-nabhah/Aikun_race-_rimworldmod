@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Aikun_WandererPowerHeart.label>Wanderer power heart</Aikun_WandererPowerHeart.label>
+  <Aikun_WandererPowerHeart.description>An installed bionic implant.</Aikun_WandererPowerHeart.description>
+  <Aikun_WandererPowerSpine.label>Wanderer power spine</Aikun_WandererPowerSpine.label>
+  <Aikun_WandererPowerSpine.description>An installed bionic implant.</Aikun_WandererPowerSpine.description>
+  <Aikun_WandererEnhancementTattoo.label>Wanderer enhancement tattoo</Aikun_WandererEnhancementTattoo.label>
+  <Aikun_WandererEnhancementTattoo.description>An installed bionic implant.</Aikun_WandererEnhancementTattoo.description>
+  <Aikun_WandererCoProcessingUnit.label>Wanderer co-processing unit</Aikun_WandererCoProcessingUnit.label>
+  <Aikun_WandererCoProcessingUnit.description>An installed bionic implant.</Aikun_WandererCoProcessingUnit.description>
+  <Aikun_WandererAimingAssist.label>Wanderer aiming assist</Aikun_WandererAimingAssist.label>
+  <Aikun_WandererAimingAssist.description>An installed bionic implant.</Aikun_WandererAimingAssist.description>
+  <Aikun_WandererImprovedLung.label>Wanderer improved lung</Aikun_WandererImprovedLung.label>
+  <Aikun_WandererImprovedLung.description>An installed bionic implant.</Aikun_WandererImprovedLung.description>
+  <Aikun_WandererLizhiAscensionUnit.label>Wanderer Lizhi ascension unit</Aikun_WandererLizhiAscensionUnit.label>
+  <Aikun_WandererLizhiAscensionUnit.description>An installed bionic implant.</Aikun_WandererLizhiAscensionUnit.description>
+  <Aikun_StandardEnergyHeart.label>Standard energy heart</Aikun_StandardEnergyHeart.label>
+  <Aikun_StandardEnergyHeart.description>An installed bionic implant.</Aikun_StandardEnergyHeart.description>
+  <Aikun_StandardBoostSpine.label>Standard boost spine</Aikun_StandardBoostSpine.label>
+  <Aikun_StandardBoostSpine.description>An installed bionic implant.</Aikun_StandardBoostSpine.description>
+  <Aikun_StandardNaniteSubcutaneousLayer.label>Standard nanite subcutaneous layer</Aikun_StandardNaniteSubcutaneousLayer.label>
+  <Aikun_StandardNaniteSubcutaneousLayer.description>An installed bionic implant.</Aikun_StandardNaniteSubcutaneousLayer.description>
+  <Aikun_ParallelThinkingUnit.label>Parallel thinking unit</Aikun_ParallelThinkingUnit.label>
+  <Aikun_ParallelThinkingUnit.description>An installed bionic implant.</Aikun_ParallelThinkingUnit.description>
+  <Aikun_HighEfficiencyVisualInterface.label>High-efficiency visual interface</Aikun_HighEfficiencyVisualInterface.label>
+  <Aikun_HighEfficiencyVisualInterface.description>An installed bionic implant.</Aikun_HighEfficiencyVisualInterface.description>
+  <Aikun_BuiltInCirculationLung.label>Built-in circulation lung</Aikun_BuiltInCirculationLung.label>
+  <Aikun_BuiltInCirculationLung.description>An installed bionic implant.</Aikun_BuiltInCirculationLung.description>
+  <Aikun_SatelliteSignalAmplifier.label>Satellite signal amplifier</Aikun_SatelliteSignalAmplifier.label>
+  <Aikun_SatelliteSignalAmplifier.description>An installed bionic implant.</Aikun_SatelliteSignalAmplifier.description>
+  <Aikun_EmergencyHealingDevice.label>Emergency healing device</Aikun_EmergencyHealingDevice.label>
+  <Aikun_EmergencyHealingDevice.description>An installed bionic implant.</Aikun_EmergencyHealingDevice.description>
+  <Aikun_LizhiTransmutationDevice.label>Lizhi transmutation device</Aikun_LizhiTransmutationDevice.label>
+  <Aikun_LizhiTransmutationDevice.description>An installed bionic implant.</Aikun_LizhiTransmutationDevice.description>
+  <Aikun_MilitaryFusionHeart.label>Military fusion heart</Aikun_MilitaryFusionHeart.label>
+  <Aikun_MilitaryFusionHeart.description>An installed bionic implant.</Aikun_MilitaryFusionHeart.description>
+  <Aikun_MilitaryNaniteSubcutaneousLayer.label>Military nanite subcutaneous layer</Aikun_MilitaryNaniteSubcutaneousLayer.label>
+  <Aikun_MilitaryNaniteSubcutaneousLayer.description>An installed bionic implant.</Aikun_MilitaryNaniteSubcutaneousLayer.description>
+  <Aikun_MilitaryParadoxThinkingEngine.label>Military paradox thinking engine</Aikun_MilitaryParadoxThinkingEngine.label>
+  <Aikun_MilitaryParadoxThinkingEngine.description>An installed bionic implant.</Aikun_MilitaryParadoxThinkingEngine.description>
+  <Aikun_MilitaryCriticalLizhiBloomDevice.label>Military critical Lizhi bloom device</Aikun_MilitaryCriticalLizhiBloomDevice.label>
+  <Aikun_MilitaryCriticalLizhiBloomDevice.description>An installed bionic implant.</Aikun_MilitaryCriticalLizhiBloomDevice.description>
+  <Aikun_SpineOverclockV1_Buff.label>Spine Overclock v1</Aikun_SpineOverclockV1_Buff.label>
+  <Aikun_SpineOverclockV1_Buff.description>Spine Overclock v1.</Aikun_SpineOverclockV1_Buff.description>
+  <Aikun_SpineOverclockV2_Buff.label>Spine Overclock v2</Aikun_SpineOverclockV2_Buff.label>
+  <Aikun_SpineOverclockV2_Buff.description>Spine Overclock v2.</Aikun_SpineOverclockV2_Buff.description>
+  <Aikun_EmergencyTreatment.label>Emergency Treatment</Aikun_EmergencyTreatment.label>
+  <Aikun_EmergencyTreatment.description>Emergency Treatment.</Aikun_EmergencyTreatment.description>
+</LanguageData>

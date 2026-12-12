@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Aikun_MakeTopologyPhoenix.label>Make Phoenix topology unit</Aikun_MakeTopologyPhoenix.label>
+  <Aikun_MakeTopologyPhoenix.description>Assemble the Phoenix neural topology unit.</Aikun_MakeTopologyPhoenix.description>
+  <Aikun_MakeTopologyWhiteFeather.label>Make White Feather topology unit</Aikun_MakeTopologyWhiteFeather.label>
+  <Aikun_MakeTopologyWhiteFeather.description>Assemble the White Feather neural topology unit.</Aikun_MakeTopologyWhiteFeather.description>
+  <Aikun_MakeTopologyBerserker.label>Make Berserker topology unit</Aikun_MakeTopologyBerserker.label>
+  <Aikun_MakeTopologyBerserker.description>Assemble the Berserker neural topology unit.</Aikun_MakeTopologyBerserker.description>
+  <Aikun_MakeTopologyBalanced.label>Make Balanced topology unit</Aikun_MakeTopologyBalanced.label>
+  <Aikun_MakeTopologyBalanced.description>Assemble the Balanced neural topology unit.</Aikun_MakeTopologyBalanced.description>
+  <Aikun_MakeTopologyFirepower.label>Make Firepower topology unit</Aikun_MakeTopologyFirepower.label>
+  <Aikun_MakeTopologyFirepower.description>Assemble the Firepower neural topology unit.</Aikun_MakeTopologyFirepower.description>
+  <Aikun_MakeTopologyBlade.label>Make Blade topology unit</Aikun_MakeTopologyBlade.label>
+  <Aikun_MakeTopologyBlade.description>Assemble the Blade neural topology unit.</Aikun_MakeTopologyBlade.description>
+  <Aikun_MakeTopologyRestricted.label>Make Wanderer-made Restricted topology unit</Aikun_MakeTopologyRestricted.label>
+  <Aikun_MakeTopologyRestricted.description>Assemble the Wanderer-made Restricted neural topology unit.</Aikun_MakeTopologyRestricted.description>
+  <Aikun_MakeTopologyUnrestricted.label>Make Wanderer-made Unrestricted topology unit</Aikun_MakeTopologyUnrestricted.label>
+  <Aikun_MakeTopologyUnrestricted.description>Assemble the Wanderer-made Unrestricted neural topology unit.</Aikun_MakeTopologyUnrestricted.description>
+</LanguageData>

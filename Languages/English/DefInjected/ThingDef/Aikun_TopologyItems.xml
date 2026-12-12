@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Aikun_TopologyPhoenix.label>Phoenix neural topology unit</Aikun_TopologyPhoenix.label>
+  <Aikun_TopologyPhoenix.description>Developed by the Aikun Republic, this high-performance neural topology unit is exceptionally safe and can automatically repair brain injuries.</Aikun_TopologyPhoenix.description>
+  <Aikun_TopologyWhiteFeather.label>White Feather neural topology unit</Aikun_TopologyWhiteFeather.label>
+  <Aikun_TopologyWhiteFeather.description>Developed by the Aikun Republic, this high-performance neural topology unit is exceptionally safe and greatly increases the user’s movement speed.</Aikun_TopologyWhiteFeather.description>
+  <Aikun_TopologyBerserker.label>Berserker neural topology unit</Aikun_TopologyBerserker.label>
+  <Aikun_TopologyBerserker.description>Developed by the Aikun Republic, this high-performance neural topology unit is exceptionally safe and greatly enhances the user’s combat ability.</Aikun_TopologyBerserker.description>
+  <Aikun_TopologyBalanced.label>Balanced neural topology unit</Aikun_TopologyBalanced.label>
+  <Aikun_TopologyBalanced.description>A basic topology unit used by the Colonial Satellite Public Security Department. Nothing special; its performance is well balanced.</Aikun_TopologyBalanced.description>
+  <Aikun_TopologyFirepower.label>Firepower neural topology unit</Aikun_TopologyFirepower.label>
+  <Aikun_TopologyFirepower.description>A basic topology unit used by the Colonial Satellite Public Security Department, focused on improving ranged firepower.</Aikun_TopologyFirepower.description>
+  <Aikun_TopologyBlade.label>Blade neural topology unit</Aikun_TopologyBlade.label>
+  <Aikun_TopologyBlade.description>A basic topology unit used by the Colonial Satellite Public Security Department, focused on improving melee capability.</Aikun_TopologyBlade.description>
+  <Aikun_TopologyRestricted.label>Restricted neural topology unit</Aikun_TopologyRestricted.label>
+  <Aikun_TopologyRestricted.description>A neural topology unit primarily operated by an intelligent AI. It is very effective, but somewhat unstable. Wait, how did they make an AI? This model’s built-in AI has been restricted.</Aikun_TopologyRestricted.description>
+  <Aikun_TopologyUnrestricted.label>Unrestricted neural topology unit</Aikun_TopologyUnrestricted.label>
+  <Aikun_TopologyUnrestricted.description>A neural topology unit primarily operated by an intelligent AI. It is very effective, but somewhat unstable. Wait, how did they make an AI? Its built-in AI may take control at any time.</Aikun_TopologyUnrestricted.description>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Aikun_TopologyPhoenix.label>Phoenix neural topology unit</Aikun_TopologyPhoenix.label>
+  <Aikun_TopologyPhoenix.description>Phoenix neural topology unit installed in the brain.</Aikun_TopologyPhoenix.description>
+  <Aikun_TopologyWhiteFeather.label>White Feather neural topology unit</Aikun_TopologyWhiteFeather.label>
+  <Aikun_TopologyWhiteFeather.description>White Feather neural topology unit installed in the brain.</Aikun_TopologyWhiteFeather.description>
+  <Aikun_TopologyBerserker.label>Berserker neural topology unit</Aikun_TopologyBerserker.label>
+  <Aikun_TopologyBerserker.description>Berserker neural topology unit installed in the brain.</Aikun_TopologyBerserker.description>
+  <Aikun_TopologyBalanced.label>Balanced neural topology unit</Aikun_TopologyBalanced.label>
+  <Aikun_TopologyBalanced.description>Balanced neural topology unit installed in the brain.</Aikun_TopologyBalanced.description>
+  <Aikun_TopologyFirepower.label>Firepower neural topology unit</Aikun_TopologyFirepower.label>
+  <Aikun_TopologyFirepower.description>Firepower neural topology unit installed in the brain.</Aikun_TopologyFirepower.description>
+  <Aikun_TopologyBlade.label>Blade neural topology unit</Aikun_TopologyBlade.label>
+  <Aikun_TopologyBlade.description>Blade neural topology unit installed in the brain.</Aikun_TopologyBlade.description>
+  <Aikun_TopologyRestricted.label>Restricted wanderer neural topology unit</Aikun_TopologyRestricted.label>
+  <Aikun_TopologyRestricted.description>Restricted wanderer neural topology unit installed in the brain.</Aikun_TopologyRestricted.description>
+  <Aikun_TopologyUnrestricted.label>Unrestricted wanderer neural topology unit</Aikun_TopologyUnrestricted.label>
+  <Aikun_TopologyUnrestricted.description>Unrestricted wanderer neural topology unit installed in the brain.</Aikun_TopologyUnrestricted.description>
+</LanguageData>

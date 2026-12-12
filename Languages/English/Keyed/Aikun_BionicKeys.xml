@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Aikun_ItemNeuralLoad>Neural load</Aikun_ItemNeuralLoad>
+  <Aikun_ItemNeuralLoadDesc>Neural load points occupied after installation.</Aikun_ItemNeuralLoadDesc>
+  <Aikun_ItemNeuralCapacity>Neural load capacity increase</Aikun_ItemNeuralCapacity>
+  <Aikun_ItemNeuralCapacityDesc>Neural load capacity added after installation.</Aikun_ItemNeuralCapacityDesc>
+  <Aikun_ItemLizhiRecovery>Lizhi recovery</Aikun_ItemLizhiRecovery>
+  <Aikun_ItemLizhiRecoveryDesc>Additional Lizhi recovered per second after installation.</Aikun_ItemLizhiRecoveryDesc>
+  <Aikun_ItemLizhiCost>Lizhi cost rate</Aikun_ItemLizhiCost>
+  <Aikun_ItemLizhiCostDesc>Lizhi cost multiplier and percentage change from the base cost.</Aikun_ItemLizhiCostDesc>
+  <Aikun_NeuralLoadStatusBracket>Neural load ({0} / {1})</Aikun_NeuralLoadStatusBracket>
+  <Aikun_NeuralLoadStatusTip>Current load: {0}; capacity: {1}. Status: {2}</Aikun_NeuralLoadStatusTip>
+  <Aikun_NeuralLoadOver>Overloaded</Aikun_NeuralLoadOver>
+  <Aikun_NeuralLoadSafe>Within capacity</Aikun_NeuralLoadSafe>
+  <Aikun_ShieldReady>Nanite shield is ready.</Aikun_ShieldReady>
+  <Aikun_ShieldCooldown>Nanite shield cooldown: {0}</Aikun_ShieldCooldown>
+  <Aikun_BionicMoveFactor>Movement speed adjustment from bionic implants.</Aikun_BionicMoveFactor>
+  <Aikun_NeuralLoad>Neural load adjustment.</Aikun_NeuralLoad>
+</LanguageData>

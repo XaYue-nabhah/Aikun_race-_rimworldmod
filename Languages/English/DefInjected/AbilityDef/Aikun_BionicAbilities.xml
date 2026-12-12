@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Aikun_SpineOverclockV1.label>Spine overclock v1</Aikun_SpineOverclockV1.label>
+  <Aikun_SpineOverclockV1.description>15 seconds: movement ×1.20, melee damage ×1.10, melee cooldown ×0.90. Cooldown: 24 hours.</Aikun_SpineOverclockV1.description>
+  <Aikun_SpineOverclockV2.label>Spine overclock v2</Aikun_SpineOverclockV2.label>
+  <Aikun_SpineOverclockV2.description>25 seconds: movement ×1.40, melee damage ×1.20, melee cooldown ×0.80. Cooldown: 48 hours.</Aikun_SpineOverclockV2.description>
+</LanguageData>

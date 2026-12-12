@@ -1,19 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <Aikun_TopologyPhoenix.label>神经括扑单元「凤凰」</Aikun_TopologyPhoenix.label>
-  <Aikun_TopologyPhoenix.description>艾昆共和国制造的神经括扑单元，可强化大脑、修复脑部损伤并自动清除脑部疤痕。</Aikun_TopologyPhoenix.description>
-  <Aikun_TopologyWhiteFeather.label>神经括扑单元「白羽」</Aikun_TopologyWhiteFeather.label>
-  <Aikun_TopologyWhiteFeather.description>艾昆共和国制造的神经括扑单元，专精机动强化。</Aikun_TopologyWhiteFeather.description>
-  <Aikun_TopologyBerserker.label>神经括扑单元「狂战」</Aikun_TopologyBerserker.label>
-  <Aikun_TopologyBerserker.description>艾昆共和国制造的神经括扑单元，专精战斗强化。</Aikun_TopologyBerserker.description>
-  <Aikun_TopologyBalanced.label>神经括扑单元「均衡」</Aikun_TopologyBalanced.label>
-  <Aikun_TopologyBalanced.description>殖民卫星治安部使用的基础型神经括扑单元。</Aikun_TopologyBalanced.description>
-  <Aikun_TopologyFirepower.label>神经括扑单元「火力」</Aikun_TopologyFirepower.label>
-  <Aikun_TopologyFirepower.description>殖民卫星治安部使用的远程型神经括扑单元。</Aikun_TopologyFirepower.description>
-  <Aikun_TopologyBlade.label>神经括扑单元「利刃」</Aikun_TopologyBlade.label>
-  <Aikun_TopologyBlade.description>殖民卫星治安部使用的近战型神经括扑单元。</Aikun_TopologyBlade.description>
-  <Aikun_TopologyRestricted.label>流浪者制神经括扑单元「受限」</Aikun_TopologyRestricted.label>
-  <Aikun_TopologyRestricted.description>流浪者 AI 制造的神经括扑单元，内置 AI 已受限。</Aikun_TopologyRestricted.description>
-  <Aikun_TopologyUnrestricted.label>流浪者制神经括扑单元「无限制」</Aikun_TopologyUnrestricted.label>
-  <Aikun_TopologyUnrestricted.description>流浪者 AI 制造的神经括扑单元，可能反客为主。</Aikun_TopologyUnrestricted.description>
-</LanguageData>
+<?xml version='1.0' encoding='utf-8'?>，<LanguageData>，  <Aikun_TopologyPhoenix.label>神经括扑单元「凤凰」</Aikun_TopologyPhoenix.label>，  <Aikun_TopologyPhoenix.description>艾昆共和国研发的神经括扑单元，性能强大的同时安全性极高。可以自动修复脑部损伤。</Aikun_TopologyPhoenix.description>，  <Aikun_TopologyWhiteFeather.label>神经括扑单元「白羽」</Aikun_TopologyWhiteFeather.label>，  <Aikun_TopologyWhiteFeather.description>艾昆共和国研发的神经括扑单元，性能强大的同时安全性极高。大幅增强使用者的移速</Aikun_TopologyWhiteFeather.description>，  <Aikun_TopologyBerserker.label>神经括扑单元「狂战」</Aikun_TopologyBerserker.label>，  <Aikun_TopologyBerserker.description>艾昆共和国研发的神经括扑单元，性能强大的同时安全性极高。大幅增强使用者的战斗能力</Aikun_TopologyBerserker.description>，  <Aikun_TopologyBalanced.label>神经括扑单元「均衡」</Aikun_TopologyBalanced.label>，  <Aikun_TopologyBalanced.description>殖民卫星治安部使用的基础括扑单元，没什么特别的，就是性能很平均。</Aikun_TopologyBalanced.description>，  <Aikun_TopologyFirepower.label>神经括扑单元「火力」</Aikun_TopologyFirepower.label>，  <Aikun_TopologyFirepower.description>殖民卫星治安部使用的基础括扑单元，侧重于远程火力补强。</Aikun_TopologyFirepower.description>，  <Aikun_TopologyBlade.label>神经括扑单元「利刃」</Aikun_TopologyBlade.label>，  <Aikun_TopologyBlade.description>殖民卫星治安部使用的基础括扑单元，侧重于近战武力补强</Aikun_TopologyBlade.description>，  <Aikun_TopologyRestricted.label>流浪者制神经括扑单元「受限」</Aikun_TopologyRestricted.label>，  <Aikun_TopologyRestricted.description>由智能AI运算为主进行的神经括扑单元，效果很强，就是有点不稳定。等等，她们怎么做的AI？该款的内置AI已经受到了限制。</Aikun_TopologyRestricted.description>，  <Aikun_TopologyUnrestricted.label>流浪者制神经括扑单元「无限制」</Aikun_TopologyUnrestricted.label>，  <Aikun_TopologyUnrestricted.description>由智能AI运算为主进行的神经括扑单元，效果很强，就是有点不稳定。等等，她们怎么做的AI？该款的内置AI随时可能反客为主。</Aikun_TopologyUnrestricted.description>，</LanguageData>

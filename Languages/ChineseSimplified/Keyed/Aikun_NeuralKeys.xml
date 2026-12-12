@@ -1,15 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <Aikun_SurgeryConfig>神经植入物配置缺失或无效。</Aikun_SurgeryConfig>
-  <Aikun_SurgeryBrain>此神经植入物必须安装在完整的大脑上。</Aikun_SurgeryBrain>
-  <Aikun_SurgeryPart>所需身体部位已缺失或不可用。</Aikun_SurgeryPart>
-  <Aikun_SurgeryDuplicate>已经安装了一个神经括扑单元。</Aikun_SurgeryDuplicate>
-  <Aikun_SurgeryRequiresUnit>安装此神经植入物前，必须先安装神经括扑单元。</Aikun_SurgeryRequiresUnit>
-  <Aikun_SurgeryDependents>请先移除依赖该括扑单元的神经植入物。</Aikun_SurgeryDependents>
-  <Aikun_SurgeryPreview>{0}——预计神经负荷：{1}；上限：{2}。</Aikun_SurgeryPreview>
-  <Aikun_SurgeryPreviewOver>{0}——预计神经负荷：{1}；上限：{2}（超过上限）。</Aikun_SurgeryPreviewOver>
-  <Aikun_TopologyDependentsRemain>请先移除依赖该括扑单元的神经植入物，再执行此操作。</Aikun_TopologyDependentsRemain>
-  <Aikun_NeuralBrainLoad>神经负荷来自已安装的艾昆族脑部植入物。</Aikun_NeuralBrainLoad>
-  <Aikun_NeuralBrainCapacity>神经负荷上限。</Aikun_NeuralBrainCapacity>
-  <Aikun_NeuralInstabilityBlocked>神经括扑单元试图触发狂暴，但被现有精神状态限制拦截。</Aikun_NeuralInstabilityBlocked>
-</LanguageData>
+<?xml version="1.0" encoding="utf-8"?>，<LanguageData>，  <Aikun_SurgeryConfig>神经植入物配置缺失或无效。</Aikun_SurgeryConfig>，  <Aikun_SurgeryBrain>此神经植入物必须安装在大脑上。</Aikun_SurgeryBrain>，  <Aikun_SurgeryPart>所需身体部位已缺失或不可用。</Aikun_SurgeryPart>，  <Aikun_SurgeryDuplicate>已经安装了一个神经括扑单元。</Aikun_SurgeryDuplicate>，  <Aikun_SurgeryRequiresUnit>安装此神经植入物前，必须先安装神经括扑单元。</Aikun_SurgeryRequiresUnit>，  <Aikun_SurgeryDependents>请先移除依赖该括扑单元的神经植入物。</Aikun_SurgeryDependents>，  <Aikun_SurgeryPreview>{0}——预计神经负荷：{1}；上限：{2}。</Aikun_SurgeryPreview>，  <Aikun_SurgeryPreviewOver>{0}——预计神经负荷：{1}；上限：{2}（超过上限）。</Aikun_SurgeryPreviewOver>，  <Aikun_TopologyDependentsRemain>请先移除依赖该括扑单元的神经植入物，再执行此操作。</Aikun_TopologyDependentsRemain>，  <Aikun_NeuralBrainLoad>神经负荷来自已安装的艾昆族脑部植入物。</Aikun_NeuralBrainLoad>，  <Aikun_NeuralBrainCapacity>神经负荷上限。</Aikun_NeuralBrainCapacity>，  <Aikun_NeuralInstabilityBlocked>神经括扑单元试图触发狂暴，但被现有精神状态限制拦截。</Aikun_NeuralInstabilityBlocked>，</LanguageData>，

@@ -1,58 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <Aikun_InstallTopologyPhoenix.label>安装神经括扑单元「凤凰」</Aikun_InstallTopologyPhoenix.label>
-  <Aikun_InstallTopologyPhoenix.description>为该人物安装神经括扑单元「凤凰」。</Aikun_InstallTopologyPhoenix.description>
-  <Aikun_InstallTopologyPhoenix.jobString>正在安装神经括扑单元「凤凰」。</Aikun_InstallTopologyPhoenix.jobString>
-  <Aikun_RemoveTopologyPhoenix.label>拆除神经括扑单元「凤凰」</Aikun_RemoveTopologyPhoenix.label>
-  <Aikun_RemoveTopologyPhoenix.description>拆除神经括扑单元「凤凰」。</Aikun_RemoveTopologyPhoenix.description>
-  <Aikun_RemoveTopologyPhoenix.jobString>正在拆除神经括扑单元「凤凰」。</Aikun_RemoveTopologyPhoenix.jobString>
-
-  <Aikun_InstallTopologyWhiteFeather.label>安装神经括扑单元「白羽」</Aikun_InstallTopologyWhiteFeather.label>
-  <Aikun_InstallTopologyWhiteFeather.description>为该人物安装神经括扑单元「白羽」。</Aikun_InstallTopologyWhiteFeather.description>
-  <Aikun_InstallTopologyWhiteFeather.jobString>正在安装神经括扑单元「白羽」。</Aikun_InstallTopologyWhiteFeather.jobString>
-  <Aikun_RemoveTopologyWhiteFeather.label>拆除神经括扑单元「白羽」</Aikun_RemoveTopologyWhiteFeather.label>
-  <Aikun_RemoveTopologyWhiteFeather.description>拆除神经括扑单元「白羽」。</Aikun_RemoveTopologyWhiteFeather.description>
-  <Aikun_RemoveTopologyWhiteFeather.jobString>正在拆除神经括扑单元「白羽」。</Aikun_RemoveTopologyWhiteFeather.jobString>
-
-  <Aikun_InstallTopologyBerserker.label>安装神经括扑单元「狂战」</Aikun_InstallTopologyBerserker.label>
-  <Aikun_InstallTopologyBerserker.description>为该人物安装神经括扑单元「狂战」。</Aikun_InstallTopologyBerserker.description>
-  <Aikun_InstallTopologyBerserker.jobString>正在安装神经括扑单元「狂战」。</Aikun_InstallTopologyBerserker.jobString>
-  <Aikun_RemoveTopologyBerserker.label>拆除神经括扑单元「狂战」</Aikun_RemoveTopologyBerserker.label>
-  <Aikun_RemoveTopologyBerserker.description>拆除神经括扑单元「狂战」。</Aikun_RemoveTopologyBerserker.description>
-  <Aikun_RemoveTopologyBerserker.jobString>正在拆除神经括扑单元「狂战」。</Aikun_RemoveTopologyBerserker.jobString>
-
-  <Aikun_InstallTopologyBalanced.label>安装神经括扑单元「均衡」</Aikun_InstallTopologyBalanced.label>
-  <Aikun_InstallTopologyBalanced.description>为该人物安装神经括扑单元「均衡」。</Aikun_InstallTopologyBalanced.description>
-  <Aikun_InstallTopologyBalanced.jobString>正在安装神经括扑单元「均衡」。</Aikun_InstallTopologyBalanced.jobString>
-  <Aikun_RemoveTopologyBalanced.label>拆除神经括扑单元「均衡」</Aikun_RemoveTopologyBalanced.label>
-  <Aikun_RemoveTopologyBalanced.description>拆除神经括扑单元「均衡」。</Aikun_RemoveTopologyBalanced.description>
-  <Aikun_RemoveTopologyBalanced.jobString>正在拆除神经括扑单元「均衡」。</Aikun_RemoveTopologyBalanced.jobString>
-
-  <Aikun_InstallTopologyFirepower.label>安装神经括扑单元「火力」</Aikun_InstallTopologyFirepower.label>
-  <Aikun_InstallTopologyFirepower.description>为该人物安装神经括扑单元「火力」。</Aikun_InstallTopologyFirepower.description>
-  <Aikun_InstallTopologyFirepower.jobString>正在安装神经括扑单元「火力」。</Aikun_InstallTopologyFirepower.jobString>
-  <Aikun_RemoveTopologyFirepower.label>拆除神经括扑单元「火力」</Aikun_RemoveTopologyFirepower.label>
-  <Aikun_RemoveTopologyFirepower.description>拆除神经括扑单元「火力」。</Aikun_RemoveTopologyFirepower.description>
-  <Aikun_RemoveTopologyFirepower.jobString>正在拆除神经括扑单元「火力」。</Aikun_RemoveTopologyFirepower.jobString>
-
-  <Aikun_InstallTopologyBlade.label>安装神经括扑单元「利刃」</Aikun_InstallTopologyBlade.label>
-  <Aikun_InstallTopologyBlade.description>为该人物安装神经括扑单元「利刃」。</Aikun_InstallTopologyBlade.description>
-  <Aikun_InstallTopologyBlade.jobString>正在安装神经括扑单元「利刃」。</Aikun_InstallTopologyBlade.jobString>
-  <Aikun_RemoveTopologyBlade.label>拆除神经括扑单元「利刃」</Aikun_RemoveTopologyBlade.label>
-  <Aikun_RemoveTopologyBlade.description>拆除神经括扑单元「利刃」。</Aikun_RemoveTopologyBlade.description>
-  <Aikun_RemoveTopologyBlade.jobString>正在拆除神经括扑单元「利刃」。</Aikun_RemoveTopologyBlade.jobString>
-
-  <Aikun_InstallTopologyRestricted.label>安装神经括扑单元「受限」</Aikun_InstallTopologyRestricted.label>
-  <Aikun_InstallTopologyRestricted.description>为该人物安装神经括扑单元「受限」。</Aikun_InstallTopologyRestricted.description>
-  <Aikun_InstallTopologyRestricted.jobString>正在安装神经括扑单元「受限」。</Aikun_InstallTopologyRestricted.jobString>
-  <Aikun_RemoveTopologyRestricted.label>拆除神经括扑单元「受限」</Aikun_RemoveTopologyRestricted.label>
-  <Aikun_RemoveTopologyRestricted.description>拆除神经括扑单元「受限」。</Aikun_RemoveTopologyRestricted.description>
-  <Aikun_RemoveTopologyRestricted.jobString>正在拆除神经括扑单元「受限」。</Aikun_RemoveTopologyRestricted.jobString>
-
-  <Aikun_InstallTopologyUnrestricted.label>安装神经括扑单元「无限制」</Aikun_InstallTopologyUnrestricted.label>
-  <Aikun_InstallTopologyUnrestricted.description>为该人物安装神经括扑单元「无限制」。</Aikun_InstallTopologyUnrestricted.description>
-  <Aikun_InstallTopologyUnrestricted.jobString>正在安装神经括扑单元「无限制」。</Aikun_InstallTopologyUnrestricted.jobString>
-  <Aikun_RemoveTopologyUnrestricted.label>拆除神经括扑单元「无限制」</Aikun_RemoveTopologyUnrestricted.label>
-  <Aikun_RemoveTopologyUnrestricted.description>拆除神经括扑单元「无限制」。</Aikun_RemoveTopologyUnrestricted.description>
-  <Aikun_RemoveTopologyUnrestricted.jobString>正在拆除神经括扑单元「无限制」。</Aikun_RemoveTopologyUnrestricted.jobString>
-</LanguageData>
+<?xml version='1.0' encoding='utf-8'?>，<LanguageData>，  <Aikun_InstallTopologyPhoenix.label>安装神经括扑单元「凤凰」</Aikun_InstallTopologyPhoenix.label>，  <Aikun_InstallTopologyPhoenix.description>安装神经括扑单元「凤凰」。</Aikun_InstallTopologyPhoenix.description>，  <Aikun_InstallTopologyPhoenix.jobString>正在安装神经括扑单元「凤凰」。</Aikun_InstallTopologyPhoenix.jobString>，  <Aikun_RemoveTopologyPhoenix.label>拆除神经括扑单元「凤凰」</Aikun_RemoveTopologyPhoenix.label>，  <Aikun_RemoveTopologyPhoenix.description>拆除神经括扑单元「凤凰」。</Aikun_RemoveTopologyPhoenix.description>，  <Aikun_RemoveTopologyPhoenix.jobString>正在拆除神经括扑单元「凤凰」。</Aikun_RemoveTopologyPhoenix.jobString>，  <Aikun_InstallTopologyWhiteFeather.label>安装神经括扑单元「白羽」</Aikun_InstallTopologyWhiteFeather.label>，  <Aikun_InstallTopologyWhiteFeather.description>安装神经括扑单元「白羽」。</Aikun_InstallTopologyWhiteFeather.description>，  <Aikun_InstallTopologyWhiteFeather.jobString>正在安装神经括扑单元「白羽」。</Aikun_InstallTopologyWhiteFeather.jobString>，  <Aikun_RemoveTopologyWhiteFeather.label>拆除神经括扑单元「白羽」</Aikun_RemoveTopologyWhiteFeather.label>，  <Aikun_RemoveTopologyWhiteFeather.description>拆除神经括扑单元「白羽」。</Aikun_RemoveTopologyWhiteFeather.description>，  <Aikun_RemoveTopologyWhiteFeather.jobString>正在拆除神经括扑单元「白羽」。</Aikun_RemoveTopologyWhiteFeather.jobString>，  <Aikun_InstallTopologyBerserker.label>安装神经括扑单元「狂战」</Aikun_InstallTopologyBerserker.label>，  <Aikun_InstallTopologyBerserker.description>安装神经括扑单元「狂战」。</Aikun_InstallTopologyBerserker.description>，  <Aikun_InstallTopologyBerserker.jobString>正在安装神经括扑单元「狂战」。</Aikun_InstallTopologyBerserker.jobString>，  <Aikun_RemoveTopologyBerserker.label>拆除神经括扑单元「狂战」</Aikun_RemoveTopologyBerserker.label>，  <Aikun_RemoveTopologyBerserker.description>拆除神经括扑单元「狂战」。</Aikun_RemoveTopologyBerserker.description>，  <Aikun_RemoveTopologyBerserker.jobString>正在拆除神经括扑单元「狂战」。</Aikun_RemoveTopologyBerserker.jobString>，  <Aikun_InstallTopologyBalanced.label>安装神经括扑单元「均衡」</Aikun_InstallTopologyBalanced.label>，  <Aikun_InstallTopologyBalanced.description>安装神经括扑单元「均衡」。</Aikun_InstallTopologyBalanced.description>，  <Aikun_InstallTopologyBalanced.jobString>正在安装神经括扑单元「均衡」。</Aikun_InstallTopologyBalanced.jobString>，  <Aikun_RemoveTopologyBalanced.label>拆除神经括扑单元「均衡」</Aikun_RemoveTopologyBalanced.label>，  <Aikun_RemoveTopologyBalanced.description>拆除神经括扑单元「均衡」。</Aikun_RemoveTopologyBalanced.description>，  <Aikun_RemoveTopologyBalanced.jobString>正在拆除神经括扑单元「均衡」。</Aikun_RemoveTopologyBalanced.jobString>，  <Aikun_InstallTopologyFirepower.label>安装神经括扑单元「火力」</Aikun_InstallTopologyFirepower.label>，  <Aikun_InstallTopologyFirepower.description>安装神经括扑单元「火力」。</Aikun_InstallTopologyFirepower.description>，  <Aikun_InstallTopologyFirepower.jobString>正在安装神经括扑单元「火力」。</Aikun_InstallTopologyFirepower.jobString>，  <Aikun_RemoveTopologyFirepower.label>拆除神经括扑单元「火力」</Aikun_RemoveTopologyFirepower.label>，  <Aikun_RemoveTopologyFirepower.description>拆除神经括扑单元「火力」。</Aikun_RemoveTopologyFirepower.description>，  <Aikun_RemoveTopologyFirepower.jobString>正在拆除神经括扑单元「火力」。</Aikun_RemoveTopologyFirepower.jobString>，  <Aikun_InstallTopologyBlade.label>安装神经括扑单元「利刃」</Aikun_InstallTopologyBlade.label>，  <Aikun_InstallTopologyBlade.description>安装神经括扑单元「利刃」。</Aikun_InstallTopologyBlade.description>，  <Aikun_InstallTopologyBlade.jobString>正在安装神经括扑单元「利刃」。</Aikun_InstallTopologyBlade.jobString>，  <Aikun_RemoveTopologyBlade.label>拆除神经括扑单元「利刃」</Aikun_RemoveTopologyBlade.label>，  <Aikun_RemoveTopologyBlade.description>拆除神经括扑单元「利刃」。</Aikun_RemoveTopologyBlade.description>，  <Aikun_RemoveTopologyBlade.jobString>正在拆除神经括扑单元「利刃」。</Aikun_RemoveTopologyBlade.jobString>，  <Aikun_InstallTopologyRestricted.label>安装神经括扑单元「受限」</Aikun_InstallTopologyRestricted.label>，  <Aikun_InstallTopologyRestricted.description>安装神经括扑单元「受限」。</Aikun_InstallTopologyRestricted.description>，  <Aikun_InstallTopologyRestricted.jobString>正在安装神经括扑单元「受限」。</Aikun_InstallTopologyRestricted.jobString>，  <Aikun_RemoveTopologyRestricted.label>拆除神经括扑单元「受限」</Aikun_RemoveTopologyRestricted.label>，  <Aikun_RemoveTopologyRestricted.description>拆除神经括扑单元「受限」。</Aikun_RemoveTopologyRestricted.description>，  <Aikun_RemoveTopologyRestricted.jobString>正在拆除神经括扑单元「受限」。</Aikun_RemoveTopologyRestricted.jobString>，  <Aikun_InstallTopologyUnrestricted.label>安装神经括扑单元「无限制」</Aikun_InstallTopologyUnrestricted.label>，  <Aikun_InstallTopologyUnrestricted.description>安装神经括扑单元「无限制」。</Aikun_InstallTopologyUnrestricted.description>，  <Aikun_InstallTopologyUnrestricted.jobString>正在安装神经括扑单元「无限制」。</Aikun_InstallTopologyUnrestricted.jobString>，  <Aikun_RemoveTopologyUnrestricted.label>拆除神经括扑单元「无限制」</Aikun_RemoveTopologyUnrestricted.label>，  <Aikun_RemoveTopologyUnrestricted.description>拆除神经括扑单元「无限制」。</Aikun_RemoveTopologyUnrestricted.description>，  <Aikun_RemoveTopologyUnrestricted.jobString>正在拆除神经括扑单元「无限制」。</Aikun_RemoveTopologyUnrestricted.jobString>，</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Aikun_NeuralLoad.label>Neural load</Aikun_NeuralLoad.label>
+  <Aikun_NeuralLoad.description>Neural load points currently occupied by installed Aikun implants.</Aikun_NeuralLoad.description>
+  <Aikun_NeuralLoad.formatString>{0} points</Aikun_NeuralLoad.formatString>
+  <Aikun_NeuralLoadCapacity.label>Neural load capacity</Aikun_NeuralLoadCapacity.label>
+  <Aikun_NeuralLoadCapacity.description>Maximum neural load capacity available to an Aikun pawn.</Aikun_NeuralLoadCapacity.description>
+  <Aikun_NeuralLoadCapacity.formatString>{0} points</Aikun_NeuralLoadCapacity.formatString>
+</LanguageData>

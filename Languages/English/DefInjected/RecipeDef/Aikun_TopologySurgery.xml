@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Aikun_InstallTopologyPhoenix.label>Install Phoenix neural topology unit</Aikun_InstallTopologyPhoenix.label>
+  <Aikun_InstallTopologyPhoenix.description>Install Phoenix neural topology unit.</Aikun_InstallTopologyPhoenix.description>
+  <Aikun_InstallTopologyPhoenix.jobString>Install Phoenix neural topology unit...</Aikun_InstallTopologyPhoenix.jobString>
+  <Aikun_RemoveTopologyPhoenix.label>remove Phoenix topology unit</Aikun_RemoveTopologyPhoenix.label>
+  <Aikun_RemoveTopologyPhoenix.description>remove Phoenix topology unit.</Aikun_RemoveTopologyPhoenix.description>
+  <Aikun_RemoveTopologyPhoenix.jobString>remove Phoenix topology unit...</Aikun_RemoveTopologyPhoenix.jobString>
+  <Aikun_InstallTopologyWhiteFeather.label>Install White Feather neural topology unit</Aikun_InstallTopologyWhiteFeather.label>
+  <Aikun_InstallTopologyWhiteFeather.description>Install White Feather neural topology unit.</Aikun_InstallTopologyWhiteFeather.description>
+  <Aikun_InstallTopologyWhiteFeather.jobString>Install White Feather neural topology unit...</Aikun_InstallTopologyWhiteFeather.jobString>
+  <Aikun_RemoveTopologyWhiteFeather.label>remove White Feather topology unit</Aikun_RemoveTopologyWhiteFeather.label>
+  <Aikun_RemoveTopologyWhiteFeather.description>remove White Feather topology unit.</Aikun_RemoveTopologyWhiteFeather.description>
+  <Aikun_RemoveTopologyWhiteFeather.jobString>remove White Feather topology unit...</Aikun_RemoveTopologyWhiteFeather.jobString>
+  <Aikun_InstallTopologyBerserker.label>Install Berserker neural topology unit</Aikun_InstallTopologyBerserker.label>
+  <Aikun_InstallTopologyBerserker.description>Install Berserker neural topology unit.</Aikun_InstallTopologyBerserker.description>
+  <Aikun_InstallTopologyBerserker.jobString>Install Berserker neural topology unit...</Aikun_InstallTopologyBerserker.jobString>
+  <Aikun_RemoveTopologyBerserker.label>remove Berserker topology unit</Aikun_RemoveTopologyBerserker.label>
+  <Aikun_RemoveTopologyBerserker.description>remove Berserker topology unit.</Aikun_RemoveTopologyBerserker.description>
+  <Aikun_RemoveTopologyBerserker.jobString>remove Berserker topology unit...</Aikun_RemoveTopologyBerserker.jobString>
+  <Aikun_InstallTopologyBalanced.label>Install Balanced neural topology unit</Aikun_InstallTopologyBalanced.label>
+  <Aikun_InstallTopologyBalanced.description>Install Balanced neural topology unit.</Aikun_InstallTopologyBalanced.description>
+  <Aikun_InstallTopologyBalanced.jobString>Install Balanced neural topology unit...</Aikun_InstallTopologyBalanced.jobString>
+  <Aikun_RemoveTopologyBalanced.label>remove Balanced topology unit</Aikun_RemoveTopologyBalanced.label>
+  <Aikun_RemoveTopologyBalanced.description>remove Balanced topology unit.</Aikun_RemoveTopologyBalanced.description>
+  <Aikun_RemoveTopologyBalanced.jobString>remove Balanced topology unit...</Aikun_RemoveTopologyBalanced.jobString>
+  <Aikun_InstallTopologyFirepower.label>Install Firepower neural topology unit</Aikun_InstallTopologyFirepower.label>
+  <Aikun_InstallTopologyFirepower.description>Install Firepower neural topology unit.</Aikun_InstallTopologyFirepower.description>
+  <Aikun_InstallTopologyFirepower.jobString>Install Firepower neural topology unit...</Aikun_InstallTopologyFirepower.jobString>
+  <Aikun_RemoveTopologyFirepower.label>remove Firepower topology unit</Aikun_RemoveTopologyFirepower.label>
+  <Aikun_RemoveTopologyFirepower.description>remove Firepower topology unit.</Aikun_RemoveTopologyFirepower.description>
+  <Aikun_RemoveTopologyFirepower.jobString>remove Firepower topology unit...</Aikun_RemoveTopologyFirepower.jobString>
+  <Aikun_InstallTopologyBlade.label>Install Blade neural topology unit</Aikun_InstallTopologyBlade.label>
+  <Aikun_InstallTopologyBlade.description>Install Blade neural topology unit.</Aikun_InstallTopologyBlade.description>
+  <Aikun_InstallTopologyBlade.jobString>Install Blade neural topology unit...</Aikun_InstallTopologyBlade.jobString>
+  <Aikun_RemoveTopologyBlade.label>remove Blade topology unit</Aikun_RemoveTopologyBlade.label>
+  <Aikun_RemoveTopologyBlade.description>remove Blade topology unit.</Aikun_RemoveTopologyBlade.description>
+  <Aikun_RemoveTopologyBlade.jobString>remove Blade topology unit...</Aikun_RemoveTopologyBlade.jobString>
+  <Aikun_InstallTopologyRestricted.label>install Wanderer-made Restricted topology unit</Aikun_InstallTopologyRestricted.label>
+  <Aikun_InstallTopologyRestricted.description>install Wanderer-made Restricted topology unit.</Aikun_InstallTopologyRestricted.description>
+  <Aikun_InstallTopologyRestricted.jobString>install Wanderer-made Restricted topology unit...</Aikun_InstallTopologyRestricted.jobString>
+  <Aikun_RemoveTopologyRestricted.label>remove Wanderer-made Restricted topology unit</Aikun_RemoveTopologyRestricted.label>
+  <Aikun_RemoveTopologyRestricted.description>remove Wanderer-made Restricted topology unit.</Aikun_RemoveTopologyRestricted.description>
+  <Aikun_RemoveTopologyRestricted.jobString>remove Wanderer-made Restricted topology unit...</Aikun_RemoveTopologyRestricted.jobString>
+  <Aikun_InstallTopologyUnrestricted.label>install Wanderer-made Unrestricted topology unit</Aikun_InstallTopologyUnrestricted.label>
+  <Aikun_InstallTopologyUnrestricted.description>install Wanderer-made Unrestricted topology unit.</Aikun_InstallTopologyUnrestricted.description>
+  <Aikun_InstallTopologyUnrestricted.jobString>install Wanderer-made Unrestricted topology unit...</Aikun_InstallTopologyUnrestricted.jobString>
+  <Aikun_RemoveTopologyUnrestricted.label>remove Wanderer-made Unrestricted topology unit</Aikun_RemoveTopologyUnrestricted.label>
+  <Aikun_RemoveTopologyUnrestricted.description>remove Wanderer-made Unrestricted topology unit.</Aikun_RemoveTopologyUnrestricted.description>
+  <Aikun_RemoveTopologyUnrestricted.jobString>remove Wanderer-made Unrestricted topology unit...</Aikun_RemoveTopologyUnrestricted.jobString>
+</LanguageData>
