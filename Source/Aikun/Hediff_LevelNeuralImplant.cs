@@ -1,0 +1,2 @@
+using RimWorld;using Verse;
+namespace Aikun{public class Hediff_LevelNeuralImplant:Hediff_Level{public int MaxLevel=>def.GetModExtension<NeuralImplantExtension>()?.maxInstallCount??1;public void AddLevel(){if(level<MaxLevel){level++;Severity=level;}}public override void PostMake(){base.PostMake();level=1;Severity=1;}public override void ExposeData(){base.ExposeData();Scribe_Values.Look(ref level,"aikunNeuralLevel",1);if(Scribe.mode==LoadSaveMode.PostLoadInit){level=UnityEngine.Mathf.Clamp(level,1,MaxLevel);Severity=level;}}}}

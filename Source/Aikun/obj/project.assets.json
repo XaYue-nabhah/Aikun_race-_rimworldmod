@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\q2173\\.nuget\\packages\\": {}
+    "C:\\Users\\ZJCXSJ\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "G:\\dsh-work\\IkunRace\\Source\\Aikun\\Aikun.csproj",
+      "projectUniqueName": "D:\\aikun-work\\IkunRace261210Rev1\\IkunRace\\Source\\Aikun\\Aikun.csproj",
       "projectName": "Aikun",
-      "projectPath": "G:\\dsh-work\\IkunRace\\Source\\Aikun\\Aikun.csproj",
-      "packagesPath": "C:\\Users\\q2173\\.nuget\\packages\\",
-      "outputPath": "G:\\dsh-work\\IkunRace\\Source\\Aikun\\obj\\",
+      "projectPath": "D:\\aikun-work\\IkunRace261210Rev1\\IkunRace\\Source\\Aikun\\Aikun.csproj",
+      "packagesPath": "C:\\Users\\ZJCXSJ\\.nuget\\packages\\",
+      "outputPath": "D:\\aikun-work\\IkunRace261210Rev1\\IkunRace\\Source\\Aikun\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\q2173\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\ZJCXSJ\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -44,7 +44,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net10.0": {
@@ -65,7 +65,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "G:\\dsh-work\\.tools\\dotnet10\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

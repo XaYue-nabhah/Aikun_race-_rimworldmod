@@ -24,10 +24,15 @@ namespace Aikun
                 AddPart(name, new StatPart_ShuPassive());
             AddPart("ArmorRating_Sharp", new StatPart_MingArmor());
             AddPart("ArmorRating_Blunt", new StatPart_MingArmor());
+            string[] bionicStats = { "WorkSpeedGlobal", "MeleeDamageFactor", "MeleeCooldownFactor", "ShootingAccuracyPawn", "ToxicResistance", "MentalBreakThreshold" };
+            foreach (string name in bionicStats) AddPart(name, new StatPart_AikunBionicFactors());
             AddPart("ArmorRating_Heat", new StatPart_MingArmor());
             StatDef moveSpeed = DefDatabase<StatDef>.GetNamedSilentFail("MoveSpeed");
             if (moveSpeed != null)
+            {
                 AddPart(moveSpeed, new StatPart_TailFeathers());
+                AddPart(moveSpeed, new StatPart_AikunMoveFactor());
+            }
         }
 
         private static void AddPart(string name, StatPart part) => AddPart(DefDatabase<StatDef>.GetNamedSilentFail(name), part);

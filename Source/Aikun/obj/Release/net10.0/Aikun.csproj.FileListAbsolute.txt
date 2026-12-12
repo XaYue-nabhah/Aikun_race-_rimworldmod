@@ -14,3 +14,13 @@ C:\Users\q2173\AppData\Local\Temp\dsh-HW0lqP\Aikun-Faction-CompileCheck\Aikun.pd
 G:\dsh-work\build\neural-validation\Aikun.deps.json
 G:\dsh-work\build\neural-validation\Aikun.dll
 G:\dsh-work\build\neural-validation\Aikun.pdb
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\bin\Release\net10.0\Aikun.deps.json
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\bin\Release\net10.0\Aikun.dll
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\bin\Release\net10.0\Aikun.pdb
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Release\net10.0\Aikun.csproj.AssemblyReference.cache
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Release\net10.0\Aikun.GeneratedMSBuildEditorConfig.editorconfig
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Release\net10.0\Aikun.csproj.CoreCompileInputs.cache
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Release\net10.0\Aikun.dll
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Release\net10.0\refint\Aikun.dll
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Release\net10.0\Aikun.pdb
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Release\net10.0\ref\Aikun.dll

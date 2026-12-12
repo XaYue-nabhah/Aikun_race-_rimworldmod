@@ -1,0 +1,7 @@
+using RimWorld;using Verse;
+namespace Aikun{
+ public sealed class StatPart_AikunBionicFactors:StatPart{
+ public override void TransformValue(StatRequest req,ref float val){if(!(req.Thing is Pawn p)||!AikunUtility.IsAikun(p)||p.health?.hediffSet==null)return;foreach(var h in p.health.hediffSet.hediffs){if(h.Part!=null&&p.health.hediffSet.PartIsMissing(h.Part))continue;string n=h.def.defName;float f=1;switch(parentStat.defName){case "WorkSpeedGlobal":if(n=="Aikun_WandererCoProcessingUnit"||n=="Aikun_ParallelThinkingUnit")f=.95f;break;case "MeleeDamageFactor":if(n=="Aikun_WandererEnhancementTattoo")f=1.1f;else if(n=="Aikun_StandardNaniteSubcutaneousLayer")f=1.2f;else if(n=="Aikun_MilitaryNaniteSubcutaneousLayer")f=1.3f;else if(n=="Aikun_SpineOverclockV1_Buff")f=1.1f;else if(n=="Aikun_SpineOverclockV2_Buff")f=1.2f;break;case "MeleeCooldownFactor":if(n=="Aikun_SpineOverclockV1_Buff")f=.9f;else if(n=="Aikun_SpineOverclockV2_Buff")f=.8f;break;case "ShootingAccuracyPawn":if(n=="Aikun_WandererAimingAssist")val+=3;else if(n=="Aikun_HighEfficiencyVisualInterface")val+=6;break;case "ToxicResistance":if(n=="Aikun_WandererImprovedLung")val+=.45f;else if(n=="Aikun_BuiltInCirculationLung")val+=.35f;break;case "MentalBreakThreshold":if(n=="Aikun_WandererLizhiAscensionUnit")f=1.1f;else if(n=="Aikun_LizhiTransmutationDevice")f=1.1f;else if(n=="Aikun_MilitaryCriticalLizhiBloomDevice")f=1.5f;break;}val*=f;}}
+ public override string ExplanationPart(StatRequest req)=>null;
+ }
+}

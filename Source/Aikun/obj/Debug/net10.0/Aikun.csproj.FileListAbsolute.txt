@@ -8,3 +8,13 @@ G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.dll
 G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\refint\Aikun.dll
 G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.pdb
 G:\dsh-work\IkunRace\Source\Aikun\obj\Debug\net10.0\ref\Aikun.dll
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\bin\Debug\net10.0\Aikun.deps.json
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\bin\Debug\net10.0\Aikun.dll
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\bin\Debug\net10.0\Aikun.pdb
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.csproj.AssemblyReference.cache
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.GeneratedMSBuildEditorConfig.editorconfig
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.csproj.CoreCompileInputs.cache
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.dll
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Debug\net10.0\refint\Aikun.dll
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Debug\net10.0\Aikun.pdb
+D:\aikun-work\IkunRace261210Rev1\IkunRace\Source\Aikun\obj\Debug\net10.0\ref\Aikun.dll

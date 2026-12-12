@@ -56,6 +56,7 @@ namespace Aikun
 
         public override void CompTickInterval(int delta)
         {
+            EnsureNeuralLoadStatus();
             if (CanRecover && Ruleset.recoveryIntervalTicks > 0 && Pawn.IsHashIntervalTick(Ruleset.recoveryIntervalTicks, delta))
                 ChangeLizhi(EffectiveRecoveryRate * Ruleset.recoveryIntervalTicks / 60f);
             NeuralLoadOverloadLifecycle.Tick(Pawn, ref overloadCheckTicks, delta);
@@ -85,6 +86,13 @@ namespace Aikun
             }
             if (shuActive && !ShuActive)
                 shuActive = false;
+        }
+
+        private void EnsureNeuralLoadStatus()
+        {
+            if (Pawn.Dead || Pawn.health?.hediffSet == null || !AikunUtility.IsAikun(Pawn)) return;
+            var def = DefDatabase<HediffDef>.GetNamedSilentFail("Aikun_NeuralLoadStatus");
+            if (def != null && Pawn.health.hediffSet.GetFirstHediffOfDef(def) == null) Pawn.health.AddHediff(def);
         }
 
         private void LearnOmen(HediffDef def, string message)
@@ -204,6 +212,7 @@ namespace Aikun
             Scribe_Values.Look(ref overloadCheckTicks, "neuralOverloadCheckTicks");
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
+                EnsureNeuralLoadStatus();
                 lizhi = Mathf.Clamp(lizhi, 0f, Ruleset.maxPoints);
                 if (loadedOmenSaveVersion < OmenSaveVersion)
                 {
